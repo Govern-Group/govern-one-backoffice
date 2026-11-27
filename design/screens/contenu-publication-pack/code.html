@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-low": "#f3f4f2", "surface-bright": "#f9faf8", "inverse-surface": "#2e3130", "on-surface": "#191c1b", "surface-variant": "#e2e3e1", "secondary-container": "#aeeecb", "primary": "#012d1d", "on-background": "#191c1b", "on-error-container": "#93000a", "surface": "#f9faf8", "background": "#f9faf8", "primary-fixed": "#c1ecd4", "on-primary-fixed": "#002114", "on-primary": "#ffffff", "secondary": "#2c694e", "on-secondary-fixed-variant": "#0e5138", "tertiary-container": "#5a302f", "tertiary-fixed": "#ffdad8", "on-tertiary": "#ffffff", "surface-dim": "#d9dad8", "outline": "#717973", "error-container": "#ffdad6", "surface-container-lowest": "#ffffff", "on-error": "#ffffff", "surface-container-highest": "#e2e3e1", "inverse-primary": "#a5d0b9", "error": "#ba1a1a", "on-tertiary-fixed": "#331111", "primary-fixed-dim": "#a5d0b9", "secondary-fixed-dim": "#95d4b3", "secondary-fixed": "#b1f0ce", "on-tertiary-container": "#d29895", "on-primary-container": "#86af99", "surface-container-high": "#e7e8e6", "primary-container": "#1b4332", "on-secondary": "#ffffff", "inverse-on-surface": "#f0f1ef", "on-primary-fixed-variant": "#274e3d", "on-secondary-fixed": "#002114", "surface-container": "#edeeec", "on-tertiary-fixed-variant": "#673a39", "on-surface-variant": "#414844", "outline-variant": "#c1c8c2", "tertiary-fixed-dim": "#f5b7b4", "surface-tint": "#3f6653", "on-secondary-container": "#316e52", "tertiary": "#401b1b" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "margin-desktop": "2rem", "space-xl": "1.25rem", "space-4xl": "3rem", "space-sm": "0.5rem", "space-3xl": "2rem", "gutter-desktop": "1.5rem", "space-xs": "0.25rem", "space-md": "0.75rem", "gutter": "1rem", "space-lg": "1rem", "margin": "1rem", "space-2xl": "1.5rem" }, "fontFamily": { "label-sm": ["IBM Plex Sans"], "headline-sm": ["IBM Plex Sans"], "label-md": ["IBM Plex Sans"], "headline-md": ["IBM Plex Sans"], "headline-xl": ["IBM Plex Sans"], "body-lg": ["IBM Plex Sans"], "headline-lg": ["IBM Plex Sans"], "body-md": ["IBM Plex Sans"], "caption": ["IBM Plex Sans"], "body-sm": ["IBM Plex Sans"] }, "fontSize": { "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }], "headline-sm": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "headline-md": ["22px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "21px", "fontWeight": "400" }], "caption": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }] } } } }</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-primary text-on-primary z-50 flex flex-col justify-between overflow-y-auto"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center justify-between border-b border-primary-container bg-primary"><div class="flex items-center space-x-space-sm"><span class="material-symbols-outlined text-primary-fixed">shield_with_house</span><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-primary tracking-tight leading-none">Govern One</span><span class="font-caption text-caption text-primary-fixed-dim uppercase tracking-wider mt-0.5">Ingénierie GRC</span></div></div><span class="material-symbols-outlined text-on-primary-container text-[18px]">terminal</span></div><nav class="px-space-md py-space-md space-y-space-md" data-active-classes="bg-primary-container text-on-primary font-label-md font-semibold"><div class="space-y-space-xs"><div class="px-space-sm py-1 font-caption text-caption text-primary-fixed-dim uppercase tracking-wider">Contenu Réglementaire</div><div class="space-y-0.5"><a class="flex items-center space-x-space-sm px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="file-de-travail" href="#"><span class="material-symbols-outlined text-[18px]">assignment_late</span><span>File de travail</span></a><a class="flex items-center space-x-space-sm px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="textes-sources" href="#"><span class="material-symbols-outlined text-[18px]">menu_book</span><span>Textes sources</span></a><a class="flex items-center space-x-space-sm px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="obligations" href="#"><span class="material-symbols-outlined text-[18px]">fact_check</span><span>Obligations</span></a><a class="flex items-center space-x-space-sm px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="packs" href="#"><span class="material-symbols-outlined text-[18px]">inventory_2</span><span>Packs</span></a><a class="flex items-center space-x-space-sm px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="publications" href="#"><span class="material-symbols-outlined text-[18px]">publish</span><span>Publications</span></a><a class="flex items-center space-x-space-sm px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="revues-et-sla" href="#"><span class="material-symbols-outlined text-[18px]">history_toggle_off</span><span>Revues &amp; SLA</span></a><a class="flex items-center space-x-space-sm px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="kpi-et-velocite" href="#"><span class="material-symbols-outlined text-[18px]">speed</span><span>KPI &amp; Vélocité</span></a></div></div><div class="space-y-space-xs"><div class="px-space-sm py-1 font-caption text-caption text-primary-fixed-dim uppercase tracking-wider">Clients &amp; Offres</div><div class="space-y-0.5"><a class="flex items-center space-x-space-sm px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="tenants-et-deploiements" href="#"><span class="material-symbols-outlined text-[18px]">apartment</span><span>Tenants &amp; Déploiements</span></a><a class="flex items-center space-x-space-sm px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="souscriptions-et-plans" href="#"><span class="material-symbols-outlined text-[18px]">verified</span><span>Souscriptions &amp; Plans</span></a><a class="flex items-center space-x-space-sm px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="facturation" href="#"><span class="material-symbols-outlined text-[18px]">receipt_long</span><span>Facturation</span></a></div></div><div class="space-y-space-xs"><div class="px-space-sm py-1 font-caption text-caption text-primary-fixed-dim uppercase tracking-wider">Écosystème</div><div class="space-y-0.5"><a class="flex items-center space-x-space-sm px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="partenaires" href="#"><span class="material-symbols-outlined text-[18px]">handshake</span><span>Partenaires</span></a><a class="flex items-center space-x-space-sm px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="commissions" href="#"><span class="material-symbols-outlined text-[18px]">payments</span><span>Commissions</span></a></div></div><div class="space-y-space-xs"><div class="px-space-sm py-1 font-caption text-caption text-primary-fixed-dim uppercase tracking-wider">Opérations &amp; Support</div><div class="space-y-0.5"><a class="flex items-center space-x-space-sm px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="support-et-tickets" href="#"><span class="material-symbols-outlined text-[18px]">support_agent</span><span>Support &amp; Tickets</span></a><a class="flex items-center space-x-space-sm px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="customer-success" href="#"><span class="material-symbols-outlined text-[18px]">sentiment_satisfied</span><span>Customer Success</span></a><a class="flex items-center space-x-space-sm px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="supervision-ia" href="#"><span class="material-symbols-outlined text-[18px]">smart_toy</span><span>Supervision IA</span></a><a class="flex items-center space-x-space-sm px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="plateforme-et-audit-logs" href="#"><span class="material-symbols-outlined text-[18px]">security_update_good</span><span>Plateforme &amp; Audit logs</span></a></div></div></nav></div><div class="p-space-md border-t border-primary-container bg-primary"><div class="flex items-center justify-between text-primary-fixed-dim font-caption text-caption"><div class="flex items-center space-x-1.5"><span class="w-2 h-2 rounded-full bg-secondary-fixed animate-pulse"></span><span>BCEAO / COBAC sync</span></div><span class="font-mono text-[10px]">v3.4.1</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest border-b border-surface-variant z-40 flex items-center justify-between px-space-xl"><div class="flex items-center space-x-space-md"><div class="flex items-center space-x-space-sm"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">Govern One</span><span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold tracking-wide bg-[#FEF3C7] text-[#92400E] border border-[#FCD34D]"><span class="w-1.5 h-1.5 rounded-full bg-[#D97706] mr-1.5"></span>CONSOLE INTERNE</span></div><span class="h-4 w-px bg-surface-variant"></span><div class="inline-flex items-center space-x-1.5 px-2 py-1 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm"><span class="material-symbols-outlined text-[14px] text-secondary">dns</span><span class="font-mono font-medium text-[11px]">PROD • Back-office</span></div></div><div class="flex items-center space-x-space-lg"><button class="flex items-center justify-between w-64 px-space-sm py-1.5 rounded bg-surface-container-low border border-surface-variant text-on-surface-variant text-label-sm hover:border-outline transition-colors" type="button"><div class="flex items-center space-x-space-xs"><span class="material-symbols-outlined text-[18px]">search</span><span>Rechercher corpus, règle...</span></div><kbd class="px-1.5 py-0.5 rounded bg-surface-container-highest text-[10px] font-mono text-on-surface-variant border border-outline-variant">Ctrl+K</kbd></button><div class="flex items-center space-x-space-sm"><button class="relative p-1.5 rounded hover:bg-surface-container transition-colors text-on-surface-variant" title="Notifications système" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error"></span></button><span class="h-6 w-px bg-surface-variant"></span><div class="flex items-center space-x-space-sm"><div class="text-right"><div class="font-label-md text-label-md font-semibold text-on-surface leading-tight">Maître S. Ndiaye</div><div class="font-caption text-caption text-secondary font-medium leading-none mt-0.5">Staff / Ingénieur Réglementaire</div></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-16 bg-surface"><div class="flex flex-col w-full">
+<!-- Top Command & Lifecycle Strip -->
+<div class="bg-surface-container-low px-space-2xl py-space-xl">
+<div class="max-w-[1600px] mx-auto flex flex-col gap-space-lg">
+<!-- Breadcrumb & Context Header -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="hover:text-primary transition-colors cursor-pointer">Contenu Réglementaire</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="hover:text-primary transition-colors cursor-pointer">Packs Normatifs</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="font-mono text-primary font-semibold">PACK-BCEAO-2027</span>
+</div>
+<div class="flex items-center gap-space-md flex-wrap">
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight font-bold">
+              Publication d'une version de pack réglementaire
+            </h1>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-[#FEF3C7] text-[#92400E] font-label-sm text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-[#D97706] animate-pulse"></span>
+              En cours de validation finale
+            </div>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container-highest text-on-surface-variant font-mono text-label-sm">
+<span class="text-secondary font-semibold">v2.0.4</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+<span class="text-primary font-bold">v2.1.0</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Corpus cible : <span class="text-on-surface font-semibold">Pack Bancaire UEMOA &amp; Résilience Opérationnelle</span> (Réf. Légale : BCEAO-CIR-2027-DSI-RCCI)
+          </p>
+</div>
+<!-- Release Action Buttons -->
+<div class="flex items-center gap-space-sm self-start md:self-auto">
+<button class="inline-flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-surface-container-highest text-on-surface font-label-md text-label-md hover:bg-surface-variant transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+<span>Annuler la release</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-surface-container-highest text-on-surface font-label-md text-label-md hover:bg-surface-variant transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">bookmark</span>
+<span>Sauvegarder l'ébauche</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-lg py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container transition-all shadow-md" id="triggerPublishModal" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary-fixed">lock</span>
+<span>Sceller &amp; Publier la v2.1.0</span>
+</button>
+</div>
+</div>
+<!-- 4-Stage Compliance Workflow Stepper -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-space-md relative">
+<!-- Step 1: Complete -->
+<div class="flex items-center gap-space-md p-space-sm rounded-lg bg-surface-container-low transition-colors">
+<div class="w-9 h-9 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0 font-label-md font-bold">
+<span class="material-symbols-outlined text-[20px]">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Étape 1 • Validé</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Résumé des changements</span>
+<span class="font-caption text-caption text-on-surface-variant">12 obligations auditées</span>
+</div>
+</div>
+<!-- Step 2: Active -->
+<div class="flex items-center gap-space-md p-space-sm rounded-lg bg-primary-fixed/30 ring-2 ring-primary transition-colors">
+<div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 font-label-md font-bold">
+<span>02</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-caption text-caption text-primary font-semibold uppercase tracking-wider">Étape 2 • En cours</span>
+<span class="font-label-md text-label-md text-primary font-bold truncate">Analyse d'Impact &amp; Clients</span>
+<span class="font-caption text-caption text-on-surface-variant">38 banques concernées</span>
+</div>
+</div>
+<!-- Step 3: Configured -->
+<div class="flex items-center gap-space-md p-space-sm rounded-lg bg-surface-container-low transition-colors">
+<div class="w-9 h-9 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center shrink-0 font-label-md font-bold">
+<span>03</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-caption text-caption text-on-surface-variant font-semibold uppercase tracking-wider">Étape 3 • Configuré</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Date d'effet &amp; Diffusion</span>
+<span class="font-caption text-caption text-on-surface-variant">01/07/2027 • J+104</span>
+</div>
+</div>
+<!-- Step 4: Pending Approval -->
+<div class="flex items-center gap-space-md p-space-sm rounded-lg bg-surface-container-low transition-colors">
+<div class="w-9 h-9 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center shrink-0 font-label-md font-bold">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-caption text-caption text-on-surface-variant font-semibold uppercase tracking-wider">Étape 4 • En attente</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Scellement &amp; Confirmation</span>
+<span class="font-caption text-caption text-on-surface-variant">Visa Juridique requis</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Canvas: Asymmetrical Split Layout -->
+<div class="px-space-2xl py-space-2xl max-w-[1600px] mx-auto w-full">
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-2xl items-start">
+<!-- Primary Operational Column (Cols 1-8) -->
+<div class="xl:col-span-8 flex flex-col gap-space-2xl">
+<!-- SECTION A: Diff Normatif v2.0 -> v2.1 -->
+<section class="bg-surface-container-lowest rounded-xl p-space-2xl shadow-sm flex flex-col gap-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<div class="inline-flex items-center gap-1 text-secondary font-caption text-caption uppercase tracking-wider font-semibold">
+<span class="material-symbols-outlined text-[15px]">compare_arrows</span>
+<span>Analyse comparative des obligations</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold">
+                Impact &amp; Diff Normatif v2.0.4 → v2.1.0
+              </h2>
+</div>
+<div class="flex items-center gap-space-xs text-caption font-caption text-on-surface-variant">
+<span>Source :</span>
+<span class="font-mono bg-surface-container px-2 py-0.5 rounded text-on-surface font-medium">Instruction BCEAO 02-2027-GRC</span>
+</div>
+</div>
+<!-- Aggregate Metric Badges -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-md">
+<div class="p-space-md rounded-lg bg-[#E6F4EA] flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption uppercase font-semibold text-[#137333]">Nouvelles Obligations</span>
+<span class="material-symbols-outlined text-[#137333] text-[18px]">add_circle</span>
+</div>
+<span class="font-headline-lg text-headline-lg font-bold text-[#137333] mt-1">+4</span>
+<span class="font-caption text-caption text-[#137333]">Auditabilité &amp; PSEE</span>
+</div>
+<div class="p-space-md rounded-lg bg-[#FEF3C7] flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption uppercase font-semibold text-[#92400E]">Modifications</span>
+<span class="material-symbols-outlined text-[#92400E] text-[18px]">edit_note</span>
+</div>
+<span class="font-headline-lg text-headline-lg font-bold text-[#92400E] mt-1">6</span>
+<span class="font-caption text-caption text-[#92400E]">Délais &amp; Taxonomies DSI</span>
+</div>
+<div class="p-space-md rounded-lg bg-[#FCE8E6] flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption uppercase font-semibold text-[#C5221F]">Dépréciations</span>
+<span class="material-symbols-outlined text-[#C5221F] text-[18px]">remove_circle</span>
+</div>
+<span class="font-headline-lg text-headline-lg font-bold text-[#C5221F] mt-1">-2</span>
+<span class="font-caption text-caption text-[#C5221F]">Rapports papier obsolètes</span>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption uppercase font-semibold text-on-surface-variant">Contrôles impactés</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">shield</span>
+</div>
+<span class="font-headline-lg text-headline-lg font-bold text-primary mt-1">12</span>
+<span class="font-caption text-caption text-on-surface-variant">8 types de preuves revus</span>
+</div>
+</div>
+<!-- Structured Diff Table -->
+<div class="overflow-x-auto rounded-lg bg-surface-container-low">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-high text-on-surface-variant font-caption text-caption uppercase tracking-wider">
+<th class="py-2.5 px-space-md">Type d'évolution</th>
+<th class="py-2.5 px-space-md">Réf. Normative &amp; Intitulé</th>
+<th class="py-2.5 px-space-md">Changements substantiels &amp; Justification</th>
+<th class="py-2.5 px-space-md text-right">Contrôles L1/L2</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-variant font-body-sm text-body-sm text-on-surface">
+<!-- Added Item 1 -->
+<tr class="hover:bg-surface-container transition-colors">
+<td class="py-space-md px-space-md whitespace-nowrap align-top">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded font-label-sm text-label-sm font-semibold bg-[#E6F4EA] text-[#137333]">
+<span class="material-symbols-outlined text-[14px]">add</span> Ajoutée
+                    </span>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="font-mono font-bold text-primary">OBL-2027-BCEAO-042</div>
+<div class="font-semibold text-on-surface">Clauses PSEE &amp; Droit d'audit du régulateur</div>
+<div class="font-caption text-caption text-on-surface-variant">Circulaire DSI Art. 14.b</div>
+</td>
+<td class="py-space-md px-space-md align-top text-on-surface-variant">
+                    Obligation d'insertion formelle du droit de visite inopiné de la Commission Bancaire dans les contrats cloud critiques tiers.
+                  </td>
+<td class="py-space-md px-space-md align-top text-right font-mono font-medium text-primary">
+                    3 contrôles
+                  </td>
+</tr>
+<!-- Added Item 2 -->
+<tr class="hover:bg-surface-container transition-colors">
+<td class="py-space-md px-space-md whitespace-nowrap align-top">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded font-label-sm text-label-sm font-semibold bg-[#E6F4EA] text-[#137333]">
+<span class="material-symbols-outlined text-[14px]">add</span> Ajoutée
+                    </span>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="font-mono font-bold text-primary">OBL-2027-BCEAO-048</div>
+<div class="font-semibold text-on-surface">Notification Cyber Incident Majeur &lt; 4h</div>
+<div class="font-caption text-caption text-on-surface-variant">Cadre Résilience Art. 8.1</div>
+</td>
+<td class="py-space-md px-space-md align-top text-on-surface-variant">
+                    Télé-déclaration chiffrée obligatoire auprès du CERT de l'UEMOA en cas d'indisponibilité du système de compensation.
+                  </td>
+<td class="py-space-md px-space-md align-top text-right font-mono font-medium text-primary">
+                    2 contrôles
+                  </td>
+</tr>
+<!-- Added Item 3 -->
+<tr class="hover:bg-surface-container transition-colors">
+<td class="py-space-md px-space-md whitespace-nowrap align-top">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded font-label-sm text-label-sm font-semibold bg-[#E6F4EA] text-[#137333]">
+<span class="material-symbols-outlined text-[14px]">add</span> Ajoutée
+                    </span>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="font-mono font-bold text-primary">OBL-2027-BCEAO-051</div>
+<div class="font-semibold text-on-surface">Registre des actifs cryptographiques &amp; DLT</div>
+<div class="font-caption text-caption text-on-surface-variant">Instruction Fintech 2027/02</div>
+</td>
+<td class="py-space-md px-space-md align-top text-on-surface-variant">
+                    Cartographie trimestrielle des expositions directes et indirectes aux tiers fournisseurs de technologies de registre distribué.
+                  </td>
+<td class="py-space-md px-space-md align-top text-right font-mono font-medium text-primary">
+                    1 contrôle
+                  </td>
+</tr>
+<!-- Modified Item 1 -->
+<tr class="hover:bg-surface-container transition-colors">
+<td class="py-space-md px-space-md whitespace-nowrap align-top">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded font-label-sm text-label-sm font-semibold bg-[#FEF3C7] text-[#92400E]">
+<span class="material-symbols-outlined text-[14px]">edit</span> Modifiée
+                    </span>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="font-mono font-bold text-primary">OBL-2027-BCEAO-012</div>
+<div class="font-semibold text-on-surface">Préavis de réversibilité &amp; Plan de sortie</div>
+<div class="font-caption text-caption text-on-surface-variant">Circulaire Prestataires Art. 22</div>
+</td>
+<td class="py-space-md px-space-md align-top text-on-surface-variant">
+                    Délai contractuel minimum porté de <span class="line-through text-error">90 jours</span> à <span class="font-semibold text-on-surface">6 mois fermes</span> avec maintien des sauvegardes à froid locales.
+                  </td>
+<td class="py-space-md px-space-md align-top text-right font-mono font-medium text-primary">
+                    2 contrôles
+                  </td>
+</tr>
+<!-- Modified Item 2 -->
+<tr class="hover:bg-surface-container transition-colors">
+<td class="py-space-md px-space-md whitespace-nowrap align-top">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded font-label-sm text-label-sm font-semibold bg-[#FEF3C7] text-[#92400E]">
+<span class="material-symbols-outlined text-[14px]">edit</span> Modifiée
+                    </span>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="font-mono font-bold text-primary">OBL-2027-BCEAO-023</div>
+<div class="font-semibold text-on-surface">Harmonisation Taxonomie Incidents (DORA-align)</div>
+<div class="font-caption text-caption text-on-surface-variant">Annexe Technique B.4</div>
+</td>
+<td class="py-space-md px-space-md align-top text-on-surface-variant">
+                    Refonte des 4 seuils de gravité (Rupture transactionnelle, Atteinte à la confidentialité des données bancaires, Perte d'intégrité).
+                  </td>
+<td class="py-space-md px-space-md align-top text-right font-mono font-medium text-primary">
+                    3 contrôles
+                  </td>
+</tr>
+<!-- Deprecated Item -->
+<tr class="hover:bg-surface-container transition-colors">
+<td class="py-space-md px-space-md whitespace-nowrap align-top">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded font-label-sm text-label-sm font-semibold bg-[#FCE8E6] text-[#C5221F]">
+<span class="material-symbols-outlined text-[14px]">remove</span> Caduque
+                    </span>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="font-mono font-bold text-outline">OBL-2024-BCEAO-009</div>
+<div class="font-semibold line-through text-outline">Bordereau papier récapitulatif semestriel</div>
+<div class="font-caption text-caption text-outline">Ancien Règlement 2018 abrogé</div>
+</td>
+<td class="py-space-md px-space-md align-top text-outline">
+                    Remplacé définitivement par le flux télématique temps réel via l'API interbancaire de la BCEAO.
+                  </td>
+<td class="py-space-md px-space-md align-top text-right font-mono text-outline">
+                    0 contrôle
+                  </td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- SECTION B: Organisations & Tenants Clients Impactés -->
+<section class="bg-surface-container-lowest rounded-xl p-space-2xl shadow-sm flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div>
+<div class="inline-flex items-center gap-1 text-secondary font-caption text-caption uppercase tracking-wider font-semibold">
+<span class="material-symbols-outlined text-[15px]">corporate_fare</span>
+<span>Matrice d'impact écosystème</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold">
+                Organisations &amp; Tenants Clients Impactés
+              </h2>
+</div>
+<button class="inline-flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-surface-variant transition-colors self-start md:self-auto shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">file_download</span>
+<span>Exporter la matrice (.xlsx scellé)</span>
+</button>
+</div>
+<!-- Impact Metric Spotlight Banner -->
+<div class="p-space-lg rounded-xl bg-gradient-to-r from-primary to-primary-container text-on-primary flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[26px]">groups</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md font-bold leading-tight">
+                  38 clients institutionnels impactés
+                </div>
+<div class="font-body-sm text-body-sm text-primary-fixed-dim">
+                  Soit 142 entités juridiques, filiales territoriales et licences bancaires actives dans l'espace UEMOA
+                </div>
+</div>
+</div>
+<div class="px-space-md py-1.5 rounded-lg bg-white/10 backdrop-blur-sm self-start sm:self-auto font-mono text-label-sm text-primary-fixed">
+              Couverture : 100% bancaire
+            </div>
+</div>
+<!-- Client Impact Table -->
+<div class="overflow-x-auto rounded-lg bg-surface-container-low">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-high text-on-surface-variant font-caption text-caption uppercase tracking-wider">
+<th class="py-2.5 px-space-md">Groupe Bancaire &amp; Tenant</th>
+<th class="py-2.5 px-space-md">Juridictions</th>
+<th class="py-2.5 px-space-md">Obligations Touchées</th>
+<th class="py-2.5 px-space-md">Impact Score de Conformité</th>
+<th class="py-2.5 px-space-md">Mode de Déploiement</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-variant font-body-sm text-body-sm text-on-surface">
+<!-- Client 1 -->
+<tr class="hover:bg-surface-container transition-colors">
+<td class="py-space-md px-space-md">
+<div class="font-semibold text-primary">Groupe Atlantique</div>
+<div class="font-mono text-caption text-on-surface-variant">TEN-ATL-0921 • Banques &amp; Assurances</div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-[10px] font-semibold text-on-surface">CI</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-[10px] font-semibold text-on-surface">SN</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-[10px] font-semibold text-on-surface">TG</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-[10px] font-semibold text-on-surface">BF</span>
+</div>
+</td>
+<td class="py-space-md px-space-md font-mono font-medium">
+<span class="text-primary font-bold">10 / 10</span> (100%)
+                  </td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-1.5 font-medium">
+<span>92%</span>
+<span class="material-symbols-outlined text-[14px] text-error">trending_down</span>
+<span class="text-error font-bold">81% (-11%)</span>
+</div>
+<div class="font-caption text-caption text-on-surface-variant">4 nouveaux contrôles requis</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded font-label-sm text-label-sm font-semibold bg-[#E6F4EA] text-[#137333]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#137333]"></span> Auto-update planifié
+                    </span>
+</td>
+</tr>
+<!-- Client 2 -->
+<tr class="hover:bg-surface-container transition-colors">
+<td class="py-space-md px-space-md">
+<div class="font-semibold text-primary">Coris Bank International</div>
+<div class="font-mono text-caption text-on-surface-variant">TEN-CBI-4402 • Banque Commerciale</div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-[10px] font-semibold text-on-surface">BF</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-[10px] font-semibold text-on-surface">ML</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-[10px] font-semibold text-on-surface">NE</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-[10px] font-semibold text-on-surface">CI</span>
+</div>
+</td>
+<td class="py-space-md px-space-md font-mono font-medium">
+<span class="text-primary font-bold">8 / 10</span> (80%)
+                  </td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-1.5 font-medium">
+<span>88%</span>
+<span class="material-symbols-outlined text-[14px] text-error">trending_down</span>
+<span class="text-error font-bold">79% (-9%)</span>
+</div>
+<div class="font-caption text-caption text-on-surface-variant">Mise à niveau sous 90j</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded font-label-sm text-label-sm font-semibold bg-[#FEF3C7] text-[#92400E]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#92400E]"></span> Revue préalable DSI/RCCI
+                    </span>
+</td>
+</tr>
+<!-- Client 3 -->
+<tr class="hover:bg-surface-container transition-colors">
+<td class="py-space-md px-space-md">
+<div class="font-semibold text-primary">Société Générale Côte d'Ivoire (SGCI)</div>
+<div class="font-mono text-caption text-on-surface-variant">TEN-SGCI-1033 • Banque Systémique</div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-[10px] font-semibold text-on-surface">CI</span>
+</div>
+</td>
+<td class="py-space-md px-space-md font-mono font-medium">
+<span class="text-primary font-bold">9 / 10</span> (90%)
+                  </td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-1.5 font-medium">
+<span>95%</span>
+<span class="material-symbols-outlined text-[14px] text-error">trending_down</span>
+<span class="text-error font-bold">89% (-6%)</span>
+</div>
+<div class="font-caption text-caption text-on-surface-variant">2 clauses tiers à signer</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded font-label-sm text-label-sm font-semibold bg-[#FEF3C7] text-[#92400E]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#92400E]"></span> Revue préalable DSI/RCCI
+                    </span>
+</td>
+</tr>
+<!-- Client 4 -->
+<tr class="hover:bg-surface-container transition-colors">
+<td class="py-space-md px-space-md">
+<div class="font-semibold text-primary">Bridge Bank Group &amp; Microfinance</div>
+<div class="font-mono text-caption text-on-surface-variant">TEN-BBG-8812 • Établissement de crédit</div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-[10px] font-semibold text-on-surface">CI</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-[10px] font-semibold text-on-surface">SN</span>
+</div>
+</td>
+<td class="py-space-md px-space-md font-mono font-medium">
+<span class="text-primary font-bold">6 / 10</span> (60%)
+                  </td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-1.5 font-medium">
+<span>84%</span>
+<span class="material-symbols-outlined text-[14px] text-error">trending_down</span>
+<span class="text-error font-bold">78% (-6%)</span>
+</div>
+<div class="font-caption text-caption text-on-surface-variant">Audit cryptographique requis</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded font-label-sm text-label-sm font-semibold bg-[#E6F4EA] text-[#137333]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#137333]"></span> Auto-update planifié
+                    </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- SECTION C: Date d'effet & Diffusion -->
+<section class="bg-surface-container-lowest rounded-xl p-space-2xl shadow-sm flex flex-col gap-space-lg">
+<div>
+<div class="inline-flex items-center gap-1 text-secondary font-caption text-caption uppercase tracking-wider font-semibold">
+<span class="material-symbols-outlined text-[15px]">event_available</span>
+<span>Paramètres temporels et canaux de notification</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold">
+              Date d'effet &amp; Modalités de Diffusion
+            </h2>
+</div>
+<!-- Timing and Maturity Selectors -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<!-- Effective Date Field -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center justify-between">
+<span>Date d'entrée en vigueur opposable</span>
+<span class="font-caption text-caption text-secondary font-mono">Délai BCEAO imposé</span>
+</label>
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-secondary">calendar_today</span>
+<input class="bg-transparent font-mono text-body-md text-primary font-bold focus:outline-none w-full" type="date" value="2027-07-01"/>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-mono text-caption text-on-surface-variant shrink-0">
+                  J+104
+                </span>
+</div>
+<p class="font-caption text-caption text-on-surface-variant">
+                L'ensemble des règles de calcul de conformité basculeront automatiquement à 00:00:00 UTC à cette date.
+              </p>
+</div>
+<!-- Release Maturity Selector -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface font-semibold">
+                Canal de maturité &amp; Périmètre de déploiement
+              </label>
+<div class="flex items-center gap-space-sm">
+<label class="flex-1 p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer flex items-center gap-space-xs">
+<input class="accent-primary" name="release_maturity" type="radio" value="beta"/>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-on-surface">Version Pilote (Bêta)</span>
+<span class="font-caption text-caption text-on-surface-variant">3 banques pilotes désignées</span>
+</div>
+</label>
+<label class="flex-1 p-space-sm rounded-lg bg-primary-fixed/30 ring-1 ring-primary cursor-pointer flex items-center gap-space-xs">
+<input checked="" class="accent-primary" name="release_maturity" type="radio" value="ga"/>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-primary">Version Disponible (GA)</span>
+<span class="font-caption text-caption text-on-surface-variant">Déploiement généralisé</span>
+</div>
+</label>
+</div>
+</div>
+</div>
+<!-- Notification Preview Accordion / Tabs -->
+<div class="flex flex-col gap-space-md pt-space-sm">
+<div class="flex items-center justify-between border-b border-surface-variant pb-space-sm">
+<div class="font-label-md text-label-md font-bold text-on-surface">
+                Prévisualisation des alertes envoyées aux banques
+              </div>
+<div class="flex items-center gap-space-xs" id="previewTabButtons">
+<button class="preview-tab active px-3 py-1 rounded-md text-label-sm font-semibold bg-primary text-on-primary" data-tab="email" type="button">
+                  E-mail officiel RCCI/DPO
+                </button>
+<button class="preview-tab px-3 py-1 rounded-md text-label-sm font-semibold bg-surface-container-high text-on-surface-variant hover:text-on-surface" data-tab="inapp" type="button">
+                  Bannière In-App
+                </button>
+</div>
+</div>
+<!-- Tab 1 Content: Email Notification -->
+<div class="flex flex-col gap-space-sm p-space-lg rounded-xl bg-surface-container-low font-body-sm text-body-sm text-on-surface" id="tabContentEmail">
+<div class="flex flex-col gap-1 pb-space-sm border-b border-surface-variant text-caption font-caption">
+<div><span class="text-on-surface-variant">De :</span> <span class="font-mono text-primary font-semibold">Govern One Regulatory Engine &lt;regulatory-updates@govern-one.com&gt;</span></div>
+<div><span class="text-on-surface-variant">À :</span> <span class="font-mono text-on-surface">Responsables Conformité (RCCI), DPO, RSSI des établissements membres</span></div>
+<div><span class="text-on-surface-variant">Objet :</span> <span class="font-semibold text-primary">[Réglementation UEMOA] Mise à jour majeure du Pack Bancaire v2.1.0 — Actions requises</span></div>
+</div>
+<div class="flex flex-col gap-space-xs text-on-surface leading-relaxed pt-space-xs">
+<p>Madame, Monsieur le Responsable du Contrôle et de la Conformité,</p>
+<p>
+                  Conformément aux nouvelles orientations de la Banque Centrale des États de l'Afrique de l'Ouest (BCEAO), nous vous informons du déploiement scellé de la <strong>version 2.1.0</strong> du <em>Pack Bancaire UEMOA &amp; Résilience Opérationnelle</em>.
+                </p>
+<div class="p-space-sm rounded-lg bg-surface-container-highest font-mono text-caption text-on-surface my-1">
+                  • 4 nouvelles exigences (Clauses PSEE, notification cyber &lt; 4h, registre DLT)<br/>
+                  • 6 obligations révisées (Extension préavis réversibilité à 6 mois)<br/>
+                  • Entrée en vigueur opposable fixée au <strong>01 Juillet 2027</strong>
+</div>
+<p>
+                  Votre plan d'action d'adaptation est d'ores et déjà pré-calculé dans votre espace client. Nous vous invitons à lancer la revue d'adéquation avant la fin du trimestre.
+                </p>
+<div class="pt-space-xs">
+<a class="inline-flex items-center gap-1.5 px-space-md py-1.5 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm font-semibold" href="#">
+<span>Accéder à la salle de mise en conformité</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Tab 2 Content: In-App Banner Preview -->
+<div class="hidden flex flex-col gap-space-sm" id="tabContentInApp">
+<div class="p-space-md rounded-xl bg-primary text-on-primary flex flex-col sm:flex-row sm:items-center justify-between gap-space-md shadow-md">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed text-on-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">update</span>
+</div>
+<div>
+<div class="font-label-md text-label-md font-bold">
+                      Mise à jour normative v2.1.0 disponible (BCEAO)
+                    </div>
+<div class="font-body-sm text-body-sm text-primary-fixed-dim">
+                      Nouvelle version applicable au 01/07/2027 : 4 nouveaux contrôles requis sur votre tenant.
+                    </div>
+</div>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button class="px-space-md py-1.5 rounded-lg bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-bold hover:bg-primary-fixed-dim transition-colors" type="button">
+                    Mettre à jour mon plan
+                  </button>
+<button class="p-1.5 text-primary-fixed hover:text-on-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Lineage, Integrity & Version History (Cols 9-12) -->
+<div class="xl:col-span-4 flex flex-col gap-space-2xl">
+<!-- Version Hierarchy Ledger Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-2xl shadow-sm flex flex-col gap-space-lg">
+<div>
+<div class="inline-flex items-center gap-1 text-secondary font-caption text-caption uppercase tracking-wider font-semibold">
+<span class="material-symbols-outlined text-[15px]">history_edu</span>
+<span>Traçabilité &amp; Immuabilité</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+              Généalogie des Versions
+            </h3>
+</div>
+<!-- Vertical Timeline -->
+<div class="relative pl-6 space-y-space-xl before:absolute before:left-2 before:top-2 before:bottom-2 before:w-0.5 before:bg-surface-variant">
+<!-- Version 2.1.0 (Candidate) -->
+<div class="relative flex flex-col gap-1">
+<span class="absolute -left-6 top-1 w-4 h-4 rounded-full bg-secondary-fixed ring-4 ring-primary"></span>
+<div class="flex items-center justify-between">
+<span class="font-mono font-bold text-primary text-body-lg">v2.1.0 (Release Candidate)</span>
+<span class="px-2 py-0.5 rounded bg-primary-fixed text-on-primary-fixed font-caption text-caption font-bold">À VENIR</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant">Date d'effet opposable : 01/07/2027</span>
+<span class="font-caption text-caption text-secondary font-medium">Scellement en cours par Me S. Ndiaye</span>
+</div>
+<!-- Version 2.0.4 (Current Prod) -->
+<div class="relative flex flex-col gap-1">
+<span class="absolute -left-6 top-1 w-4 h-4 rounded-full bg-secondary"></span>
+<div class="flex items-center justify-between">
+<span class="font-mono font-bold text-on-surface text-body-md">v2.0.4</span>
+<span class="px-2 py-0.5 rounded bg-[#E6F4EA] text-[#137333] font-caption text-caption font-semibold">ACTIVE EN PROD</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant">Déployée le 15 Janvier 2026</span>
+<span class="font-caption text-caption text-on-surface-variant">Fin d'effet : 30/06/2027</span>
+</div>
+<!-- Version 1.8.2 (Superseded) -->
+<div class="relative flex flex-col gap-1">
+<span class="absolute -left-6 top-1 w-4 h-4 rounded-full bg-surface-variant"></span>
+<div class="flex items-center justify-between">
+<span class="font-mono font-medium text-outline text-body-md">v1.8.2</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-outline font-caption text-caption">CADUQUE</span>
+</div>
+<span class="font-caption text-caption text-outline">Dépréciée le 14/01/2026</span>
+</div>
+<!-- Version 1.0.0 (Archived) -->
+<div class="relative flex flex-col gap-1">
+<span class="absolute -left-6 top-1 w-4 h-4 rounded-full bg-surface-variant"></span>
+<div class="flex items-center justify-between">
+<span class="font-mono text-outline text-body-sm">v1.0.0</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-outline font-caption text-caption">ARCHIVE</span>
+</div>
+<span class="font-caption text-caption text-outline">Création originelle (01/06/2024)</span>
+</div>
+</div>
+<!-- Cryptographic Engineering Stamp -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col gap-space-xs font-mono text-[11px] text-on-surface-variant border border-surface-variant">
+<div class="flex items-center justify-between text-on-surface font-semibold pb-1 border-b border-surface-variant">
+<span class="flex items-center gap-1 font-sans">
+<span class="material-symbols-outlined text-[15px] text-primary">fingerprint</span>
+                Sceau d'intégrité SHA-256
+              </span>
+<span class="text-secondary">Conforme eIDAS</span>
+</div>
+<div class="break-all pt-1 text-primary select-all">
+              e8b5d39f7a421c60d937be41e53ab397984cd12ff31498b2aa0f765293dcb014
+            </div>
+<div class="pt-1 flex flex-col gap-0.5 font-sans text-caption text-on-surface-variant">
+<div><span class="font-medium text-on-surface">Co-signataires légaux :</span> Me S. Ndiaye &amp; P. Martin (QA)</div>
+<div><span class="font-medium text-on-surface">Autorité racine :</span> Govern One Trust CA 2027</div>
+</div>
+</div>
+</div>
+<!-- Release Readiness Verification Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-2xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm text-primary font-bold font-headline-sm text-headline-sm">
+<span class="material-symbols-outlined text-[22px] text-secondary">checklist_rtl</span>
+<span>Checklist d'homologation</span>
+</div>
+<ul class="flex flex-col gap-space-sm text-body-sm text-on-surface">
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<div>
+<div class="font-semibold">Revue des équivalences réglementaires</div>
+<div class="font-caption text-caption text-on-surface-variant">Validé par le département juridique (Me K. Sow)</div>
+</div>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<div>
+<div class="font-semibold">Simulation sans régression de scoring</div>
+<div class="font-caption text-caption text-on-surface-variant">38 banques simulées sous sandbox sécurisée</div>
+</div>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<div>
+<div class="font-semibold">Contrôles cryptographiques &amp; Git tag</div>
+<div class="font-caption text-caption text-on-surface-variant">Arbre de Merkle intègre (0 conflit détecté)</div>
+</div>
+</li>
+</ul>
+<div class="pt-space-sm">
+<button class="w-full py-2.5 px-space-md rounded-lg bg-primary text-on-primary font-label-md text-label-md font-bold hover:bg-primary-container transition-colors flex items-center justify-center gap-space-xs shadow-md" id="openPublishModalSecondary" type="button">
+<span class="material-symbols-outlined text-[18px]">gavel</span>
+<span>Procéder au scellement officiel</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- FLOATING / CENTERED IMMUTABILITY CONFIRMATION MODAL -->
+<div class="hidden fixed inset-0 z-50 bg-[#1A1F1C]/60 backdrop-blur-xs flex items-center justify-center p-space-md transition-opacity" id="publishModal">
+<div class="bg-surface-container-lowest rounded-xl max-w-xl w-full p-space-2xl shadow-xl flex flex-col gap-space-lg">
+<!-- Modal Header -->
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-primary text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[28px] text-primary-fixed">lock</span>
+</div>
+<div class="flex flex-col">
+<span class="font-caption text-caption text-secondary uppercase tracking-wider font-semibold">Publication irréversible • GRC</span>
+<h3 class="font-headline-md text-headline-md text-primary font-bold">
+            Scellement de la Version v2.1.0
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Pack Bancaire UEMOA &amp; Résilience Opérationnelle
+          </p>
+</div>
+</div>
+<!-- Solemn Legal Warning Callout -->
+<div class="p-space-md rounded-lg bg-[#FEF3C7] text-[#92400E] flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs font-semibold font-label-md text-label-md">
+<span class="material-symbols-outlined text-[20px]">warning</span>
+<span>Avertissement solennel d'immuabilité</span>
+</div>
+<p class="font-body-sm text-body-sm leading-relaxed">
+          Attention : Une fois publiée, cette version devient <strong>strictement immuable et juridiquement opposable</strong> sur l'ensemble des 38 banques et 142 tenants clients. Aucune modification rétroactive ne sera tolérée sans émission d'une version corrective subséquente v2.1.1.
+        </p>
+</div>
+<!-- Attestation Checkbox -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex items-start gap-space-sm">
+<input class="mt-1 w-4 h-4 rounded accent-primary cursor-pointer" id="legalAttestationCheckbox" type="checkbox"/>
+<label class="font-body-sm text-body-sm text-on-surface cursor-pointer select-none" for="legalAttestationCheckbox">
+          J'atteste avoir vérifié formellement les correspondances réglementaires et la séparation des tâches. Le visa juridique de <strong>Me K. Sow</strong> ainsi que l'approbation du <strong>Lead QA</strong> ont été actés au registre d'audit.
+        </label>
+</div>
+<!-- Key Action Buttons -->
+<div class="flex flex-col-reverse sm:flex-row sm:items-center sm:justify-end gap-space-sm pt-space-xs">
+<button class="px-space-lg py-2.5 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-surface-variant transition-colors" id="cancelModalBtn" type="button">
+          Retour aux ajustements
+        </button>
+<button class="px-space-xl py-2.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-bold opacity-50 cursor-not-allowed transition-all flex items-center justify-center gap-space-xs shadow-md" disabled="" id="confirmPublishBtn" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary-fixed">verified</span>
+<span>Publier et sceller la version 2.1</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple interactive micro-state handling
+  const modal = document.getElementById('publishModal');
+  const triggerBtn = document.getElementById('triggerPublishModal');
+  const triggerBtnSecondary = document.getElementById('openPublishModalSecondary');
+  const cancelBtn = document.getElementById('cancelModalBtn');
+  const checkbox = document.getElementById('legalAttestationCheckbox');
+  const confirmBtn = document.getElementById('confirmPublishBtn');
+
+  function openModal() {
+    modal.classList.remove('hidden');
+  }
+
+  function closeModal() {
+    modal.classList.add('hidden');
+    checkbox.checked = false;
+    confirmBtn.disabled = true;
+    confirmBtn.classList.add('opacity-50', 'cursor-not-allowed');
+  }
+
+  if (triggerBtn) triggerBtn.addEventListener('click', openModal);
+  if (triggerBtnSecondary) triggerBtnSecondary.addEventListener('click', openModal);
+  if (cancelBtn) cancelBtn.addEventListener('click', closeModal);
+
+  if (checkbox) {
+    checkbox.addEventListener('change', (e) => {
+      if (e.target.checked) {
+        confirmBtn.disabled = false;
+        confirmBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+      } else {
+        confirmBtn.disabled = true;
+        confirmBtn.classList.add('opacity-50', 'cursor-not-allowed');
+      }
+    });
+  }
+
+  if (confirmBtn) {
+    confirmBtn.addEventListener('click', () => {
+      alert('Version v2.1.0 scellée avec succès avec le hash SHA-256 e8b5d39f... Notification transmise aux 38 banques.');
+      closeModal();
+    });
+  }
+
+  // Notification Tabs Handling
+  const tabButtons = document.querySelectorAll('.preview-tab');
+  const tabEmail = document.getElementById('tabContentEmail');
+  const tabInApp = document.getElementById('tabContentInApp');
+
+  tabButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      tabButtons.forEach(b => {
+        b.classList.remove('bg-primary', 'text-on-primary');
+        b.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+      });
+      btn.classList.add('bg-primary', 'text-on-primary');
+      btn.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+
+      if (btn.getAttribute('data-tab') === 'email') {
+        tabEmail.classList.remove('hidden');
+        tabInApp.classList.add('hidden');
+      } else {
+        tabEmail.classList.add('hidden');
+        tabInApp.classList.remove('hidden');
+      }
+    });
+  });
+</script></main></div></body></html>

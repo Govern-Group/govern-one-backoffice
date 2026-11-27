@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-bright": "#f9faf8", "surface-dim": "#d9dad8", "surface-container-lowest": "#ffffff", "on-tertiary-container": "#d29895", "on-tertiary-fixed": "#331111", "error": "#ba1a1a", "tertiary-container": "#5a302f", "on-background": "#191c1b", "on-surface-variant": "#414844", "surface-container-low": "#f3f4f2", "on-secondary": "#ffffff", "surface-container-high": "#e7e8e6", "on-primary": "#ffffff", "tertiary-fixed-dim": "#f5b7b4", "primary-fixed-dim": "#a5d0b9", "on-primary-fixed": "#002114", "on-primary-fixed-variant": "#274e3d", "inverse-on-surface": "#f0f1ef", "secondary": "#2c694e", "surface-variant": "#e2e3e1", "secondary-fixed-dim": "#95d4b3", "secondary-container": "#aeeecb", "surface-container-highest": "#e2e3e1", "error-container": "#ffdad6", "surface-container": "#edeeec", "background": "#f9faf8", "surface": "#f9faf8", "on-tertiary-fixed-variant": "#673a39", "tertiary": "#401b1b", "primary-container": "#1b4332", "secondary-fixed": "#b1f0ce", "on-secondary-fixed": "#002114", "inverse-surface": "#2e3130", "on-error-container": "#93000a", "on-secondary-fixed-variant": "#0e5138", "outline": "#717973", "primary-fixed": "#c1ecd4", "on-error": "#ffffff", "tertiary-fixed": "#ffdad8", "on-secondary-container": "#316e52", "primary": "#012d1d", "inverse-primary": "#a5d0b9", "surface-tint": "#3f6653", "on-surface": "#191c1b", "on-primary-container": "#86af99", "on-tertiary": "#ffffff", "outline-variant": "#c1c8c2" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-2xl": "1.5rem", "margin-desktop": "2rem", "gutter": "1rem", "space-xs": "0.25rem", "space-3xl": "2rem", "gutter-desktop": "1.5rem", "space-md": "0.75rem", "margin": "1rem", "space-sm": "0.5rem", "space-lg": "1rem", "space-xl": "1.25rem", "space-4xl": "3rem" }, "fontFamily": { "headline-lg": ["IBM Plex Sans"], "headline-xl": ["IBM Plex Sans"], "caption": ["IBM Plex Sans"], "headline-md": ["IBM Plex Sans"], "body-lg": ["IBM Plex Sans"], "headline-sm": ["IBM Plex Sans"], "body-sm": ["IBM Plex Sans"], "label-md": ["IBM Plex Sans"], "body-md": ["IBM Plex Sans"], "label-sm": ["IBM Plex Sans"] }, "fontSize": { "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "caption": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }], "headline-md": ["22px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "body-md": ["14px", { "lineHeight": "21px", "fontWeight": "400" }], "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-[#143326] border-r border-[#1e4d39] z-50 flex flex-col justify-between select-none"><div class="flex flex-col h-full overflow-hidden"><div class="h-16 px-space-lg flex items-center gap-space-sm border-b border-[#1e4d39] shrink-0"><div class="w-7 h-7 rounded bg-primary-fixed flex items-center justify-center"><span class="material-symbols-outlined text-primary text-[18px]">shield</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-primary tracking-tight leading-none">Govern One</span><span class="font-caption text-caption text-[#86af99] tracking-wider uppercase mt-1">Système Règl. GRC</span></div></div><div class="flex-1 overflow-y-auto py-space-md px-space-sm"><nav class="space-y-space-md" data-active-classes="bg-[#1b4332] text-on-primary font-semibold"><div class="space-y-1"><div class="px-space-sm py-1 font-caption text-caption text-[#86af99] uppercase tracking-wider">Contenu réglementaire</div><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-surface-container-high hover:bg-[#1b4332] hover:text-on-primary font-label-sm text-label-sm transition-colors" data-path="file-de-travail" href="#"><span class="material-symbols-outlined text-[16px]">inbox</span><span>File de travail</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-surface-container-high hover:bg-[#1b4332] hover:text-on-primary font-label-sm text-label-sm transition-colors" data-path="textes-sources" href="#"><span class="material-symbols-outlined text-[16px]">menu_book</span><span>Textes sources</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-surface-container-high hover:bg-[#1b4332] hover:text-on-primary font-label-sm text-label-sm transition-colors" data-path="obligations" href="#"><span class="material-symbols-outlined text-[16px]">assignment_turned_in</span><span>Obligations</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-surface-container-high hover:bg-[#1b4332] hover:text-on-primary font-label-sm text-label-sm transition-colors" data-path="packs" href="#"><span class="material-symbols-outlined text-[16px]">inventory_2</span><span>Packs</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-surface-container-high hover:bg-[#1b4332] hover:text-on-primary font-label-sm text-label-sm transition-colors" data-path="publications" href="#"><span class="material-symbols-outlined text-[16px]">publish</span><span>Publications</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-surface-container-high hover:bg-[#1b4332] hover:text-on-primary font-label-sm text-label-sm transition-colors" data-path="revues-sla" href="#"><span class="material-symbols-outlined text-[16px]">timelapse</span><span>Revues &amp; SLA</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-surface-container-high hover:bg-[#1b4332] hover:text-on-primary font-label-sm text-label-sm transition-colors" data-path="kpi-velocite" href="#"><span class="material-symbols-outlined text-[16px]">speed</span><span>KPI &amp; Vélocité</span></a></div><div class="space-y-1 pt-2 border-t border-[#1e4d39]"><div class="px-space-sm py-1 font-caption text-caption text-[#86af99] uppercase tracking-wider">Clients &amp; offres</div><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-surface-container-high hover:bg-[#1b4332] hover:text-on-primary font-label-sm text-label-sm transition-colors" data-path="tenants-deploiements" href="#"><span class="material-symbols-outlined text-[16px]">domain</span><span>Tenants &amp; Déploiements</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-surface-container-high hover:bg-[#1b4332] hover:text-on-primary font-label-sm text-label-sm transition-colors" data-path="souscriptions-plans" href="#"><span class="material-symbols-outlined text-[16px]">badge</span><span>Souscriptions &amp; Plans</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-surface-container-high hover:bg-[#1b4332] hover:text-on-primary font-label-sm text-label-sm transition-colors" data-path="facturation" href="#"><span class="material-symbols-outlined text-[16px]">receipt_long</span><span>Facturation</span></a></div><div class="space-y-1 pt-2 border-t border-[#1e4d39]"><div class="px-space-sm py-1 font-caption text-caption text-[#86af99] uppercase tracking-wider">Écosystème</div><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-1.5 rounded transition-colors bg-[#1b4332] text-on-primary font-semibold" data-path="partenaires" href="#"><span class="material-symbols-outlined text-[16px]">handshake</span><span>Partenaires</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-surface-container-high hover:bg-[#1b4332] hover:text-on-primary font-label-sm text-label-sm transition-colors" data-path="commissions" href="#"><span class="material-symbols-outlined text-[16px]">payments</span><span>Commissions</span></a></div><div class="space-y-1 pt-2 border-t border-[#1e4d39]"><div class="px-space-sm py-1 font-caption text-caption text-[#86af99] uppercase tracking-wider">Opérations &amp; Support</div><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-surface-container-high hover:bg-[#1b4332] hover:text-on-primary font-label-sm text-label-sm transition-colors" data-path="support-tickets" href="#"><span class="material-symbols-outlined text-[16px]">support_agent</span><span>Support &amp; Tickets</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-surface-container-high hover:bg-[#1b4332] hover:text-on-primary font-label-sm text-label-sm transition-colors" data-path="customer-success" href="#"><span class="material-symbols-outlined text-[16px]">verified_user</span><span>Customer Success</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-surface-container-high hover:bg-[#1b4332] hover:text-on-primary font-label-sm text-label-sm transition-colors" data-path="supervision-ia" href="#"><span class="material-symbols-outlined text-[16px]">smart_toy</span><span>Supervision IA</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-surface-container-high hover:bg-[#1b4332] hover:text-on-primary font-label-sm text-label-sm transition-colors" data-path="plateforme-audit-logs" href="#"><span class="material-symbols-outlined text-[16px]">history</span><span>Plateforme &amp; Audit logs</span></a></div></nav></div><div class="p-space-sm border-t border-[#1e4d39] bg-[#0e241b] shrink-0"><div class="flex items-center justify-between text-caption font-caption"><div class="flex items-center gap-1.5 text-[#86af99]"><span class="w-2 h-2 rounded-full bg-secondary-container"></span><span>BCEAO / COBAC</span></div><span class="text-primary-fixed-dim font-mono text-[10px]">v3.4.1</span></div><div class="text-[10px] text-[#86af99] mt-0.5">Sync actif • Référence UEMOA</div></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest border-b border-outline-variant z-40 px-space-xl flex items-center justify-between"><div class="flex items-center gap-space-md"><span class="font-headline-sm text-headline-sm text-primary font-semibold tracking-tight">Govern One</span><span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-[#f3e3a0] text-[#705106] border border-[#d9c57e]">🟡 CONSOLE INTERNE</span><span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-surface-container-high text-on-surface-variant border border-outline-variant">PROD • Back-office</span></div><div class="flex items-center gap-space-lg"><div class="relative w-96"><div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none"><span class="material-symbols-outlined text-outline text-[18px]">search</span></div><input class="w-full h-9 pl-9 pr-14 bg-surface-container-low border border-outline-variant rounded font-body-sm text-body-sm text-on-surface placeholder:text-outline cursor-pointer focus:outline-none focus:border-primary" placeholder="Rechercher partenaire, contrat, commission..." readonly="" type="text"/><div class="absolute inset-y-0 right-0 pr-2 flex items-center pointer-events-none"><kbd class="px-1.5 py-0.5 rounded text-[10px] font-mono bg-surface-container-highest text-on-surface-variant border border-outline-variant">Ctrl+K</kbd></div></div><div class="flex items-center gap-space-md"><button class="relative p-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low rounded" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span></button><div class="h-6 w-px bg-outline-variant"></div><div class="flex items-center gap-space-sm"><div class="flex flex-col text-right"><span class="font-label-sm text-label-sm font-semibold text-on-surface leading-tight">Maître S. Ndiaye</span><span class="font-caption text-caption text-on-surface-variant leading-none">Staff / Ingénieur Réglementaire</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="relative pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="px-space-2xl py-space-xl flex flex-col gap-space-2xl">
+<!-- Header Section with Breadcrumbs & Sovereign Metadata -->
+<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<nav class="flex items-center gap-2 text-on-surface-variant font-caption text-caption tracking-wider uppercase">
+<span class="flex items-center gap-1 hover:text-on-surface cursor-pointer">
+<span class="material-symbols-outlined text-[14px]">share</span>
+            Écosystème
+          </span>
+<span>›</span>
+<span class="text-primary font-semibold">Gestion des Partenaires &amp; Alliances</span>
+<span class="ml-2 px-1.5 py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-mono text-[10px]">ZONE BCEAO / COBAC</span>
+</nav>
+<div class="flex items-center gap-space-md mt-1">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight font-bold">
+            Écosystème Partenaires — Pilotage &amp; Cohortes
+          </h1>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#CFE8D5] text-[#18522A]">24 Actifs</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-4xl">
+          Supervision des contrats de distribution, conditions de cohortes startups, gouvernance de marque certifiée et rétribution d'affaires institutionnelles.
+        </p>
+</div>
+<!-- Quick Actions -->
+<div class="flex items-center gap-space-sm shrink-0">
+<button class="h-9 px-space-md bg-surface-container-lowest text-on-surface hover:bg-surface-container-low rounded font-label-sm text-label-sm flex items-center gap-2 shadow-sm transition-all duration-150" type="button">
+<span class="material-symbols-outlined text-[16px]">file_download</span>
+<span>Exporter l'annuaire (.csv)</span>
+</button>
+<button class="h-9 px-space-md bg-primary-container text-on-primary hover:bg-[#143326] active:bg-[#0e241b] rounded font-label-sm text-label-sm flex items-center gap-2 shadow-sm transition-all duration-150" type="button">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>Nouveau partenaire</span>
+</button>
+</div>
+</div>
+<!-- Top KPI Grid: 4 Metric Cards with Sub-aggregates -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-space-lg">
+<!-- KPI 1 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-caption text-caption text-on-surface-variant uppercase tracking-wider">Partenaires Actifs</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight">24</span>
+<span class="text-caption font-caption text-secondary font-medium">100% audités</span>
+</div>
+</div>
+<div class="w-9 h-9 rounded bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">handshake</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex flex-col gap-1 bg-surface-container-low/40 p-2 rounded">
+<div class="flex justify-between items-center text-caption font-caption">
+<span class="text-on-surface-variant">Tier Partner Plus</span>
+<span class="font-semibold text-primary font-mono">9</span>
+</div>
+<div class="flex justify-between items-center text-caption font-caption">
+<span class="text-on-surface-variant">Incubateurs &amp; BU Hubs</span>
+<span class="font-semibold text-on-surface font-mono">12</span>
+</div>
+<div class="flex justify-between items-center text-caption font-caption">
+<span class="text-on-surface-variant">Revendeurs Agréés Tier-1</span>
+<span class="font-semibold text-on-surface font-mono">3</span>
+</div>
+</div>
+</div>
+<!-- KPI 2 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-caption text-caption text-on-surface-variant uppercase tracking-wider">Cohortes en Cours</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight">18</span>
+<span class="inline-flex items-center px-1.5 py-0.2 rounded text-[10px] font-semibold bg-[#CFE8D5] text-[#18522A]">Cadre Réglementaire</span>
+</div>
+</div>
+<div class="w-9 h-9 rounded bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">groups</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex flex-col gap-1.5">
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface font-medium">382 startups embarquées</span>
+<span class="font-mono text-caption text-secondary font-semibold">94.2% conformes</span>
+</div>
+<!-- Progress bar -->
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 82%;"></div>
+</div>
+<span class="font-caption text-caption text-on-surface-variant">Licence Startup Edition souscrite via programme incubateur</span>
+</div>
+</div>
+<!-- KPI 3 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-caption text-caption text-on-surface-variant uppercase tracking-wider">ARR Apporté (YTD)</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight">184,5 M</span>
+<span class="text-body-sm font-label-sm text-primary font-semibold">FCFA</span>
+</div>
+</div>
+<div class="w-9 h-9 rounded bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between bg-surface-container-low/40 p-2 rounded">
+<div class="flex flex-col">
+<span class="font-caption text-caption text-on-surface-variant">Équivalent Devise Pivot</span>
+<span class="font-mono text-body-sm font-semibold text-on-surface">281 250 €</span>
+</div>
+<div class="flex items-center gap-1 text-[#18522A] bg-[#CFE8D5] px-2 py-0.5 rounded text-caption font-semibold">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+<span>+22% vs N-1</span>
+</div>
+</div>
+</div>
+<!-- KPI 4 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-caption text-caption text-on-surface-variant uppercase tracking-wider">Opportunités Protégées (Deal Reg)</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight">37</span>
+<span class="font-caption text-caption text-on-surface-variant font-medium">dossiers fermes</span>
+</div>
+</div>
+<div class="w-9 h-9 rounded bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex flex-col gap-1">
+<div class="flex items-center justify-between text-caption font-caption text-on-surface-variant">
+<span>Délai moyen de protection :</span>
+<span class="font-mono font-semibold text-primary">90 jours restants</span>
+</div>
+<div class="flex items-center gap-2 text-[11px] text-on-surface-variant mt-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>0 conflit d'attribution signalé ce trimestre</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Workspace (Table + Drawer Split Panel layout) -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-start">
+<!-- Left / Center: Table & Operational Filters (Spans 8 columns on large screens) -->
+<div class="xl:col-span-8 flex flex-col gap-space-md">
+<!-- Filter bar -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col lg:flex-row items-center justify-between gap-space-md">
+<!-- Search input -->
+<div class="relative w-full lg:w-80">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">search</span>
+</div>
+<input class="w-full h-9 pl-9 pr-4 bg-surface-container-low rounded font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest transition-colors" placeholder="Filtrer par nom, code contrat, cohorte..." type="text"/>
+</div>
+<!-- Segmented Filter Pills -->
+<div class="flex items-center gap-1 bg-surface-container-low p-1 rounded w-full lg:w-auto overflow-x-auto">
+<button class="px-2.5 py-1 rounded bg-surface-container-lowest text-primary font-label-sm text-label-sm font-semibold shadow-xs whitespace-nowrap" type="button">
+              Tous (24)
+            </button>
+<button class="px-2.5 py-1 rounded text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm whitespace-nowrap transition-colors" type="button">
+              Incubateurs &amp; Accél. (11)
+            </button>
+<button class="px-2.5 py-1 rounded text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm whitespace-nowrap transition-colors" type="button">
+              Business Units Corp. (8)
+            </button>
+<button class="px-2.5 py-1 rounded text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm whitespace-nowrap transition-colors" type="button">
+              Revendeurs Agréés (5)
+            </button>
+</div>
+<!-- Advanced Dropdowns -->
+<div class="flex items-center gap-space-xs w-full lg:w-auto shrink-0">
+<select class="h-9 px-3 bg-surface-container-low rounded text-on-surface font-label-sm text-label-sm focus:outline-none cursor-pointer">
+<option>Statut : Tous</option>
+<option>Partner Plus uniquement</option>
+<option>Standard Partner</option>
+</select>
+<button class="h-9 w-9 bg-surface-container-low hover:bg-surface-container-high rounded flex items-center justify-center text-on-surface-variant" title="Filtres avancés" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+</div>
+</div>
+<!-- Table of Partner Accounts -->
+<div class="bg-surface-container-lowest rounded-lg shadow-sm overflow-hidden flex flex-col">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-caption text-caption uppercase tracking-wider h-10 select-none">
+<th class="py-2 pl-4 pr-3 font-semibold">Partenaire &amp; Type</th>
+<th class="py-2 px-3 font-semibold">Réseau</th>
+<th class="py-2 px-3 font-semibold">Cohorte Active</th>
+<th class="py-2 px-3 font-semibold">Portefeuille</th>
+<th class="py-2 px-3 font-semibold text-right">CA Apporté (ARR)</th>
+<th class="py-2 px-3 font-semibold text-center">Deal Reg</th>
+<th class="py-2 px-3 font-semibold">Charte &amp; Contrat</th>
+<th class="py-2 pr-4 pl-3 font-semibold text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high text-body-sm font-body-sm text-on-surface">
+<!-- Row 1: Dakar Innovation Hub (ACTIVE / SELECTED) -->
+<tr class="bg-[#E8F1EC] hover:bg-[#deece3] transition-colors cursor-pointer group">
+<td class="py-3 pl-4 pr-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-primary-container text-on-primary flex items-center justify-center font-bold text-caption tracking-tight shrink-0 shadow-xs">
+                        DIH
+                      </div>
+<div class="flex flex-col min-w-0">
+<span class="font-semibold text-primary text-label-sm hover:underline truncate">Dakar Innovation Hub</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-caption text-caption text-on-surface-variant">Incubateur Régional</span>
+<span class="text-outline font-mono text-[10px]">• PRT-SN-004</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold bg-[#143326] text-primary-fixed">
+<span class="material-symbols-outlined text-[13px] text-[#F3E3A0]">hotel_class</span>
+                      Partner Plus
+                    </span>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">Accélération WAEMU 2027</span>
+<span class="text-caption font-caption text-secondary">Échéance J-45</span>
+</div>
+</td>
+<td class="py-3 px-3 whitespace-nowrap">
+<div class="flex items-center gap-1.5 font-medium">
+<span class="material-symbols-outlined text-[16px] text-secondary">hub</span>
+<span>48 startups</span>
+</div>
+</td>
+<td class="py-3 px-3 text-right tabular-nums whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-mono font-bold text-on-surface">45 600 000 F</span>
+<span class="text-caption font-caption text-on-surface-variant font-mono">~69 500 €</span>
+</div>
+</td>
+<td class="py-3 px-3 text-center">
+<span class="inline-flex items-center justify-center px-2 py-0.5 rounded text-[11px] font-mono font-bold bg-[#CFE8D5] text-[#18522A]">
+                      9 deals (100%)
+                    </span>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold bg-[#CFE8D5] text-[#18522A]">
+<span class="material-symbols-outlined text-[13px]">verified</span>
+                      Charte Validée
+                    </span>
+</td>
+<td class="py-3 pr-4 pl-3 text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded bg-primary text-on-primary hover:bg-[#143326]" title="Fiche sélectionnée" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-high text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[16px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: Société Générale Innovation Lab -->
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer group">
+<td class="py-3 pl-4 pr-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-[#5a302f] text-on-tertiary flex items-center justify-center font-bold text-caption tracking-tight shrink-0 shadow-xs">
+                        SGI
+                      </div>
+<div class="flex flex-col min-w-0">
+<span class="font-semibold text-on-surface text-label-sm group-hover:text-primary transition-colors truncate">Société Générale Innovation Lab (BU)</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-caption text-caption text-on-surface-variant">Business Unit Corp.</span>
+<span class="text-outline font-mono text-[10px]">• PRT-CI-012</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold bg-[#143326] text-primary-fixed">
+<span class="material-symbols-outlined text-[13px] text-[#F3E3A0]">hotel_class</span>
+                      Partner Plus
+                    </span>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">Open Banking Sandbox CI</span>
+<span class="text-caption font-caption text-on-surface-variant">Cycle Q2/Q4</span>
+</div>
+</td>
+<td class="py-3 px-3 whitespace-nowrap">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">hub</span>
+<span>24 startups</span>
+</div>
+</td>
+<td class="py-3 px-3 text-right tabular-nums whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-mono font-semibold text-on-surface">32 000 000 F</span>
+<span class="text-caption font-caption text-on-surface-variant font-mono">~48 700 €</span>
+</div>
+</td>
+<td class="py-3 px-3 text-center">
+<span class="inline-flex items-center justify-center px-2 py-0.5 rounded text-[11px] font-mono font-semibold bg-[#CFE8D5] text-[#18522A]">
+                      6 deals
+                    </span>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold bg-[#CFE8D5] text-[#18522A]">
+<span class="material-symbols-outlined text-[13px]">verified</span>
+                      Charte Validée
+                    </span>
+</td>
+<td class="py-3 pr-4 pl-3 text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded hover:bg-surface-container-high text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-high text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[16px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: Orange Digital Center UEMOA -->
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer group">
+<td class="py-3 pl-4 pr-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-[#F2B880] text-[#7E340D] flex items-center justify-center font-bold text-caption tracking-tight shrink-0 shadow-xs">
+                        ODC
+                      </div>
+<div class="flex flex-col min-w-0">
+<span class="font-semibold text-on-surface text-label-sm group-hover:text-primary transition-colors truncate">Orange Digital Center UEMOA</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-caption text-caption text-on-surface-variant">Accélérateur Tech</span>
+<span class="text-outline font-mono text-[10px]">• PRT-REG-008</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-surface-container-high text-on-surface-variant">
+                      Partner Standard
+                    </span>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">ODC Seed Cohort 2026/27</span>
+<span class="text-caption font-caption text-on-surface-variant">Promotion continue</span>
+</div>
+</td>
+<td class="py-3 px-3 whitespace-nowrap">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">hub</span>
+<span>35 startups</span>
+</div>
+</td>
+<td class="py-3 px-3 text-right tabular-nums whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-mono font-semibold text-on-surface">26 800 000 F</span>
+<span class="text-caption font-caption text-on-surface-variant font-mono">~40 850 €</span>
+</div>
+</td>
+<td class="py-3 px-3 text-center">
+<span class="inline-flex items-center justify-center px-2 py-0.5 rounded text-[11px] font-mono font-semibold bg-[#CFE8D5] text-[#18522A]">
+                      5 deals
+                    </span>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold bg-[#CFE8D5] text-[#18522A]">
+<span class="material-symbols-outlined text-[13px]">verified</span>
+                      Charte Validée
+                    </span>
+</td>
+<td class="py-3 pr-4 pl-3 text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded hover:bg-surface-container-high text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-high text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[16px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4: Grant Thornton Advisory Afrique -->
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer group">
+<td class="py-3 pl-4 pr-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-bold text-caption tracking-tight shrink-0 shadow-xs">
+                        GT
+                      </div>
+<div class="flex flex-col min-w-0">
+<span class="font-semibold text-on-surface text-label-sm group-hover:text-primary transition-colors truncate">Grant Thornton Advisory Afrique</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-caption text-caption text-on-surface-variant">Revendeur Agréé Tier-1</span>
+<span class="text-outline font-mono text-[10px]">• PRT-ADV-002</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold bg-[#143326] text-primary-fixed">
+<span class="material-symbols-outlined text-[13px] text-[#F3E3A0]">hotel_class</span>
+                      Partner Plus
+                    </span>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">Clients Régulés PSEE</span>
+<span class="text-caption font-caption text-on-surface-variant">Audit Bâle II/III</span>
+</div>
+</td>
+<td class="py-3 px-3 whitespace-nowrap">
+<div class="flex items-center gap-1.5 font-medium text-primary">
+<span class="material-symbols-outlined text-[16px]">domain</span>
+<span>12 institutions</span>
+</div>
+</td>
+<td class="py-3 px-3 text-right tabular-nums whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-mono font-bold text-on-surface">54 200 000 F</span>
+<span class="text-caption font-caption text-on-surface-variant font-mono">~82 600 €</span>
+</div>
+</td>
+<td class="py-3 px-3 text-center">
+<span class="inline-flex items-center justify-center px-2 py-0.5 rounded text-[11px] font-mono font-bold bg-[#CFE8D5] text-[#18522A]">
+                      11 deals
+                    </span>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold bg-[#CFE8D5] text-[#18522A]">
+<span class="material-symbols-outlined text-[13px]">verified</span>
+                      Charte Validée
+                    </span>
+</td>
+<td class="py-3 pr-4 pl-3 text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded hover:bg-surface-container-high text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-high text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[16px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5: Abidjan Impact Hub -->
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer group">
+<td class="py-3 pl-4 pr-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-surface-container-highest text-on-surface flex items-center justify-center font-bold text-caption tracking-tight shrink-0 shadow-xs">
+                        AIH
+                      </div>
+<div class="flex flex-col min-w-0">
+<span class="font-semibold text-on-surface text-label-sm group-hover:text-primary transition-colors truncate">Abidjan Impact Hub</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-caption text-caption text-on-surface-variant">Incubateur Impact</span>
+<span class="text-outline font-mono text-[10px]">• PRT-CI-019</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-surface-container-high text-on-surface-variant">
+                      Partner Standard
+                    </span>
+</td>
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">Agritech &amp; Fintech #4</span>
+<span class="text-caption font-caption text-error font-medium">Clôture J-12</span>
+</div>
+</td>
+<td class="py-3 px-3 whitespace-nowrap">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">hub</span>
+<span>19 startups</span>
+</div>
+</td>
+<td class="py-3 px-3 text-right tabular-nums whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-mono font-semibold text-on-surface">14 500 000 F</span>
+<span class="text-caption font-caption text-on-surface-variant font-mono">~22 100 €</span>
+</div>
+</td>
+<td class="py-3 px-3 text-center">
+<span class="inline-flex items-center justify-center px-2 py-0.5 rounded text-[11px] font-mono font-semibold bg-[#F3E3A0] text-[#705106]">
+                      3 deals
+                    </span>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F3E3A0] text-[#705106]">
+<span class="material-symbols-outlined text-[13px]">pending</span>
+                      En attente validation
+                    </span>
+</td>
+<td class="py-3 pr-4 pl-3 text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded hover:bg-surface-container-high text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-high text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[16px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Pagination & Ledger Summary Footer -->
+<div class="px-space-md py-space-sm bg-surface-container-low flex flex-col sm:flex-row items-center justify-between text-caption font-caption text-on-surface-variant gap-2">
+<div class="flex items-center gap-2">
+<span>Affichage de <strong>1 à 5</strong> sur <strong>24</strong> partenaires actifs</span>
+<span class="text-outline">•</span>
+<span class="font-mono text-[10px]">Registry Hash: 0x98f2..44e1 (BCEAO Validated)</span>
+</div>
+<div class="flex items-center gap-1">
+<button class="px-2 py-1 bg-surface-container-lowest rounded text-on-surface disabled:opacity-50" disabled="">Précédent</button>
+<button class="px-2.5 py-1 bg-primary text-on-primary rounded font-semibold">1</button>
+<button class="px-2.5 py-1 bg-surface-container-lowest hover:bg-surface-container-high rounded text-on-surface">2</button>
+<button class="px-2.5 py-1 bg-surface-container-lowest hover:bg-surface-container-high rounded text-on-surface">3</button>
+<button class="px-2 py-1 bg-surface-container-lowest hover:bg-surface-container-high rounded text-on-surface">Suivant</button>
+</div>
+</div>
+</div>
+<!-- Deal Registration & Governance Rule Callout Banner -->
+<div class="bg-primary/5 p-space-md rounded-lg flex items-start gap-space-md">
+<div class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm font-semibold text-primary">Règle de Préséance &amp; Conflit d'Apport d'Affaires</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Toute déclaration d'opportunité (Deal Registration) enregistrée par un incubateur ou revendeur agréé bénéficie d'une exclusivité opposable de <strong>90 jours civils</strong>. En cas de double attribution détectée par le moteur GRC, le comité de médiation de Maître S. Ndiaye statue sous 48h selon le registre horodaté RFC 3161.
+            </p>
+</div>
+</div>
+</div>
+<!-- Right: Detailed Partner Inspection Sheet / Slide-over Drawer (Spans 4 columns) -->
+<div class="xl:col-span-4 bg-surface-container-lowest rounded-lg shadow-sm flex flex-col overflow-hidden sticky top-20">
+<!-- Drawer Header -->
+<div class="p-space-lg bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded text-[11px] font-mono font-bold bg-[#143326] text-primary-fixed">PRT-SN-004</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold bg-[#CFE8D5] text-[#18522A]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#18522A]"></span>
+                Contrat Actif
+              </span>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface p-1 rounded hover:bg-surface-container-high" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="flex items-center gap-space-md mt-1">
+<div class="w-12 h-12 rounded bg-primary-container text-on-primary flex items-center justify-center font-bold text-headline-sm shrink-0">
+              DIH
+            </div>
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface leading-tight">Dakar Innovation Hub</h2>
+<span class="text-body-sm font-body-sm text-on-surface-variant">Pôle d'Accélération Fintech &amp; RegTech Régionale</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2 mt-2 pt-2 bg-surface-container-lowest p-2 rounded">
+<div class="flex flex-col">
+<span class="font-caption text-caption text-on-surface-variant uppercase">Account Manager</span>
+<span class="font-label-sm text-label-sm font-semibold text-primary">A. Ndiaye (Staff G1)</span>
+</div>
+<div class="flex flex-col">
+<span class="font-caption text-caption text-on-surface-variant uppercase">Échéance Cadre</span>
+<span class="font-label-sm text-label-sm font-semibold text-on-surface font-mono">31/12/2027</span>
+</div>
+</div>
+</div>
+<!-- Drawer Content Sections -->
+<div class="p-space-lg flex flex-col gap-space-lg overflow-y-auto max-h-[calc(100vh-280px)]">
+<!-- Section 1: Conditions de Cohorte & Distribution -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-primary flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">account_tree</span>
+                Conditions de Cohorte &amp; Facturation
+              </span>
+<span class="text-caption font-caption text-secondary font-medium">B2B2C Direct</span>
+</div>
+<div class="bg-surface-container-low p-space-md rounded flex flex-col gap-space-sm">
+<div class="flex flex-col">
+<span class="font-caption text-caption text-on-surface-variant">Mode de distribution</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">Subvention intégrale Incubateur (100% startups)</span>
+</div>
+<div class="flex flex-col">
+<span class="font-caption text-caption text-on-surface-variant">Tiers Payeur Officiel</span>
+<span class="font-body-sm text-body-sm font-mono text-on-surface">Dakar Innovation Hub SAS (Compte Direct #DK-9901)</span>
+</div>
+<div class="flex flex-col">
+<span class="font-caption text-caption text-on-surface-variant">Tarification Négociée</span>
+<div class="flex items-baseline justify-between mt-0.5">
+<span class="font-body-sm text-body-sm font-bold text-primary">Pack Startup Edition : 35 000 FCFA / startup / mois</span>
+<span class="px-1.5 py-0.2 rounded text-[10px] font-bold bg-[#CFE8D5] text-[#18522A]">-30% volume</span>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-caption text-caption text-on-surface-variant">Durée de prise en charge contractuelle</span>
+<span class="font-body-sm text-body-sm text-on-surface">12 mois fermes, puis bascule automatique vers abonnement direct startup.</span>
+</div>
+</div>
+</div>
+<!-- Section 2: Validation de la Charte de Marque & Co-Branding -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-primary flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">branding_watermark</span>
+                Gouvernance de Marque &amp; Co-Branding
+              </span>
+<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[10px] font-bold bg-[#CFE8D5] text-[#18522A]">
+                Conforme
+              </span>
+</div>
+<div class="bg-surface-container-low p-space-md rounded flex flex-col gap-2.5">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">verified</span>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm font-medium text-on-surface">Approbation Comité Éthique &amp; Marque</span>
+<span class="font-caption text-caption text-on-surface-variant">Validé le 14/01/2027 sous réf. BRD-2027-DKR</span>
+</div>
+</div>
+<div class="text-caption font-caption text-on-surface-variant">
+<strong>Autorisation concédée :</strong> Co-branding certifié sur les passeports de conformité et audits investisseurs émis par les 48 startups de la promotion WAEMU.
+              </div>
+<div class="p-2 bg-surface-container-lowest rounded flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-primary text-[18px]">picture_as_pdf</span>
+<span class="font-body-sm text-body-sm font-mono truncate">Charte_CoBranding_DIH_2027.pdf</span>
+</div>
+<span class="text-[10px] font-mono text-secondary font-semibold shrink-0">eIDAS Validé</span>
+</div>
+</div>
+</div>
+<!-- Section 3: Procédure de Sortie & Réversibilité (Exit Process) -->
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-md text-label-md font-bold text-primary flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">swap_horizontal_circle</span>
+              Procédure de Sortie &amp; Réversibilité (Exit Process)
+            </span>
+<div class="bg-surface-container-low p-space-md rounded flex flex-col gap-2">
+<div class="flex justify-between items-start text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Préavis contractuel :</span>
+<span class="font-semibold text-on-surface font-mono">90 jours fermes</span>
+</div>
+<div class="flex flex-col gap-1 text-body-sm font-body-sm mt-1">
+<span class="text-on-surface-variant font-caption text-caption uppercase">Continuité des Preuves GRC</span>
+<p class="text-body-sm text-on-surface">
+                  Maintien gratuit de l'accès en <strong>lecture seule pendant 6 mois</strong> pour toutes les startups sortantes de la cohorte.
+                </p>
+</div>
+<div class="flex items-center gap-2 mt-1 p-2 bg-[#CFE8D5]/60 rounded text-[11px] text-[#18522A]">
+<span class="material-symbols-outlined text-[16px]">inventory</span>
+<span>Export scellé WORM certifié remis à la fin du mandat.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Drawer Action Footer -->
+<div class="p-space-md bg-surface-container-low flex items-center justify-between gap-space-sm shrink-0">
+<button class="h-9 px-3 bg-surface-container-lowest text-on-surface hover:bg-surface-container-high rounded font-label-sm text-label-sm font-medium flex items-center gap-1.5 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+<span>Modifier</span>
+</button>
+<div class="flex items-center gap-2">
+<button class="h-9 px-3 bg-surface-container-lowest text-on-surface hover:bg-surface-container-high rounded font-label-sm text-label-sm font-medium flex items-center gap-1.5 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">history</span>
+<span>Audit</span>
+</button>
+<button class="h-9 px-3 bg-primary text-on-primary hover:bg-[#143326] rounded font-label-sm text-label-sm font-semibold flex items-center gap-1.5 shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">post_add</span>
+<span>Générer avenant</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Institutional Footer & Synchronisation Proof -->
+<div class="py-space-md flex flex-col md:flex-row items-center justify-between gap-2 text-caption font-caption text-on-surface-variant bg-surface-container-lowest p-space-md rounded-lg shadow-sm">
+<div class="flex items-center gap-3">
+<span class="inline-flex items-center gap-1 text-secondary font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+          Registre des Alliances Synchronisé (RFC 3161)
+        </span>
+<span class="text-outline">•</span>
+<span>Dernier contrôle d'intégrité : <strong>27/02/2027 10:14:22 GMT</strong></span>
+</div>
+<div class="flex items-center gap-4">
+<span>Horodatage officiel UEMOA / CEMAC</span>
+<span class="font-mono text-[10px] text-primary font-bold">SHA256: e82d3..c001f</span>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

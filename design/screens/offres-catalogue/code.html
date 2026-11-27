@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-bright": "#f9faf8", "on-surface": "#191c1b", "tertiary-fixed": "#ffdad8", "on-primary-fixed-variant": "#274e3d", "background": "#f9faf8", "surface-container": "#edeeec", "surface-dim": "#d9dad8", "on-secondary-fixed-variant": "#0e5138", "tertiary-container": "#5a302f", "secondary-container": "#aeeecb", "surface-tint": "#3f6653", "error-container": "#ffdad6", "on-tertiary-fixed-variant": "#673a39", "on-surface-variant": "#414844", "on-error": "#ffffff", "primary-fixed": "#c1ecd4", "surface": "#f9faf8", "on-primary-fixed": "#002114", "outline": "#717973", "on-secondary": "#ffffff", "surface-container-lowest": "#ffffff", "tertiary-fixed-dim": "#f5b7b4", "secondary-fixed": "#b1f0ce", "outline-variant": "#c1c8c2", "on-secondary-fixed": "#002114", "surface-container-high": "#e7e8e6", "on-tertiary-fixed": "#331111", "on-primary-container": "#86af99", "on-secondary-container": "#316e52", "on-tertiary": "#ffffff", "primary-fixed-dim": "#a5d0b9", "secondary-fixed-dim": "#95d4b3", "secondary": "#2c694e", "on-error-container": "#93000a", "tertiary": "#401b1b", "on-background": "#191c1b", "on-tertiary-container": "#d29895", "error": "#ba1a1a", "surface-container-low": "#f3f4f2", "primary": "#012d1d", "surface-container-highest": "#e2e3e1", "inverse-primary": "#a5d0b9", "inverse-surface": "#2e3130", "surface-variant": "#e2e3e1", "on-primary": "#ffffff", "inverse-on-surface": "#f0f1ef", "primary-container": "#1b4332" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xl": "1.25rem", "margin": "1rem", "gutter-desktop": "1.5rem", "margin-desktop": "2rem", "space-md": "0.75rem", "space-lg": "1rem", "gutter": "1rem", "space-2xl": "1.5rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "space-3xl": "2rem", "space-4xl": "3rem" }, "fontFamily": { "headline-lg": ["IBM Plex Sans"], "caption": ["IBM Plex Sans"], "label-md": ["IBM Plex Sans"], "headline-xl": ["IBM Plex Sans"], "label-sm": ["IBM Plex Sans"], "body-lg": ["IBM Plex Sans"], "body-md": ["IBM Plex Sans"], "headline-sm": ["IBM Plex Sans"], "body-sm": ["IBM Plex Sans"], "headline-md": ["IBM Plex Sans"] }, "fontSize": { "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "caption": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }], "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "21px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "headline-md": ["22px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600" }] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-[#143326] text-on-primary z-50 flex flex-col justify-between overflow-y-auto"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center justify-between border-b border-primary-container bg-[#0e241b]"><div class="flex items-center space-x-space-sm"><span class="material-symbols-outlined text-primary-fixed">shield_with_house</span><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-primary tracking-tight leading-none">Govern One</span><span class="font-caption text-caption text-primary-fixed-dim uppercase tracking-wider mt-0.5">Ingénierie GRC</span></div></div><span class="material-symbols-outlined text-on-primary-container text-[18px]">terminal</span></div><nav class="px-space-md py-space-md space-y-space-md" data-active-classes="bg-primary-container text-on-primary font-semibold"><div class="space-y-space-xs"><div class="px-space-sm py-1 font-caption text-caption text-primary-fixed-dim uppercase tracking-wider">Contenu Réglementaire</div><div class="space-y-0.5"><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="file-de-travail" href="#">File de travail</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="textes-sources" href="#">Textes sources</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="obligations" href="#">Obligations</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="packs" href="#">Packs</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="publications" href="#">Publications</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="revues-et-sla" href="#">Revues &amp; SLA</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="kpi-et-velocite" href="#">KPI &amp; Vélocité</a></div></div><div class="space-y-space-xs"><div class="px-space-sm py-1 font-caption text-caption text-primary-fixed-dim uppercase tracking-wider">Clients &amp; Offres</div><div class="space-y-0.5"><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="tenants-et-deploiements" href="#">Tenants &amp; Déploiements</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="catalogue-d-offres" href="#">Catalogue d'offres</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="abonnements-et-souscriptions" href="#">Abonnements &amp; Souscriptions</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="facturation" href="#">Facturation</a></div></div><div class="space-y-space-xs"><div class="px-space-sm py-1 font-caption text-caption text-primary-fixed-dim uppercase tracking-wider">Écosystème</div><div class="space-y-0.5"><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="partenaires" href="#">Partenaires</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="commissions" href="#">Commissions</a></div></div><div class="space-y-space-xs"><div class="px-space-sm py-1 font-caption text-caption text-primary-fixed-dim uppercase tracking-wider">Opérations &amp; Support</div><div class="space-y-0.5"><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="support-et-tickets" href="#">Support &amp; Tickets</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="customer-success" href="#">Customer Success</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="supervision-ia" href="#">Supervision IA</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="plateforme-et-audit-logs" href="#">Plateforme &amp; Audit logs</a></div></div></nav></div><div class="p-space-md border-t border-primary-container bg-[#0e241b]"><div class="flex items-center justify-between text-primary-fixed-dim font-caption text-caption"><div class="flex items-center space-x-1.5"><span class="w-2 h-2 rounded-full bg-secondary-fixed animate-pulse"></span><span>BCEAO / COBAC sync</span></div><span class="font-mono text-[10px]">v3.4.1</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest border-b border-surface-variant z-40 flex items-center justify-between px-space-xl"><div class="flex items-center space-x-space-md"><div class="flex items-center space-x-space-sm"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">Govern One</span><span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold tracking-wide bg-[#FEF3C7] text-[#92400E] border border-[#FCD34D]"><span class="w-1.5 h-1.5 rounded-full bg-[#D97706] mr-1.5"></span>CONSOLE INTERNE</span></div><span class="h-4 w-px bg-surface-variant"></span><div class="inline-flex items-center space-x-1.5 px-2 py-1 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm"><span class="material-symbols-outlined text-[14px] text-secondary">dns</span><span class="font-mono font-medium text-[11px]">PROD • Back-office</span></div></div><div class="flex items-center space-x-space-lg"><button class="flex items-center justify-between w-64 px-space-sm py-1.5 rounded bg-surface-container-low border border-surface-variant text-on-surface-variant text-label-sm hover:border-outline transition-colors" type="button"><div class="flex items-center space-x-space-xs"><span class="material-symbols-outlined text-[18px]">search</span><span>Rechercher corpus, règle...</span></div><kbd class="px-1.5 py-0.5 rounded bg-surface-container-highest text-[10px] font-mono text-on-surface-variant border border-outline-variant">Ctrl+K</kbd></button><div class="flex items-center space-x-space-sm"><button class="relative p-1.5 rounded hover:bg-surface-container transition-colors text-on-surface-variant" title="Notifications système" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error"></span></button><span class="h-6 w-px bg-surface-variant"></span><div class="flex items-center space-x-space-sm"><div class="text-right"><div class="font-label-md text-label-md font-semibold text-on-surface leading-tight">Maître S. Ndiaye</div><div class="font-caption text-caption text-secondary font-medium leading-none mt-0.5">Staff / Ingénieur Réglementaire</div></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-16 bg-surface"><div class="flex flex-col w-full">
+<!-- Top Command Context Bar -->
+<div class="bg-surface-container-lowest px-space-2xl py-space-xl">
+<!-- Breadcrumb & Status Pill -->
+<div class="flex flex-wrap items-center justify-between gap-y-space-sm mb-space-md">
+<div class="flex items-center space-x-2 font-caption text-caption text-on-surface-variant uppercase tracking-wider">
+<span>Clients &amp; offres</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-secondary font-semibold">Catalogue des offres commerciales &amp; packs tarifaires</span>
+</div>
+<div class="inline-flex items-center space-x-2 px-2.5 py-1 rounded bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-mono text-[11px] font-semibold">RÉFÉRENTIEL TARIF-v2027.1 • SCEAU CONFORME</span>
+</div>
+</div>
+<!-- Title & Sovereign Action Controls -->
+<div class="flex flex-col xl:flex-row xl:items-end justify-between gap-space-lg">
+<div class="max-w-3xl">
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight font-bold">
+          Catalogue d'offres &amp; Grille Tarifaire Versionnée
+        </h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1.5">
+          Supervision des formules de souscription, plafonds contractuels, quotas Govern AI et gestion du cycle de vie des offres (v2027.1 en vigueur).
+        </p>
+</div>
+<!-- Action Cluster -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<!-- Currency Segmented Control -->
+<div class="inline-flex items-center p-1 rounded-lg bg-surface-container text-on-surface-variant text-label-sm">
+<button class="px-3 py-1 rounded text-[12px] font-semibold bg-surface-container-lowest text-primary shadow-sm transition-all" id="btn-curr-xof" onclick="setCurrency('xof')" type="button">
+            FCFA (XOF)
+          </button>
+<button class="px-3 py-1 rounded text-[12px] font-medium hover:text-on-surface transition-all" id="btn-curr-eur" onclick="setCurrency('eur')" type="button">
+            EUR (€)
+          </button>
+<button class="px-3 py-1 rounded text-[12px] font-medium hover:text-on-surface transition-all flex items-center space-x-1" id="btn-curr-both" onclick="setCurrency('both')" type="button">
+<span>Double affichage</span>
+<span class="font-mono text-[10px] text-secondary">BCEAO</span>
+</button>
+</div>
+<button class="inline-flex items-center space-x-2 px-space-md py-2 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">history</span>
+<span>Historique des versions (v2025 - v2027)</span>
+</button>
+<button class="inline-flex items-center space-x-2 px-space-lg py-2 rounded-lg bg-primary hover:bg-[#143326] text-on-primary font-label-md text-label-md shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span class="font-semibold">+ Nouvelle version d'offre</span>
+</button>
+</div>
+</div>
+<!-- Official BCEAO Conversion Ticker -->
+<div class="mt-space-md pt-space-sm flex items-center justify-between text-on-surface-variant font-caption text-caption">
+<div class="flex items-center space-x-3">
+<span class="inline-flex items-center space-x-1.5 font-mono text-[11px] text-secondary font-medium">
+<span class="material-symbols-outlined text-[14px]">account_balance</span>
+<span>PARITÉ LÉGALE BCEAO OBLIGATOIRE : 1 EUR = 655,957 XOF</span>
+</span>
+<span class="text-surface-dim">/</span>
+<span class="text-on-surface-variant">Dernier arbitrage tarifaire : Directoire GRC du 08 Janvier 2027</span>
+</div>
+<div class="flex items-center space-x-2 font-mono text-[11px]">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span>4 formules au barème actif • 2 formules en dépréciation encadrée</span>
+</div>
+</div>
+</div>
+<div class="px-space-2xl py-space-xl space-y-space-2xl">
+<!-- Sovereign KPI Metric Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- KPI 1 -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div>
+<div class="font-caption text-caption text-on-surface-variant uppercase tracking-wider font-semibold">Formules Actives au catalogue</div>
+<div class="font-headline-lg text-headline-lg text-on-surface font-bold mt-1">4 plans</div>
+</div>
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">layers</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-on-surface-variant font-caption text-caption">
+<span>Essential, Growth, Régulée, Sovereign</span>
+<span class="font-mono font-semibold text-secondary">+2 addons</span>
+</div>
+</div>
+<!-- KPI 2 -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div>
+<div class="font-caption text-caption text-on-surface-variant uppercase tracking-wider font-semibold">ARR Souscrit global</div>
+<div class="font-headline-lg text-headline-lg text-on-surface font-bold mt-1 font-mono tracking-tight">1 485 M <span class="text-label-md font-sans font-normal text-on-surface-variant">XOF</span></div>
+</div>
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">trending_up</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-on-surface-variant font-caption text-caption">
+<span class="font-mono">≈ 2 264 000 € / an consolidé</span>
+<span class="text-secondary font-semibold font-mono">+18.4% YoY</span>
+</div>
+</div>
+<!-- KPI 3 -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div>
+<div class="font-caption text-caption text-on-surface-variant uppercase tracking-wider font-semibold">Plan le plus souscrit</div>
+<div class="font-headline-lg text-headline-lg text-primary font-bold mt-1">Régulée</div>
+</div>
+<div class="w-9 h-9 rounded-lg bg-primary-fixed/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-on-surface-variant font-caption text-caption">
+<span>48 % des tenants actifs</span>
+<span class="font-mono text-primary font-semibold">41 entités bancaires</span>
+</div>
+</div>
+<!-- KPI 4 -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div>
+<div class="font-caption text-caption text-on-surface-variant uppercase tracking-wider font-semibold">Version catalogue courante</div>
+<div class="font-headline-lg text-headline-lg text-on-surface font-bold mt-1 font-mono">v2027.1</div>
+</div>
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-on-surface-variant font-caption text-caption">
+<span>Publiée le 15/01/2027</span>
+<span class="inline-flex items-center px-1.5 py-0.5 rounded bg-surface-container-highest text-on-surface font-semibold text-[10px]">Scellée</span>
+</div>
+</div>
+</div>
+<!-- Comparative Plans Grid (4 Versioned Plans) -->
+<div class="space-y-space-lg">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">Grille comparative des offres contractuelles</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Plafonds d'utilisation juridique, quotas d'intelligence réglementaire et niveaux d'engagement de service (SLA).</p>
+</div>
+<div class="flex items-center space-x-2">
+<span class="font-caption text-caption text-on-surface-variant uppercase tracking-wider font-medium">Filtrer l'affichage :</span>
+<span class="inline-flex items-center px-2 py-1 rounded bg-surface-container text-on-surface font-label-sm text-label-sm">Secteur Banque &amp; Assurance</span>
+</div>
+</div>
+<!-- 4 Columns Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-space-lg items-stretch">
+<!-- CARD 1: ESSENTIAL -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<!-- Header Bar -->
+<div class="p-space-xl bg-surface-container-low rounded-t-xl">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-[#CFE8D5] text-[#18522A]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#18522A] mr-1.5"></span>Actif • v2.3
+                </span>
+<span class="font-mono text-caption text-caption text-on-surface-variant">RÉF: OFF-ESS-23</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold">Essential</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Startups, PME &amp; Fintechs en amorçage (Zone UEMOA / OHADA)</p>
+<!-- Pricing Block -->
+<div class="mt-space-lg pt-space-md">
+<div class="font-headline-lg text-headline-lg text-on-surface font-bold font-mono tracking-tight price-val" data-both="1 500 000 XOF (2 287 €)" data-eur="2 287 €" data-xof="1 500 000 XOF">
+                  1 500 000 XOF
+                </div>
+<div class="font-caption text-caption text-on-surface-variant">
+<span class="price-sub">HT / an</span> • Facturation annuelle ou semestrielle
+                </div>
+</div>
+</div>
+<!-- Features In-Depth Matrix -->
+<div class="p-space-xl space-y-space-md">
+<div class="font-caption text-caption uppercase text-on-surface-variant tracking-wider font-semibold">Plafonds &amp; Spécifications</div>
+<div class="space-y-space-sm text-body-sm text-body-sm">
+<!-- User Seats -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Utilisateurs inclus</div>
+<div class="font-semibold text-on-surface mt-0.5">Jusqu'à 5 utilisateurs inclus</div>
+<div class="font-caption text-caption text-secondary mt-0.5">Option +5 : 300 000 XOF / an</div>
+</div>
+<!-- Juridical Entities -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Entités / Filiales</div>
+<div class="font-semibold text-on-surface mt-0.5">1 entité juridique unique</div>
+<div class="font-caption text-caption text-on-surface-variant mt-0.5">Pas de consolidation multi-pays</div>
+</div>
+<!-- Regulatory Packs -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Packs réglementaires inclus</div>
+<div class="font-semibold text-on-surface mt-0.5">1 pack standard au choix</div>
+<div class="font-caption text-caption text-on-surface-variant mt-0.5">ex. RGPD/CDP ou Cyber Starter</div>
+</div>
+<!-- Premium Packs -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Packs Premium sectoriels</div>
+<div class="font-medium text-on-surface-variant mt-0.5">Non inclus (Option à la carte)</div>
+</div>
+<!-- AI Regulatory Quotas -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="flex items-center justify-between text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">
+<span>Quota Govern AI</span>
+<span class="font-mono text-primary font-bold">100 req/mois</span>
+</div>
+<div class="font-semibold text-on-surface mt-0.5">100 requêtes réglementaires / mois</div>
+<div class="w-full bg-surface-container-highest rounded-full h-1.5 mt-2">
+<div class="bg-secondary h-1.5 rounded-full" style="width: 15%"></div>
+</div>
+</div>
+<!-- Cloud & Sovereignty -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Hébergement &amp; Souveraineté</div>
+<div class="font-medium text-on-surface mt-0.5">Cloud partagé certifié ISO 27001</div>
+<div class="font-caption text-caption text-secondary mt-0.5">Zone Dakar / Abidjan</div>
+</div>
+<!-- SLA & Support -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Support &amp; SLA Garanti</div>
+<div class="font-medium text-on-surface mt-0.5">Support e-mail standard</div>
+<div class="font-mono text-caption text-caption text-on-surface-variant font-medium mt-0.5">SLA contractuel : 48h ouvrées</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Action Buttons -->
+<div class="p-space-xl pt-0">
+<div class="flex items-center space-x-2">
+<button class="flex-1 py-2 px-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors text-center font-medium" type="button">
+                Modifier version
+              </button>
+<button class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant transition-colors" title="Dupliquer" type="button">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+<button class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant transition-colors" title="Plus d'actions" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- CARD 2: GROWTH -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<!-- Header Bar -->
+<div class="p-space-xl bg-surface-container-low rounded-t-xl">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-[#CFE8D5] text-[#18522A]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#18522A] mr-1.5"></span>Actif • v3.1
+                </span>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-semibold tracking-wide bg-secondary-fixed text-on-secondary-fixed">
+                  RECOMMANDÉ SCALE-UPS
+                </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold">Growth</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Établissements de paiement, EME &amp; Entreprises de taille intermédiaire</p>
+<!-- Pricing Block -->
+<div class="mt-space-lg pt-space-md">
+<div class="font-headline-lg text-headline-lg text-on-surface font-bold font-mono tracking-tight price-val" data-both="4 500 000 XOF (6 860 €)" data-eur="6 860 €" data-xof="4 500 000 XOF">
+                  4 500 000 XOF
+                </div>
+<div class="font-caption text-caption text-on-surface-variant">
+<span class="price-sub">HT / an</span> • Facturation annuelle ou semestrielle
+                </div>
+</div>
+</div>
+<!-- Features In-Depth Matrix -->
+<div class="p-space-xl space-y-space-md">
+<div class="font-caption text-caption uppercase text-on-surface-variant tracking-wider font-semibold">Plafonds &amp; Spécifications</div>
+<div class="space-y-space-sm text-body-sm text-body-sm">
+<!-- User Seats -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Utilisateurs inclus</div>
+<div class="font-semibold text-on-surface mt-0.5">Jusqu'à 20 utilisateurs inclus</div>
+<div class="font-caption text-caption text-on-surface-variant mt-0.5">Contrôleurs, Juristes, DPO &amp; Auditeurs</div>
+</div>
+<!-- Juridical Entities -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Entités / Filiales</div>
+<div class="font-semibold text-on-surface mt-0.5">Jusqu'à 3 filiales territoriales</div>
+<div class="font-caption text-caption text-secondary mt-0.5">Consolidation sous-régionale UEMOA</div>
+</div>
+<!-- Regulatory Packs -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Packs réglementaires inclus</div>
+<div class="font-semibold text-on-surface mt-0.5">2 packs standards inclus</div>
+<div class="font-caption text-caption text-on-surface-variant mt-0.5">Protection des données + LCB-FT de base</div>
+</div>
+<!-- Premium Packs -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Packs Premium sectoriels</div>
+<div class="font-semibold text-secondary mt-0.5">1 pack premium inclus</div>
+<div class="font-caption text-caption text-on-surface-variant mt-0.5">ex. Pack BCEAO Circulaire 04/2021</div>
+</div>
+<!-- AI Regulatory Quotas -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="flex items-center justify-between text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">
+<span>Quota Govern AI</span>
+<span class="font-mono text-primary font-bold">500 req/mois</span>
+</div>
+<div class="font-semibold text-on-surface mt-0.5">500 requêtes / mois + Transcodage</div>
+<div class="w-full bg-surface-container-highest rounded-full h-1.5 mt-2">
+<div class="bg-secondary h-1.5 rounded-full" style="width: 38%"></div>
+</div>
+</div>
+<!-- Cloud & Sovereignty -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Hébergement &amp; Souveraineté</div>
+<div class="font-medium text-on-surface mt-0.5">Cloud souverain dédié multi-tenant</div>
+<div class="font-caption text-caption text-secondary mt-0.5">Chiffrement matériel HSM local</div>
+</div>
+<!-- SLA & Support -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Support &amp; SLA Garanti</div>
+<div class="font-medium text-on-surface mt-0.5">Support prioritaire &amp; Account Mgr</div>
+<div class="font-mono text-caption text-caption text-on-surface-variant font-medium mt-0.5">SLA contractuel : 12h ouvrées</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Action Buttons -->
+<div class="p-space-xl pt-0">
+<div class="flex items-center space-x-2">
+<button class="flex-1 py-2 px-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors text-center font-medium" type="button">
+                Modifier version
+              </button>
+<button class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant transition-colors" title="Dupliquer" type="button">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+<button class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant transition-colors" title="Plus d'actions" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- CARD 3: RÉGULÉE (Flagship Sovereign Institutional) -->
+<div class="rounded-xl bg-surface-container-lowest shadow-md flex flex-col justify-between relative bg-gradient-to-b from-primary-fixed/10 via-surface-container-lowest to-surface-container-lowest">
+<!-- Active institutional badge bar top overlay -->
+<div class="h-1.5 w-full bg-primary rounded-t-xl"></div>
+<div>
+<!-- Header Bar -->
+<div class="p-space-xl bg-surface-container-low/80">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-[#CFE8D5] text-[#18522A]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#18522A] mr-1.5"></span>Actif • v4.0
+                </span>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold tracking-wide bg-primary text-on-primary">
+                  STANDARD BANCAIRE &amp; CIMA
+                </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary font-bold">Régulée</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Banques commerciales, Compagnies d'assurance CIMA, SFD Tier-1</p>
+<!-- Pricing Block -->
+<div class="mt-space-lg pt-space-md">
+<div class="font-headline-lg text-headline-lg text-primary font-bold font-mono tracking-tight price-val" data-both="18 500 000 XOF (28 200 €)" data-eur="28 200 €" data-xof="18 500 000 XOF">
+                  18 500 000 XOF
+                </div>
+<div class="font-caption text-caption text-on-surface-variant">
+<span class="price-sub">HT / an</span> • Facturation annuelle à terme échu
+                </div>
+</div>
+</div>
+<!-- Features In-Depth Matrix -->
+<div class="p-space-xl space-y-space-md">
+<div class="font-caption text-caption uppercase text-primary tracking-wider font-bold">Plafonds Prudentiels &amp; Modules Dédiés</div>
+<div class="space-y-space-sm text-body-sm text-body-sm">
+<!-- User Seats -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Utilisateurs inclus</div>
+<div class="font-bold text-primary mt-0.5">Utilisateurs illimités</div>
+<div class="font-caption text-caption text-secondary mt-0.5">RBAC bancaire strict, piste d'audit certifiée</div>
+</div>
+<!-- Juridical Entities -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Entités / Filiales</div>
+<div class="font-semibold text-on-surface mt-0.5">Jusqu'à 10 entités / filiales</div>
+<div class="font-caption text-caption text-on-surface-variant mt-0.5">Tableaux de bord consolidés groupe</div>
+</div>
+<!-- Regulatory Packs -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Packs réglementaires inclus</div>
+<div class="font-semibold text-primary mt-0.5">Tous packs BCEAO / COBAC / CIMA</div>
+<div class="font-caption text-caption text-on-surface-variant mt-0.5">Mises à jour automatiques au J+0 de publication</div>
+</div>
+<!-- Premium Packs -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Packs Internationaux</div>
+<div class="font-semibold text-secondary mt-0.5">DORA, ISO 27001:2022, PCI-DSS</div>
+<div class="font-caption text-caption text-on-surface-variant mt-0.5">Transposition aux normes locales</div>
+</div>
+<!-- AI Regulatory Quotas -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="flex items-center justify-between text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">
+<span>Quota Govern AI</span>
+<span class="font-mono text-primary font-bold">2 500 req/mois</span>
+</div>
+<div class="font-semibold text-on-surface mt-0.5">2 500 requêtes + Sandbox étanche</div>
+<div class="w-full bg-surface-container-highest rounded-full h-1.5 mt-2">
+<div class="bg-primary h-1.5 rounded-full" style="width: 72%"></div>
+</div>
+</div>
+<!-- Advanced Modules -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Modules avancés inclus</div>
+<div class="font-medium text-on-surface mt-0.5">Whistleblowing, TPRM Tiers, PV Comité Audit</div>
+<div class="font-caption text-caption text-secondary mt-0.5">Horodatage cryptographique RFC 3161</div>
+</div>
+<!-- Cloud & Sovereignty -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Hébergement &amp; Souveraineté</div>
+<div class="font-medium text-on-surface mt-0.5">Instance isolée VPC répliquée</div>
+<div class="font-caption text-caption text-secondary mt-0.5">Datacenters UEMOA certifiés Tier III</div>
+</div>
+<!-- SLA & Support -->
+<div class="p-space-sm rounded bg-surface-container-low">
+<div class="text-on-surface-variant text-[11px] uppercase tracking-wider font-medium">Support &amp; SLA Garanti</div>
+<div class="font-semibold text-primary mt-0.5">Support 24/7 critique + Legal Engineer</div>
+<div class="font-mono text-caption text-caption text-primary font-bold mt-0.5">SLA contractuel : 2h garanti</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Action Buttons -->
+<div class="p-space-xl pt-0">
+<div class="flex items-center space-x-2">
+<button class="flex-1 py-2 px-space-sm rounded-lg bg-primary hover:bg-[#143326] text-on-primary font-label-md text-label-md transition-colors text-center font-semibold" type="button">
+                Modifier la version
+              </button>
+<button class="px-space-md py-2 rounded-lg bg-primary-fixed hover:bg-primary-fixed-dim text-on-primary-fixed font-label-md text-label-md transition-colors font-medium" title="Créer v4.1" type="button">
+                + v4.1
+              </button>
+<button class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant transition-colors" title="Plus d'actions" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- CARD 4: SOVEREIGN (States & Systemic Conglomerates) -->
+<div class="rounded-xl bg-[#0E241B] text-on-primary shadow-lg flex flex-col justify-between">
+<div>
+<!-- Header Bar -->
+<div class="p-space-xl bg-[#143326] rounded-t-xl">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-secondary text-on-primary">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed mr-1.5"></span>Actif • v2.0
+                </span>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold tracking-wide bg-primary-fixed text-on-primary-fixed">
+                  SOUVERAINETÉ NATIONALE
+                </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-primary font-bold">Sovereign</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim mt-1">Groupes systémiques, Banques centrales, Ministères &amp; Régulateurs</p>
+<!-- Pricing Block -->
+<div class="mt-space-lg pt-space-md">
+<div class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-wider font-semibold">Tarification institutionnelle</div>
+<div class="font-headline-lg text-headline-lg text-on-primary font-bold font-mono tracking-tight mt-0.5 price-val" data-both="dès 45 M XOF (68,6 k€)" data-eur="dès 68 600 €" data-xof="dès 45 000 000 XOF">
+                  dès 45 000 000 XOF
+                </div>
+<div class="font-caption text-caption text-primary-fixed-dim">
+                  Sur devis contractuel • Engagement pluri-annuel 36 mois
+                </div>
+</div>
+</div>
+<!-- Features In-Depth Matrix -->
+<div class="p-space-xl space-y-space-md">
+<div class="font-caption text-caption uppercase text-primary-fixed tracking-wider font-bold">Souveraineté &amp; Déploiements Étanches</div>
+<div class="space-y-space-sm text-body-sm text-body-sm">
+<!-- User Seats -->
+<div class="p-space-sm rounded bg-[#173a2c]">
+<div class="text-primary-fixed-dim text-[11px] uppercase tracking-wider font-medium">Utilisateurs inclus</div>
+<div class="font-bold text-on-primary mt-0.5">Illimités multi-tenants</div>
+<div class="font-caption text-caption text-primary-fixed mt-0.5">Passerelle SSO SAML 2.0 / AD / FIDO2</div>
+</div>
+<!-- Juridical Entities -->
+<div class="p-space-sm rounded bg-[#173a2c]">
+<div class="text-primary-fixed-dim text-[11px] uppercase tracking-wider font-medium">Entités / Filiales</div>
+<div class="font-bold text-on-primary mt-0.5">Illimitées pan-africaines</div>
+<div class="font-caption text-caption text-primary-fixed-dim mt-0.5">Zone UEMOA / CEMAC / Maghreb unifiée</div>
+</div>
+<!-- Regulatory Packs -->
+<div class="p-space-sm rounded bg-[#173a2c]">
+<div class="text-primary-fixed-dim text-[11px] uppercase tracking-wider font-medium">Packs réglementaires &amp; Custom</div>
+<div class="font-semibold text-primary-fixed mt-0.5">Catalogue complet + R&amp;D sur-mesure</div>
+<div class="font-caption text-caption text-primary-fixed-dim mt-0.5">Codification législative personnalisée</div>
+</div>
+<!-- Premium Packs -->
+<div class="p-space-sm rounded bg-[#173a2c]">
+<div class="text-primary-fixed-dim text-[11px] uppercase tracking-wider font-medium">Opposabilité juridique</div>
+<div class="font-semibold text-secondary-fixed mt-0.5">Certification formelle Cabinet d'Avocats</div>
+<div class="font-caption text-caption text-primary-fixed-dim mt-0.5">Garantie d'auditabilité devant juridictions</div>
+</div>
+<!-- AI Regulatory Quotas -->
+<div class="p-space-sm rounded bg-[#173a2c]">
+<div class="flex items-center justify-between text-primary-fixed-dim text-[11px] uppercase tracking-wider font-medium">
+<span>Quota Govern AI</span>
+<span class="font-mono text-secondary-fixed font-bold">ILLIMITÉ</span>
+</div>
+<div class="font-semibold text-on-primary mt-0.5">LLM souverain On-Premise étanche</div>
+<div class="w-full bg-[#274e3d] rounded-full h-1.5 mt-2">
+<div class="bg-secondary-fixed h-1.5 rounded-full" style="width: 100%"></div>
+</div>
+</div>
+<!-- Advanced Modules -->
+<div class="p-space-sm rounded bg-[#173a2c]">
+<div class="text-primary-fixed-dim text-[11px] uppercase tracking-wider font-medium">Modules régaliens</div>
+<div class="font-medium text-on-primary mt-0.5">API d'export Prudentiel automatisé Commission</div>
+<div class="font-caption text-caption text-primary-fixed-dim mt-0.5">Passerelle sécurisée e-reporting bancaire</div>
+</div>
+<!-- Cloud & Sovereignty -->
+<div class="p-space-sm rounded bg-[#173a2c]">
+<div class="text-primary-fixed-dim text-[11px] uppercase tracking-wider font-medium">Architecture d'hébergement</div>
+<div class="font-semibold text-on-primary mt-0.5">On-Premise ou Cloud Défense étanche</div>
+<div class="font-caption text-caption text-primary-fixed-dim mt-0.5">Séquestre du code source chez tiers de confiance</div>
+</div>
+<!-- SLA & Support -->
+<div class="p-space-sm rounded bg-[#173a2c]">
+<div class="text-primary-fixed-dim text-[11px] uppercase tracking-wider font-medium">Support &amp; Astreinte</div>
+<div class="font-semibold text-secondary-fixed mt-0.5">Astreinte régalienne 24/7/365</div>
+<div class="font-mono text-caption text-caption text-primary-fixed font-bold mt-0.5">SLA d'intervention : 30 minutes</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Action Buttons -->
+<div class="p-space-xl pt-0">
+<div class="flex items-center space-x-2">
+<button class="flex-1 py-2 px-space-sm rounded-lg bg-secondary hover:bg-secondary/90 text-on-primary font-label-md text-label-md transition-colors text-center font-semibold" type="button">
+                Modifier version
+              </button>
+<button class="px-space-md py-2 rounded-lg bg-[#1b4332] hover:bg-[#245741] text-primary-fixed font-label-md text-label-md transition-colors font-medium" type="button">
+                Gérer accords-cadres
+              </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Legacy / Grandfathered Plans Section -->
+<div class="space-y-space-md">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div>
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">archive</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+              Offres archivées &amp; Plans Legacy (En maintenance de contrat)
+            </h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Formules retirées du catalogue public. Les abonnements existants bénéficient d'une clause de maintien (« Grandfathering ») jusqu'au terme fixé.
+          </p>
+</div>
+<div class="flex items-center space-x-space-sm">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-mono bg-surface-container text-on-surface-variant">
+            Total souscriptions legacy : 23 tenants
+          </span>
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm transition-colors" type="button">
+            Planifier migration collective
+          </button>
+</div>
+</div>
+<!-- Tabular View of Grandfathered Offer Versions -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead class="bg-surface-container-low text-on-surface-variant uppercase tracking-wider font-caption text-caption h-10">
+<tr>
+<th class="px-space-lg">Formule &amp; Réf. Version</th>
+<th class="px-space-md">Statut Commercial</th>
+<th class="px-space-md text-right">Tarif Souscrit</th>
+<th class="px-space-md">Tenants Actifs</th>
+<th class="px-space-md">Date de Clôture Vente</th>
+<th class="px-space-md">Échéance de Maintien</th>
+<th class="px-space-md">Plan Cible de Migration</th>
+<th class="px-space-lg text-right">Actions Staff</th>
+</tr>
+</thead>
+<tbody class="text-on-surface divide-y divide-surface-container">
+<!-- Legacy Row 1 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors h-12">
+<td class="px-space-lg">
+<div class="font-semibold text-on-surface">Startup Seed v1.2</div>
+<div class="font-mono text-caption text-caption text-on-surface-variant">OFF-LEG-SEED12</div>
+</td>
+<td class="px-space-md">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-surface-container-highest text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-outline mr-1.5"></span>Archivée • Vente gelée
+                  </span>
+</td>
+<td class="px-space-md text-right font-mono font-medium">
+                  850 000 XOF <span class="text-on-surface-variant text-[11px]">/an</span>
+</td>
+<td class="px-space-md font-mono">
+<span class="font-bold text-on-surface">12</span> tenants
+                </td>
+<td class="px-space-md font-mono text-[12px] text-on-surface-variant">
+                  31/12/2025
+                </td>
+<td class="px-space-md">
+<span class="font-mono text-[12px] text-error font-medium">31/12/2027 (J-345)</span>
+</td>
+<td class="px-space-md">
+<div class="flex items-center space-x-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">arrow_right_alt</span>
+<span class="font-semibold text-primary">Essential v2.3</span>
+</div>
+</td>
+<td class="px-space-lg text-right">
+<button class="px-2.5 py-1 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm transition-colors" type="button">
+                    Notifier migration
+                  </button>
+</td>
+</tr>
+<!-- Legacy Row 2 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors h-12">
+<td class="px-space-lg">
+<div class="font-semibold text-on-surface">Pack Microfinance v2.0</div>
+<div class="font-mono text-caption text-caption text-on-surface-variant">OFF-LEG-MF20</div>
+</td>
+<td class="px-space-md">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F3E3A0] text-[#705106]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#705106] mr-1.5"></span>Dépréciée • En transition
+                  </span>
+</td>
+<td class="px-space-md text-right font-mono font-medium">
+                  3 200 000 XOF <span class="text-on-surface-variant text-[11px]">/an</span>
+</td>
+<td class="px-space-md font-mono">
+<span class="font-bold text-on-surface">11</span> tenants
+                </td>
+<td class="px-space-md font-mono text-[12px] text-on-surface-variant">
+                  30/06/2026
+                </td>
+<td class="px-space-md">
+<span class="font-mono text-[12px] text-on-surface-variant font-medium">30/06/2028 (J-520)</span>
+</td>
+<td class="px-space-md">
+<div class="flex items-center space-x-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">arrow_right_alt</span>
+<span class="font-semibold text-secondary">Growth v3.1</span>
+</div>
+</td>
+<td class="px-space-lg text-right">
+<button class="px-2.5 py-1 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm transition-colors" type="button">
+                    Voir les 11 contrats
+                  </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- Addons & Supplementary Regulatory Quotas Matrix -->
+<div class="rounded-xl bg-surface-container-lowest p-space-xl shadow-sm">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm mb-space-lg">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Extensions de Quotas Govern AI &amp; Packs Additionnels</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Options facturables au prorata temporis pour les abonnements en cours de validité.</p>
+</div>
+<button class="inline-flex items-center space-x-1 px-3 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>Ajouter une extension</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Addon 1 -->
+<div class="p-space-lg rounded-lg bg-surface-container-low flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Quota IA Supplémentaire</span>
+<span class="font-mono text-[10px] text-on-surface-variant">OPT-AI-1000</span>
+</div>
+<div class="font-headline-sm text-headline-sm font-bold text-on-surface mt-1">+1 000 Requêtes Govern AI</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Recherche vectorielle multi-corpus BCEAO/CIMA et assistance à la rédaction de conformité.</p>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="font-mono font-bold text-on-surface">650 000 XOF <span class="font-normal text-caption text-caption text-on-surface-variant">(≈ 990 €) / an</span></span>
+<span class="text-caption text-caption font-semibold text-secondary">Éligible Growth &amp; Régulée</span>
+</div>
+</div>
+<!-- Addon 2 -->
+<div class="p-space-lg rounded-lg bg-surface-container-low flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Extension Périmètre</span>
+<span class="font-mono text-[10px] text-on-surface-variant">OPT-ENT-ADD</span>
+</div>
+<div class="font-headline-sm text-headline-sm font-bold text-on-surface mt-1">+1 Filiale Territoriale CEMAC/UEMOA</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Intégration d'un tenant juridique supplémentaire avec cartographie locale des risques.</p>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="font-mono font-bold text-on-surface">1 200 000 XOF <span class="font-normal text-caption text-caption text-on-surface-variant">(≈ 1 830 €) / an</span></span>
+<span class="text-caption text-caption font-semibold text-secondary">Tous plans</span>
+</div>
+</div>
+<!-- Addon 3 -->
+<div class="p-space-lg rounded-lg bg-surface-container-low flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-secondary font-semibold uppercase tracking-wider">Assistance Régalienne</span>
+<span class="font-mono text-[10px] text-on-surface-variant">OPT-REV-AUDIT</span>
+</div>
+<div class="font-headline-sm text-headline-sm font-bold text-on-surface mt-1">Contre-Revue Juridique Scellée</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Validation formelle d'un dossier d'agrément ou d'audit par le collège d'avocats Govern One.</p>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="font-mono font-bold text-on-surface">3 500 000 XOF <span class="font-normal text-caption text-caption text-on-surface-variant">(≈ 5 335 €) / acte</span></span>
+<span class="text-caption text-caption font-semibold text-secondary">À l'acte</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Sovereign Regulatory Footer & Compliance Seal -->
+<div class="p-space-lg rounded-xl bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-space-md text-on-surface-variant font-caption text-caption">
+<div class="flex items-center space-x-space-sm">
+<span class="material-symbols-outlined text-[20px] text-primary">verified</span>
+<span>
+          Indexation tarifaire certifiée conforme aux règles de facturation zone UEMOA / OHADA. 
+          <strong class="text-on-surface font-semibold">Sceau d'approbation commerciale : DIR-COMM-2027-01.</strong>
+</span>
+</div>
+<div class="flex items-center space-x-3 font-mono text-[11px]">
+<span>REGISTRY HASH : 8F4B-92A1-CE39</span>
+<span class="text-surface-dim">•</span>
+<span class="text-secondary font-semibold">STABLE RELEASE v2027.1</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function setCurrency(mode) {
+    const priceElements = document.querySelectorAll('.price-val');
+    const btnXof = document.getElementById('btn-curr-xof');
+    const btnEur = document.getElementById('btn-curr-eur');
+    const btnBoth = document.getElementById('btn-curr-both');
+
+    const inactiveClasses = ['font-medium', 'text-on-surface-variant'];
+    const activeClasses = ['font-semibold', 'bg-surface-container-lowest', 'text-primary', 'shadow-sm'];
+
+    [btnXof, btnEur, btnBoth].forEach(btn => {
+      btn.className = 'px-3 py-1 rounded text-[12px] transition-all hover:text-on-surface ' + 
+        (btn.id === 'btn-curr-' + mode ? 'font-semibold bg-surface-container-lowest text-primary shadow-sm' : 'font-medium text-on-surface-variant');
+    });
+
+    priceElements.forEach(el => {
+      if (mode === 'xof') {
+        el.textContent = el.getAttribute('data-xof');
+      } else if (mode === 'eur') {
+        el.textContent = el.getAttribute('data-eur');
+      } else if (mode === 'both') {
+        el.textContent = el.getAttribute('data-both');
+      }
+    });
+  }
+</script></main></div></body></html>

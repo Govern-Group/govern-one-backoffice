@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-bright": "#f9faf8", "on-surface": "#191c1b", "tertiary-fixed": "#ffdad8", "on-primary-fixed-variant": "#274e3d", "background": "#f9faf8", "surface-container": "#edeeec", "surface-dim": "#d9dad8", "on-secondary-fixed-variant": "#0e5138", "tertiary-container": "#5a302f", "secondary-container": "#aeeecb", "surface-tint": "#3f6653", "error-container": "#ffdad6", "on-tertiary-fixed-variant": "#673a39", "on-surface-variant": "#414844", "on-error": "#ffffff", "primary-fixed": "#c1ecd4", "surface": "#f9faf8", "on-primary-fixed": "#002114", "outline": "#717973", "on-secondary": "#ffffff", "surface-container-lowest": "#ffffff", "tertiary-fixed-dim": "#f5b7b4", "secondary-fixed": "#b1f0ce", "outline-variant": "#c1c8c2", "on-secondary-fixed": "#002114", "surface-container-high": "#e7e8e6", "on-tertiary-fixed": "#331111", "on-primary-container": "#86af99", "on-secondary-container": "#316e52", "on-tertiary": "#ffffff", "primary-fixed-dim": "#a5d0b9", "secondary-fixed-dim": "#95d4b3", "secondary": "#2c694e", "on-error-container": "#93000a", "tertiary": "#401b1b", "on-background": "#191c1b", "on-tertiary-container": "#d29895", "error": "#ba1a1a", "surface-container-low": "#f3f4f2", "primary": "#012d1d", "surface-container-highest": "#e2e3e1", "inverse-primary": "#a5d0b9", "inverse-surface": "#2e3130", "surface-variant": "#e2e3e1", "on-primary": "#ffffff", "inverse-on-surface": "#f0f1ef", "primary-container": "#1b4332" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xl": "1.25rem", "margin": "1rem", "gutter-desktop": "1.5rem", "margin-desktop": "2rem", "space-md": "0.75rem", "space-lg": "1rem", "gutter": "1rem", "space-2xl": "1.5rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "space-3xl": "2rem", "space-4xl": "3rem" }, "fontFamily": { "headline-lg": ["IBM Plex Sans"], "caption": ["IBM Plex Sans"], "label-md": ["IBM Plex Sans"], "headline-xl": ["IBM Plex Sans"], "label-sm": ["IBM Plex Sans"], "body-lg": ["IBM Plex Sans"], "body-md": ["IBM Plex Sans"], "headline-sm": ["IBM Plex Sans"], "body-sm": ["IBM Plex Sans"], "headline-md": ["IBM Plex Sans"] }, "fontSize": { "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "caption": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }], "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "21px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "headline-md": ["22px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600" }] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-[#143326] text-on-primary z-50 flex flex-col justify-between overflow-y-auto"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center justify-between border-b border-primary-container bg-[#0e241b]"><div class="flex items-center space-x-space-sm"><span class="material-symbols-outlined text-primary-fixed">shield_with_house</span><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-primary tracking-tight leading-none">Govern One</span><span class="font-caption text-caption text-primary-fixed-dim uppercase tracking-wider mt-0.5">Ingénierie GRC</span></div></div><span class="material-symbols-outlined text-on-primary-container text-[18px]">terminal</span></div><nav class="px-space-md py-space-md space-y-space-md" data-active-classes="bg-primary-container text-on-primary font-semibold"><div class="space-y-space-xs"><div class="px-space-sm py-1 font-caption text-caption text-primary-fixed-dim uppercase tracking-wider">Contenu Réglementaire</div><div class="space-y-0.5"><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="file-de-travail" href="#">File de travail</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="textes-sources" href="#">Textes sources</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="obligations" href="#">Obligations</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="packs" href="#">Packs</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="publications" href="#">Publications</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="revues-et-sla" href="#">Revues &amp; SLA</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="kpi-et-velocite" href="#">KPI &amp; Vélocité</a></div></div><div class="space-y-space-xs"><div class="px-space-sm py-1 font-caption text-caption text-primary-fixed-dim uppercase tracking-wider">Clients &amp; Offres</div><div class="space-y-0.5"><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="tenants-et-deploiements" href="#">Tenants &amp; Déploiements</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="catalogue-d-offres" href="#">Catalogue d'offres</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="abonnements-et-souscriptions" href="#">Abonnements &amp; Souscriptions</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="facturation" href="#">Facturation</a></div></div><div class="space-y-space-xs"><div class="px-space-sm py-1 font-caption text-caption text-primary-fixed-dim uppercase tracking-wider">Écosystème</div><div class="space-y-0.5"><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="partenaires" href="#">Partenaires</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="commissions" href="#">Commissions</a></div></div><div class="space-y-space-xs"><div class="px-space-sm py-1 font-caption text-caption text-primary-fixed-dim uppercase tracking-wider">Opérations &amp; Support</div><div class="space-y-0.5"><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="support-et-tickets" href="#">Support &amp; Tickets</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="customer-success" href="#">Customer Success</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="supervision-ia" href="#">Supervision IA</a><a class="block px-space-sm py-1.5 rounded-lg text-primary-fixed hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md" data-path="plateforme-et-audit-logs" href="#">Plateforme &amp; Audit logs</a></div></div></nav></div><div class="p-space-md border-t border-primary-container bg-[#0e241b]"><div class="flex items-center justify-between text-primary-fixed-dim font-caption text-caption"><div class="flex items-center space-x-1.5"><span class="w-2 h-2 rounded-full bg-secondary-fixed animate-pulse"></span><span>BCEAO / COBAC sync</span></div><span class="font-mono text-[10px]">v3.4.1</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest border-b border-surface-variant z-40 flex items-center justify-between px-space-xl"><div class="flex items-center space-x-space-md"><div class="flex items-center space-x-space-sm"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">Govern One</span><span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold tracking-wide bg-[#FEF3C7] text-[#92400E] border border-[#FCD34D]"><span class="w-1.5 h-1.5 rounded-full bg-[#D97706] mr-1.5"></span>CONSOLE INTERNE</span></div><span class="h-4 w-px bg-surface-variant"></span><div class="inline-flex items-center space-x-1.5 px-2 py-1 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm"><span class="material-symbols-outlined text-[14px] text-secondary">dns</span><span class="font-mono font-medium text-[11px]">PROD • Back-office</span></div></div><div class="flex items-center space-x-space-lg"><button class="flex items-center justify-between w-64 px-space-sm py-1.5 rounded bg-surface-container-low border border-surface-variant text-on-surface-variant text-label-sm hover:border-outline transition-colors" type="button"><div class="flex items-center space-x-space-xs"><span class="material-symbols-outlined text-[18px]">search</span><span>Rechercher corpus, règle...</span></div><kbd class="px-1.5 py-0.5 rounded bg-surface-container-highest text-[10px] font-mono text-on-surface-variant border border-outline-variant">Ctrl+K</kbd></button><div class="flex items-center space-x-space-sm"><button class="relative p-1.5 rounded hover:bg-surface-container transition-colors text-on-surface-variant" title="Notifications système" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error"></span></button><span class="h-6 w-px bg-surface-variant"></span><div class="flex items-center space-x-space-sm"><div class="text-right"><div class="font-label-md text-label-md font-semibold text-on-surface leading-tight">Maître S. Ndiaye</div><div class="font-caption text-caption text-secondary font-medium leading-none mt-0.5">Staff / Ingénieur Réglementaire</div></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-16 bg-surface"><div class="flex flex-col w-full">
+<!-- Top Command Context Bar -->
+<div class="bg-surface-container-low px-space-xl py-space-lg flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex flex-col space-y-1">
+<div class="flex items-center space-x-2 text-on-surface-variant font-label-sm text-label-sm">
+<span>Clients &amp; offres</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary font-semibold">Gestion des abonnements &amp; souscriptions tenants</span>
+</div>
+<div class="flex items-baseline space-x-3">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Abonnements &amp; Souscriptions Tenants</h1>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-mono font-medium bg-surface-container-high text-on-surface-variant">TENANT_PARK_UEMOA</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-4xl">
+        Supervision du parc contractuel des 84 organisations clientes, facturation récurrente, remises commerciales et cycle de renouvellement.
+      </p>
+</div>
+<!-- Actions High Authority -->
+<div class="flex items-center space-x-space-sm flex-shrink-0">
+<button class="inline-flex items-center space-x-1.5 px-3 py-2 rounded bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">verified_user</span>
+<span>Exporter le grand livre (.xlsx scellé)</span>
+</button>
+<button class="inline-flex items-center space-x-1.5 px-3.5 py-2 rounded bg-primary text-on-primary font-label-md text-label-md hover:bg-[#143326] transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>+ Créer un abonnement direct</span>
+</button>
+</div>
+</div>
+<!-- KPI Pulse Overview -->
+<div class="px-space-xl py-space-lg bg-surface">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- KPI 1 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-1 bg-primary"></div>
+<div class="flex items-start justify-between">
+<span class="font-caption text-caption uppercase text-on-surface-variant font-semibold tracking-wider">ARR Global Souscrit</span>
+<span class="inline-flex items-center px-1.5 py-0.5 rounded text-[11px] font-semibold bg-[#CFE8D5] text-[#18522A]">
+            +18,4 % vs N-1
+          </span>
+</div>
+<div class="my-space-sm">
+<div class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight">1 485 000 000 XOF</div>
+<div class="font-mono text-caption text-on-surface-variant">≈ 2 263 865 € consolidés</div>
+</div>
+<div class="flex items-center space-x-1.5 text-on-surface-variant font-body-sm text-body-sm pt-2 bg-surface-container-low px-2 py-1 rounded">
+<span class="material-symbols-outlined text-[15px] text-secondary">domain</span>
+<span>84 tenants institutionnels actifs</span>
+</div>
+</div>
+<!-- KPI 2 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-1 bg-secondary"></div>
+<div class="flex items-start justify-between">
+<span class="font-caption text-caption uppercase text-on-surface-variant font-semibold tracking-wider">Nouveaux ce mois</span>
+<span class="inline-flex items-center px-1.5 py-0.5 rounded text-[11px] font-semibold bg-[#CFE8D5] text-[#18522A]">
+            +2 vs M-1
+          </span>
+</div>
+<div class="my-space-sm">
+<div class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight">6 nouveaux contrats</div>
+<div class="font-caption text-caption text-on-surface-variant">Vélocité commerciale validée</div>
+</div>
+<div class="flex items-center space-x-1.5 text-on-surface-variant font-body-sm text-body-sm pt-2 bg-surface-container-low px-2 py-1 rounded">
+<span class="material-symbols-outlined text-[15px] text-primary">hub</span>
+<span>4 en direct, 2 via réseau incubateurs</span>
+</div>
+</div>
+<!-- KPI 3 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-1 bg-[#D97706]"></div>
+<div class="flex items-start justify-between">
+<span class="font-caption text-caption uppercase text-on-surface-variant font-semibold tracking-wider">Renouvellements 90 jours</span>
+<span class="inline-flex items-center px-1.5 py-0.5 rounded text-[11px] font-semibold bg-[#F3E3A0] text-[#705106]">
+            Volume : 248 M XOF
+          </span>
+</div>
+<div class="my-space-sm">
+<div class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight">14 contrats à échéance</div>
+<div class="font-caption text-caption text-on-surface-variant">Prises de contact automatiques SLA</div>
+</div>
+<div class="flex items-center space-x-1.5 text-on-surface-variant font-body-sm text-body-sm pt-2 bg-surface-container-low px-2 py-1 rounded">
+<span class="material-symbols-outlined text-[15px] text-[#B45309]">sync</span>
+<span>11 tacites, 3 en renégociation</span>
+</div>
+</div>
+<!-- KPI 4 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-1 bg-error"></div>
+<div class="flex items-start justify-between">
+<span class="font-caption text-caption uppercase text-on-surface-variant font-semibold tracking-wider">Impayés &amp; Retards</span>
+<span class="inline-flex items-center px-1.5 py-0.5 rounded text-[11px] font-semibold bg-error text-on-error">
+            18 500 000 XOF (1,2 %)
+          </span>
+</div>
+<div class="my-space-sm">
+<div class="font-headline-lg text-headline-lg text-error font-semibold tracking-tight">2 dossiers en souffrance</div>
+<div class="font-caption text-caption text-error">Contentieux technique en revue</div>
+</div>
+<div class="flex items-center space-x-1.5 text-on-surface-variant font-body-sm text-body-sm pt-2 bg-surface-container-low px-2 py-1 rounded">
+<span class="material-symbols-outlined text-[15px] text-error">gavel</span>
+<span>Relance niveau 2 • Risque suspension</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Multi-Pane Workspace: Ledger Table + Inspection Drawer -->
+<div class="px-space-xl pb-space-2xl flex flex-col lg:flex-row gap-space-lg items-start">
+<!-- Left/Center Table Canvas (fluid flex-1) -->
+<div class="flex-1 w-full min-w-0 bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<!-- Filter Bar -->
+<div class="p-space-md bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-space-sm">
+<!-- Text search -->
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-on-surface-variant text-[18px]">search</span>
+<input class="w-full pl-9 pr-3 py-1.5 rounded bg-surface-container-lowest text-on-surface font-body-md text-body-md focus:outline-none placeholder:text-on-surface-variant shadow-sm" placeholder="Rechercher par organisation, tenant ID, signataire..." type="text" value=""/>
+</div>
+<!-- Multi Quick Filters -->
+<div class="flex flex-wrap items-center gap-2">
+<!-- Plan filter -->
+<select class="px-2.5 py-1.5 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm cursor-pointer focus:outline-none">
+<option>Tous les plans (84)</option>
+<option>Essential</option>
+<option>Growth</option>
+<option selected="">Régulée</option>
+<option>Sovereign</option>
+</select>
+<!-- Canal filter -->
+<select class="px-2.5 py-1.5 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm cursor-pointer focus:outline-none">
+<option>Tous canaux</option>
+<option>Direct (Grand Compte)</option>
+<option>Incubateur partenaire</option>
+<option>Revendeur agréé</option>
+</select>
+<!-- Statut filter -->
+<select class="px-2.5 py-1.5 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm cursor-pointer focus:outline-none">
+<option>Tous les statuts</option>
+<option>Actif (76)</option>
+<option>En renouvellement (5)</option>
+<option>En retard (2)</option>
+<option>Suspendu (1)</option>
+</select>
+<!-- Devise toggle -->
+<div class="inline-flex rounded p-0.5 bg-surface-container shadow-sm">
+<button class="px-2.5 py-1 rounded text-caption font-semibold bg-surface-container-lowest text-on-surface" type="button">XOF</button>
+<button class="px-2.5 py-1 rounded text-caption font-semibold text-on-surface-variant hover:text-on-surface" type="button">EUR</button>
+</div>
+</div>
+</div>
+<!-- Secondary telemetry summary bar -->
+<div class="flex items-center justify-between text-caption font-caption text-on-surface-variant pt-1 px-1">
+<div class="flex items-center space-x-2">
+<span>Affichage de <strong>6</strong> sur 84 contrats audités</span>
+<span>•</span>
+<span class="inline-flex items-center text-secondary font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary mr-1"></span>Registre certifié WORM
+            </span>
+</div>
+<div class="flex items-center space-x-3">
+<button class="hover:text-primary transition-colors inline-flex items-center space-x-1">
+<span class="material-symbols-outlined text-[14px]">filter_alt_off</span>
+<span>Réinitialiser les filtres</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Institutional Subscription Data Table -->
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-high text-on-surface-variant font-caption text-caption uppercase tracking-wider">
+<th class="py-2.5 px-3 font-semibold">Client / Organisation</th>
+<th class="py-2.5 px-3 font-semibold">Offre &amp; Version</th>
+<th class="py-2.5 px-3 font-semibold">Canal de distribution</th>
+<th class="py-2.5 px-3 font-semibold text-right">Montant annuel HT</th>
+<th class="py-2.5 px-2 font-semibold text-center">Devise</th>
+<th class="py-2.5 px-3 font-semibold">Date début</th>
+<th class="py-2.5 px-3 font-semibold">Prochain renouvellement</th>
+<th class="py-2.5 px-3 font-semibold">Statut contrat</th>
+<th class="py-2.5 px-3 font-semibold">Mode de règlement</th>
+<th class="py-2.5 px-2 text-center"><span class="sr-only">Actions</span></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container font-body-md text-body-md text-on-surface">
+<!-- Row 1: SELECTED ROW triggers Drawer -->
+<tr class="bg-[#E8F1EC] hover:bg-[#dfebe4] transition-colors cursor-pointer relative" id="row-selected" onclick="toggleDrawer(true)">
+<td class="py-3 px-3 relative">
+<!-- Selected Left Indicator -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<div class="flex flex-col">
+<div class="font-label-md text-label-md font-semibold text-primary flex items-center space-x-1.5">
+<span>Groupe Atlantique (Banque &amp; Assurances)</span>
+<span class="material-symbols-outlined text-[15px] text-secondary" title="Tenant Vérifié BCEAO">verified</span>
+</div>
+<div class="flex items-center space-x-2 font-caption text-caption text-on-surface-variant mt-0.5">
+<span class="font-mono text-primary font-semibold">TEN-ATL-0921</span>
+<span>•</span>
+<span>Abidjan, CI</span>
+</div>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="font-semibold text-on-surface font-label-sm text-label-sm">Régulée v4.0</div>
+<div class="font-caption text-caption text-on-surface-variant">Multi-entités 10 filiales</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-surface-container-high text-on-surface-variant">
+                  Direct (Grand Compte)
+                </span>
+</td>
+<td class="py-3 px-3 text-right tabular-nums">
+<div class="font-semibold text-on-surface font-label-md text-label-md">15 725 000</div>
+<div class="font-caption text-caption text-[#705106] line-through">18 500 000 (-15%)</div>
+</td>
+<td class="py-3 px-2 text-center font-mono text-caption text-on-surface-variant font-semibold">
+                XOF
+              </td>
+<td class="py-3 px-3 font-mono text-caption text-on-surface-variant">
+                01/01/2025
+              </td>
+<td class="py-3 px-3">
+<div class="font-mono text-label-sm text-label-sm font-medium text-on-surface">01/01/2028</div>
+<div class="font-caption text-caption text-secondary font-medium">J-287 • Triennal</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-[#CFE8D5] text-[#18522A]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#18522A] mr-1.5"></span>Actif
+                </span>
+</td>
+<td class="py-3 px-3 font-label-sm text-label-sm text-on-surface-variant">
+                Virement RTGS / SEPA
+              </td>
+<td class="py-3 px-2 text-center text-primary">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer" onclick="selectRow('Coris Bank International', 'TEN-CBI-4402', 'Régulée v4.0', '18 500 000 XOF')">
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<div class="font-label-md text-label-md font-semibold text-on-surface">Coris Bank International</div>
+<div class="flex items-center space-x-2 font-caption text-caption text-on-surface-variant mt-0.5">
+<span class="font-mono">TEN-CBI-4402</span>
+<span>•</span>
+<span>Ouagadougou, BF</span>
+</div>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="font-semibold text-on-surface font-label-sm text-label-sm">Régulée v4.0</div>
+<div class="font-caption text-caption text-on-surface-variant">Périmètre UEMOA Central</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-surface-container-high text-on-surface-variant">
+                  Direct
+                </span>
+</td>
+<td class="py-3 px-3 text-right tabular-nums">
+<div class="font-semibold text-on-surface font-label-md text-label-md">18 500 000</div>
+<div class="font-caption text-caption text-on-surface-variant">Tarif barème plein</div>
+</td>
+<td class="py-3 px-2 text-center font-mono text-caption text-on-surface-variant font-semibold">
+                XOF
+              </td>
+<td class="py-3 px-3 font-mono text-caption text-on-surface-variant">
+                15/03/2026
+              </td>
+<td class="py-3 px-3">
+<div class="font-mono text-label-sm text-label-sm font-semibold text-[#7E340D]">15/03/2027</div>
+<div class="font-caption text-caption text-[#7E340D] font-medium">J-15 • Relance J-30 faite</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F3E3A0] text-[#705106]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#705106] mr-1.5"></span>En renouvellement
+                </span>
+</td>
+<td class="py-3 px-3 font-label-sm text-label-sm text-on-surface-variant">
+                Virement Bancaire
+              </td>
+<td class="py-3 px-2 text-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer" onclick="selectRow('PayWave Africa SAS', 'TEN-PWA-8831', 'Growth v3.1', '4 500 000 XOF')">
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<div class="font-label-md text-label-md font-semibold text-on-surface">PayWave Africa SAS</div>
+<div class="flex items-center space-x-2 font-caption text-caption text-on-surface-variant mt-0.5">
+<span class="font-mono">TEN-PWA-8831</span>
+<span>•</span>
+<span>Dakar, SN</span>
+</div>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="font-semibold text-on-surface font-label-sm text-label-sm">Growth v3.1</div>
+<div class="font-caption text-caption text-on-surface-variant">Établissement de Paiement</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-[#E9D8FD] text-[#553C9A]">
+                  Incubateur (Orange Fab)
+                </span>
+</td>
+<td class="py-3 px-3 text-right tabular-nums">
+<div class="font-semibold text-on-surface font-label-md text-label-md">4 500 000</div>
+<div class="font-caption text-caption text-[#553C9A]">Com. 20% reversée</div>
+</td>
+<td class="py-3 px-2 text-center font-mono text-caption text-on-surface-variant font-semibold">
+                XOF
+              </td>
+<td class="py-3 px-3 font-mono text-caption text-on-surface-variant">
+                10/06/2026
+              </td>
+<td class="py-3 px-3">
+<div class="font-mono text-label-sm text-label-sm font-medium text-on-surface">10/06/2027</div>
+<div class="font-caption text-caption text-on-surface-variant">J-86 • Tacite</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-[#CFE8D5] text-[#18522A]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#18522A] mr-1.5"></span>Actif
+                </span>
+</td>
+<td class="py-3 px-3 font-label-sm text-label-sm text-on-surface-variant">
+                Carte Bancaire Corporate
+              </td>
+<td class="py-3 px-2 text-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer" onclick="selectRow('AgriScan Technologies', 'TEN-AST-2026', 'Essential v2.3', '1 500 000 XOF')">
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<div class="font-label-md text-label-md font-semibold text-on-surface">AgriScan Technologies</div>
+<div class="flex items-center space-x-2 font-caption text-caption text-on-surface-variant mt-0.5">
+<span class="font-mono">TEN-AST-2026</span>
+<span>•</span>
+<span>Abidjan, CI</span>
+</div>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="font-semibold text-on-surface font-label-sm text-label-sm">Essential v2.3</div>
+<div class="font-caption text-caption text-on-surface-variant">Fintech Agricole</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-[#E9D8FD] text-[#553C9A]">
+                  Incubateur (Orange Fab)
+                </span>
+</td>
+<td class="py-3 px-3 text-right tabular-nums">
+<div class="font-semibold text-on-surface font-label-md text-label-md">1 500 000</div>
+<div class="font-caption text-caption text-on-surface-variant">Facturation mensuelle</div>
+</td>
+<td class="py-3 px-2 text-center font-mono text-caption text-on-surface-variant font-semibold">
+                XOF
+              </td>
+<td class="py-3 px-3 font-mono text-caption text-on-surface-variant">
+                02/06/2026
+              </td>
+<td class="py-3 px-3">
+<div class="font-mono text-label-sm text-label-sm font-medium text-on-surface">02/06/2027</div>
+<div class="font-caption text-caption text-on-surface-variant">J-78 • Cycle annuel</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-[#CFE8D5] text-[#18522A]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#18522A] mr-1.5"></span>Actif
+                </span>
+</td>
+<td class="py-3 px-3 font-label-sm text-label-sm text-on-surface-variant">
+                Mobile Money (Wave / OM)
+              </td>
+<td class="py-3 px-2 text-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer bg-error-container/20" onclick="selectRow('Finacle Cloud Services Ltd', 'TEN-FCS-7719', 'Growth v3.1', '6 860 EUR')">
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<div class="font-label-md text-label-md font-semibold text-error">Finacle Cloud Services Ltd</div>
+<div class="flex items-center space-x-2 font-caption text-caption text-on-surface-variant mt-0.5">
+<span class="font-mono">TEN-FCS-7719</span>
+<span>•</span>
+<span>Lomé, TG</span>
+</div>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="font-semibold text-on-surface font-label-sm text-label-sm">Growth v3.1</div>
+<div class="font-caption text-caption text-on-surface-variant">Infogérant Bancaire</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-surface-container-highest text-on-surface-variant">
+                  Revendeur (PwC Legal Tech)
+                </span>
+</td>
+<td class="py-3 px-3 text-right tabular-nums">
+<div class="font-semibold text-error font-label-md text-label-md">6 860</div>
+<div class="font-caption text-caption text-error font-semibold">Échéance échue</div>
+</td>
+<td class="py-3 px-2 text-center font-mono text-caption text-on-surface-variant font-semibold">
+                EUR
+              </td>
+<td class="py-3 px-3 font-mono text-caption text-on-surface-variant">
+                01/11/2025
+              </td>
+<td class="py-3 px-3">
+<div class="font-mono text-label-sm text-label-sm font-semibold text-error">01/11/2026</div>
+<div class="font-caption text-caption text-error font-semibold">J+18 de retard</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-error text-on-error">
+<span class="w-1.5 h-1.5 rounded-full bg-white mr-1.5"></span>En retard (J+18)
+                </span>
+</td>
+<td class="py-3 px-3 font-label-sm text-label-sm text-on-surface-variant">
+                Prélèvement SEPA B2B
+              </td>
+<td class="py-3 px-2 text-center text-error">
+<span class="material-symbols-outlined text-[18px]">priority_high</span>
+</td>
+</tr>
+<!-- Row 6 -->
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer" onclick="selectRow('Bridge Microfinance Group', 'TEN-BMG-1104', 'Growth v3.1', '4 500 000 XOF')">
+<td class="py-3 px-3">
+<div class="flex flex-col">
+<div class="font-label-md text-label-md font-semibold text-on-surface">Bridge Microfinance Group</div>
+<div class="flex items-center space-x-2 font-caption text-caption text-on-surface-variant mt-0.5">
+<span class="font-mono">TEN-BMG-1104</span>
+<span>•</span>
+<span>Bamako, ML</span>
+</div>
+</div>
+</td>
+<td class="py-3 px-3">
+<div class="font-semibold text-on-surface font-label-sm text-label-sm">Growth v3.1</div>
+<div class="font-caption text-caption text-on-surface-variant">SFD Catégorie 1</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-surface-container-high text-on-surface-variant">
+                  Direct
+                </span>
+</td>
+<td class="py-3 px-3 text-right tabular-nums">
+<div class="font-semibold text-on-surface font-label-md text-label-md">4 500 000</div>
+<div class="font-caption text-caption text-on-surface-variant">Renouvellement automatique</div>
+</td>
+<td class="py-3 px-2 text-center font-mono text-caption text-on-surface-variant font-semibold">
+                XOF
+              </td>
+<td class="py-3 px-3 font-mono text-caption text-on-surface-variant">
+                14/02/2026
+              </td>
+<td class="py-3 px-3">
+<div class="font-mono text-label-sm text-label-sm font-medium text-on-surface">14/02/2027</div>
+<div class="font-caption text-caption text-on-surface-variant">Renouvellement tacite</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-[#CFE8D5] text-[#18522A]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#18522A] mr-1.5"></span>Actif
+                </span>
+</td>
+<td class="py-3 px-3 font-label-sm text-label-sm text-on-surface-variant">
+                Virement Bancaire
+              </td>
+<td class="py-3 px-2 text-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination and audit log seal -->
+<div class="p-space-md bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-space-sm text-caption font-caption text-on-surface-variant">
+<div class="flex items-center space-x-2">
+<span>Page <strong>1</strong> sur 9</span>
+<span>•</span>
+<span class="font-mono">Grand Livre Scellé ID: #GL-2027-BCEAO-0994</span>
+</div>
+<div class="flex items-center space-x-1">
+<button class="px-2.5 py-1 rounded bg-surface-container-lowest text-on-surface font-semibold shadow-sm hover:bg-surface-container transition-colors disabled:opacity-50" disabled="">Précédent</button>
+<button class="px-2.5 py-1 rounded bg-primary text-on-primary font-semibold shadow-sm">1</button>
+<button class="px-2.5 py-1 rounded bg-surface-container-lowest text-on-surface font-semibold shadow-sm hover:bg-surface-container transition-colors">2</button>
+<button class="px-2.5 py-1 rounded bg-surface-container-lowest text-on-surface font-semibold shadow-sm hover:bg-surface-container transition-colors">3</button>
+<span class="px-1">...</span>
+<button class="px-2.5 py-1 rounded bg-surface-container-lowest text-on-surface font-semibold shadow-sm hover:bg-surface-container transition-colors">9</button>
+<button class="px-2.5 py-1 rounded bg-surface-container-lowest text-on-surface font-semibold shadow-sm hover:bg-surface-container transition-colors">Suivant</button>
+</div>
+</div>
+</div>
+<!-- Right Drawer: Inspection Sheet (width 440px desktop) -->
+<div class="w-full lg:w-[440px] flex-shrink-0 bg-surface-container-lowest rounded-xl shadow-md p-space-lg flex flex-col space-y-space-lg" id="subscription-drawer">
+<!-- Drawer Header -->
+<div class="flex items-start justify-between pb-space-sm bg-surface-container-low -mx-space-lg -mt-space-lg p-space-lg rounded-t-xl">
+<div class="flex flex-col space-y-1">
+<div class="flex items-center space-x-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-[#CFE8D5] text-[#18522A]">
+              Contrat Institutionnel Actif
+            </span>
+<span class="font-mono text-caption text-on-surface-variant font-semibold">N° 2025-CTR-0921</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold" id="drawer-client-name">
+            Groupe Atlantique
+          </h2>
+<p class="font-mono text-caption text-on-surface-variant" id="drawer-tenant-id">
+            Tenant ID: TEN-ATL-0921 • Offre Régulée v4.0
+          </p>
+</div>
+<button class="p-1 rounded hover:bg-surface-container text-on-surface-variant transition-colors" onclick="toggleDrawer(false)" title="Fermer la fiche" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Section 1: Actions de gestion du contrat -->
+<div class="flex flex-col space-y-2">
+<span class="font-caption text-caption uppercase text-on-surface-variant font-semibold tracking-wider">
+          Actions de gestion du contrat
+        </span>
+<div class="grid grid-cols-1 gap-2">
+<button class="w-full inline-flex items-center justify-center space-x-2 px-3 py-2 rounded bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors font-medium" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">edit_document</span>
+<span>Changer d'offre / Avenant contractuel</span>
+</button>
+<div class="grid grid-cols-2 gap-2">
+<button class="inline-flex items-center justify-center space-x-1.5 px-3 py-2 rounded bg-error-container text-on-error-container font-label-sm text-label-sm hover:opacity-90 transition-opacity font-semibold" type="button">
+<span class="material-symbols-outlined text-[16px]">cancel</span>
+<span>Résilier le contrat</span>
+</button>
+<button class="inline-flex items-center justify-center space-x-1.5 px-3 py-2 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm hover:bg-surface-container transition-colors font-medium" type="button">
+<span class="material-symbols-outlined text-[16px]">replay</span>
+<span>Rembourser / Avoir</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Section 2: Remise commerciale & Approbation -->
+<div class="flex flex-col space-y-2">
+<span class="font-caption text-caption uppercase text-on-surface-variant font-semibold tracking-wider">
+          Remise commerciale &amp; Approbation hiérarchique
+        </span>
+<div class="bg-surface-container-low p-space-md rounded-lg flex flex-col space-y-2">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-[#B45309] text-[20px]">verified</span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">
+              Remise 15 % accordée (-2 775 000 XOF/an)
+            </span>
+</div>
+<div class="text-caption font-caption text-on-surface-variant space-y-1">
+<p><strong>Motif contractuel :</strong> Accord cadre multi-filiales UEMOA (10 filiales bancaires et compagnies d'assurances couvertes).</p>
+<p><strong>Approbateur :</strong> M. Patrice Martin (Directeur Commercial GRC)</p>
+<p class="font-mono text-primary font-medium">Approuvée le 12/12/2024 • Visa commercial scellé #VISA-99482</p>
+</div>
+</div>
+</div>
+<!-- Section 3: Historique des paiements & Factures scellées -->
+<div class="flex flex-col space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption uppercase text-on-surface-variant font-semibold tracking-wider">
+            Factures scellées &amp; Règlements
+          </span>
+<span class="font-caption text-caption text-secondary font-medium">WORM Archivage</span>
+</div>
+<div class="space-y-2">
+<!-- Facture 1 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between hover:bg-surface-container transition-colors">
+<div class="flex flex-col">
+<div class="flex items-center space-x-2">
+<span class="font-mono font-semibold text-label-sm text-label-sm text-on-surface">#FAC-2027-0012</span>
+<span class="inline-flex items-center px-1.5 py-0.2 rounded text-[10px] font-semibold bg-[#CFE8D5] text-[#18522A]">Payée</span>
+</div>
+<div class="font-mono font-semibold text-primary text-label-sm text-label-sm mt-0.5">15 725 000 XOF</div>
+<div class="font-caption text-caption text-on-surface-variant">02/01/2027 • Virement RTGS #BCEAO-99381</div>
+</div>
+<button class="p-2 rounded bg-surface-container-lowest text-primary hover:bg-primary hover:text-on-primary transition-colors shadow-sm" title="Télécharger PDF scellé" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+</button>
+</div>
+<!-- Facture 2 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between hover:bg-surface-container transition-colors">
+<div class="flex flex-col">
+<div class="flex items-center space-x-2">
+<span class="font-mono font-semibold text-label-sm text-label-sm text-on-surface">#FAC-2026-0008</span>
+<span class="inline-flex items-center px-1.5 py-0.2 rounded text-[10px] font-semibold bg-[#CFE8D5] text-[#18522A]">Payée</span>
+</div>
+<div class="font-mono font-semibold text-primary text-label-sm text-label-sm mt-0.5">15 725 000 XOF</div>
+<div class="font-caption text-caption text-on-surface-variant">02/01/2026 • Virement RTGS #BCEAO-44102</div>
+</div>
+<button class="p-2 rounded bg-surface-container-lowest text-primary hover:bg-primary hover:text-on-primary transition-colors shadow-sm" title="Télécharger PDF scellé" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+</button>
+</div>
+<!-- Facture 3 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between hover:bg-surface-container transition-colors">
+<div class="flex flex-col">
+<div class="flex items-center space-x-2">
+<span class="font-mono font-semibold text-label-sm text-label-sm text-on-surface">#FAC-2025-0003</span>
+<span class="inline-flex items-center px-1.5 py-0.2 rounded text-[10px] font-semibold bg-[#CFE8D5] text-[#18522A]">Payée</span>
+</div>
+<div class="font-mono font-semibold text-primary text-label-sm text-label-sm mt-0.5">15 725 000 XOF</div>
+<div class="font-caption text-caption text-on-surface-variant">03/01/2025 • Souscription initiale direct</div>
+</div>
+<button class="p-2 rounded bg-surface-container-lowest text-primary hover:bg-primary hover:text-on-primary transition-colors shadow-sm" title="Télécharger PDF scellé" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Section 4: Métriques de consommation du tenant -->
+<div class="flex flex-col space-y-3 pt-2">
+<span class="font-caption text-caption uppercase text-on-surface-variant font-semibold tracking-wider">
+          Métriques de consommation du tenant
+        </span>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="bg-surface-container-low p-space-sm rounded-lg">
+<div class="font-caption text-caption text-on-surface-variant">Utilisateurs actifs</div>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-0.5">42 <span class="font-caption text-caption font-normal text-on-surface-variant">/ Illimités</span></div>
+<div class="font-caption text-caption text-secondary mt-1">10 entités réparties</div>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg">
+<div class="font-caption text-caption text-on-surface-variant">Audit Conformité</div>
+<div class="font-headline-sm text-headline-sm text-secondary font-semibold mt-0.5">94 %</div>
+<div class="font-caption text-caption text-on-surface-variant mt-1">Revue du 15/03/2027</div>
+</div>
+</div>
+<!-- Quota Govern AI Consumption Bar -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col space-y-1.5">
+<div class="flex justify-between items-baseline font-caption text-caption">
+<span class="text-on-surface font-medium">Quota Govern AI (Ce mois)</span>
+<span class="font-mono text-on-surface-variant">1 420 / 2 500 req (57 %)</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 57%"></div>
+</div>
+<div class="flex justify-between text-[11px] text-on-surface-variant">
+<span>Analyse réglementaire BCEAO</span>
+<span class="text-secondary font-medium">Conforme aux quotas</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm p-space-sm bg-surface-container-high rounded-lg">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-[18px] text-primary">layers</span>
+<span class="font-medium text-on-surface">Packs réglementaires actifs</span>
+</div>
+<span class="font-semibold text-primary font-mono">8 packs sur 10 filiales</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Institutional Compliance Legal Footer -->
+<footer class="mt-space-lg px-space-xl py-space-md bg-surface-container-low flex flex-col md:flex-row items-center justify-between text-caption font-caption text-on-surface-variant gap-2">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified</span>
+<span>Système de facturation certifié conforme aux normes fiscales OHADA et de l'administration fiscale ivoirienne (DGI).</span>
+</div>
+<div class="flex items-center space-x-4">
+<span class="font-mono">Traçabilité WORM des encaissements active</span>
+<span>•</span>
+<span>Support Staff GRC 24/7</span>
+</div>
+</footer>
+</div>
+<script>
+  function toggleDrawer(open) {
+    const drawer = document.getElementById('subscription-drawer');
+    if (!drawer) return;
+    if (open) {
+      drawer.classList.remove('hidden');
+    } else {
+      drawer.classList.add('hidden');
+    }
+  }
+
+  function selectRow(clientName, tenantId, offer, amount) {
+    const drawer = document.getElementById('subscription-drawer');
+    const nameEl = document.getElementById('drawer-client-name');
+    const idEl = document.getElementById('drawer-tenant-id');
+    
+    if (drawer && nameEl && idEl) {
+      drawer.classList.remove('hidden');
+      nameEl.textContent = clientName;
+      idEl.textContent = 'Tenant ID: ' + tenantId + ' • Offre ' + offer;
+      
+      // Update highlights
+      const rows = document.querySelectorAll('tbody tr');
+      rows.forEach(r => r.classList.remove('bg-[#E8F1EC]'));
+      event.currentTarget.classList.add('bg-[#E8F1EC]');
+    }
+  }
+</script></main></div></body></html>

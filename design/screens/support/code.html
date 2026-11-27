@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "on-primary-container": "#86af99",
+        "on-error-container": "#93000a",
+        "inverse-on-surface": "#f0f1ef",
+        "surface-tint": "#3f6653",
+        "surface-bright": "#f9faf8",
+        "on-surface-variant": "#414844",
+        "primary-fixed-dim": "#a5d0b9",
+        "surface-container-lowest": "#ffffff",
+        "background": "#f9faf8",
+        "outline": "#717973",
+        "secondary-fixed-dim": "#95d4b3",
+        "surface-variant": "#e2e3e1",
+        "secondary": "#2c694e",
+        "on-secondary": "#ffffff",
+        "surface-container-high": "#e7e8e6",
+        "surface": "#f9faf8",
+        "on-surface": "#191c1b",
+        "tertiary-fixed-dim": "#f5b7b4",
+        "on-primary-fixed-variant": "#274e3d",
+        "on-primary": "#ffffff",
+        "primary-fixed": "#c1ecd4",
+        "on-tertiary-fixed-variant": "#673a39",
+        "tertiary-container": "#5a302f",
+        "tertiary": "#401b1b",
+        "error-container": "#ffdad6",
+        "on-secondary-fixed": "#002114",
+        "surface-container": "#edeeec",
+        "on-tertiary": "#ffffff",
+        "tertiary-fixed": "#ffdad8",
+        "secondary-container": "#aeeecb",
+        "inverse-primary": "#a5d0b9",
+        "on-background": "#191c1b",
+        "secondary-fixed": "#b1f0ce",
+        "surface-container-highest": "#e2e3e1",
+        "on-tertiary-fixed": "#331111",
+        "inverse-surface": "#2e3130",
+        "surface-container-low": "#f3f4f2",
+        "on-secondary-fixed-variant": "#0e5138",
+        "on-secondary-container": "#316e52",
+        "surface-dim": "#d9dad8",
+        "on-tertiary-container": "#d29895",
+        "outline-variant": "#c1c8c2",
+        "error": "#ba1a1a",
+        "on-primary-fixed": "#002114",
+        "on-error": "#ffffff",
+        "primary-container": "#1b4332",
+        "primary": "#012d1d"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.125rem",
+        "lg": "0.25rem",
+        "xl": "0.5rem",
+        "full": "0.75rem"
+      },
+      "spacing": {
+        "gutter-desktop": "1.5rem",
+        "margin": "1rem",
+        "space-sm": "0.5rem",
+        "space-xs": "0.25rem",
+        "space-lg": "1rem",
+        "space-md": "0.75rem",
+        "space-3xl": "2rem",
+        "gutter": "1rem",
+        "space-2xl": "1.5rem",
+        "margin-desktop": "2rem",
+        "space-xl": "1.25rem",
+        "space-4xl": "3rem"
+      },
+      "fontFamily": {
+        "body-lg": ["IBM Plex Sans"],
+        "headline-sm": ["IBM Plex Sans"],
+        "label-md": ["IBM Plex Sans"],
+        "caption": ["IBM Plex Sans"],
+        "label-sm": ["IBM Plex Sans"],
+        "headline-xl": ["IBM Plex Sans"],
+        "headline-lg": ["IBM Plex Sans"],
+        "headline-md": ["IBM Plex Sans"],
+        "body-sm": ["IBM Plex Sans"],
+        "body-md": ["IBM Plex Sans"]
+      },
+      "fontSize": {
+        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+        "headline-sm": ["18px", {"lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "600"}],
+        "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "500"}],
+        "caption": ["11px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+        "headline-xl": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+        "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600"}],
+        "headline-md": ["22px", {"lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+        "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}],
+        "body-md": ["14px", {"lineHeight": "21px", "fontWeight": "400"}]
+      }
+    }
+  }
+}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-primary text-on-primary z-50 flex flex-col justify-between select-none shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col flex-1 min-h-0"><div class="h-16 px-space-lg flex items-center gap-space-sm bg-primary/95"><div class="w-8 h-8 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center font-headline-sm text-headline-sm font-bold">G</div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm tracking-tight text-surface leading-tight font-bold">Govern One</span><span class="font-caption text-caption uppercase tracking-wider text-on-primary-container font-semibold">SYSTÈME RÉGL. GRC</span></div></div><div class="overflow-y-auto flex-1 px-space-sm py-space-md"><nav class="space-y-space-md" data-active-classes="bg-primary-container text-surface-bright font-semibold rounded-lg shadow-sm"><div class="space-y-space-xs"><div class="px-space-md py-space-xs font-caption text-caption tracking-wider text-on-primary-container uppercase font-semibold">Contenu Réglementaire</div><a class="flex items-center gap-space-sm px-space-md py-space-xs rounded-lg text-on-primary-container hover:bg-primary-container/60 hover:text-surface transition-colors font-label-sm text-label-sm" data-path="file-de-travail" href="#"><span class="material-symbols-outlined text-[18px]">inbox</span><span>File de travail</span></a><a class="flex items-center gap-space-sm px-space-md py-space-xs rounded-lg text-on-primary-container hover:bg-primary-container/60 hover:text-surface transition-colors font-label-sm text-label-sm" data-path="textes-sources" href="#"><span class="material-symbols-outlined text-[18px]">menu_book</span><span>Textes sources</span></a><a class="flex items-center gap-space-sm px-space-md py-space-xs rounded-lg text-on-primary-container hover:bg-primary-container/60 hover:text-surface transition-colors font-label-sm text-label-sm" data-path="obligations" href="#"><span class="material-symbols-outlined text-[18px]">fact_check</span><span>Obligations</span></a><a class="flex items-center gap-space-sm px-space-md py-space-xs rounded-lg text-on-primary-container hover:bg-primary-container/60 hover:text-surface transition-colors font-label-sm text-label-sm" data-path="packs" href="#"><span class="material-symbols-outlined text-[18px]">inventory_2</span><span>Packs</span></a><a class="flex items-center gap-space-sm px-space-md py-space-xs rounded-lg text-on-primary-container hover:bg-primary-container/60 hover:text-surface transition-colors font-label-sm text-label-sm" data-path="publications" href="#"><span class="material-symbols-outlined text-[18px]">publish</span><span>Publications</span></a><a class="flex items-center gap-space-sm px-space-md py-space-xs rounded-lg text-on-primary-container hover:bg-primary-container/60 hover:text-surface transition-colors font-label-sm text-label-sm" data-path="revues-sla" href="#"><span class="material-symbols-outlined text-[18px]">pending_actions</span><span>Revues &amp; SLA</span></a><a class="flex items-center gap-space-sm px-space-md py-space-xs rounded-lg text-on-primary-container hover:bg-primary-container/60 hover:text-surface transition-colors font-label-sm text-label-sm" data-path="kpi-velocite" href="#"><span class="material-symbols-outlined text-[18px]">monitoring</span><span>KPI &amp; Vélocité</span></a></div><div class="space-y-space-xs"><div class="px-space-md py-space-xs font-caption text-caption tracking-wider text-on-primary-container uppercase font-semibold">Clients &amp; Offres</div><a class="flex items-center gap-space-sm px-space-md py-space-xs rounded-lg text-on-primary-container hover:bg-primary-container/60 hover:text-surface transition-colors font-label-sm text-label-sm" data-path="tenants-deploiements" href="#"><span class="material-symbols-outlined text-[18px]">apartment</span><span>Tenants &amp; Déploiements</span></a><a class="flex items-center gap-space-sm px-space-md py-space-xs rounded-lg text-on-primary-container hover:bg-primary-container/60 hover:text-surface transition-colors font-label-sm text-label-sm" data-path="souscriptions-plans" href="#"><span class="material-symbols-outlined text-[18px]">verified</span><span>Souscriptions &amp; Plans</span></a><a class="flex items-center gap-space-sm px-space-md py-space-xs rounded-lg text-on-primary-container hover:bg-primary-container/60 hover:text-surface transition-colors font-label-sm text-label-sm" data-path="facturation" href="#"><span class="material-symbols-outlined text-[18px]">receipt_long</span><span>Facturation</span></a></div><div class="space-y-space-xs"><div class="px-space-md py-space-xs font-caption text-caption tracking-wider text-on-primary-container uppercase font-semibold">Écosystème</div><a class="flex items-center gap-space-sm px-space-md py-space-xs rounded-lg text-on-primary-container hover:bg-primary-container/60 hover:text-surface transition-colors font-label-sm text-label-sm" data-path="partenaires" href="#"><span class="material-symbols-outlined text-[18px]">handshake</span><span>Partenaires</span></a><a class="flex items-center gap-space-sm px-space-md py-space-xs rounded-lg text-on-primary-container hover:bg-primary-container/60 hover:text-surface transition-colors font-label-sm text-label-sm" data-path="commissions" href="#"><span class="material-symbols-outlined text-[18px]">payments</span><span>Commissions</span></a></div><div class="space-y-space-xs"><div class="px-space-md py-space-xs font-caption text-caption tracking-wider text-on-primary-container uppercase font-semibold">Opérations &amp; Support</div><a class="flex items-center gap-space-sm px-space-md py-space-xs rounded-lg text-on-primary-container hover:bg-primary-container/60 hover:text-surface transition-colors font-label-sm text-label-sm" data-path="support-tickets" href="#"><span class="material-symbols-outlined text-[18px]">headset_mic</span><span>Support &amp; Tickets</span></a><a class="flex items-center gap-space-sm px-space-md py-space-xs rounded-lg text-on-primary-container hover:bg-primary-container/60 hover:text-surface transition-colors font-label-sm text-label-sm" data-path="customer-success" href="#"><span class="material-symbols-outlined text-[18px]">support_agent</span><span>Customer Success</span></a><a class="flex items-center gap-space-sm px-space-md py-space-xs rounded-lg text-on-primary-container hover:bg-primary-container/60 hover:text-surface transition-colors font-label-sm text-label-sm" data-path="supervision-ia" href="#"><span class="material-symbols-outlined text-[18px]">smart_toy</span><span>Supervision IA</span></a><a class="flex items-center gap-space-sm px-space-md py-space-xs rounded-lg text-on-primary-container hover:bg-primary-container/60 hover:text-surface transition-colors font-label-sm text-label-sm" data-path="plateforme-audit-logs" href="#"><span class="material-symbols-outlined text-[18px]">history_edu</span><span>Plateforme &amp; Audit logs</span></a></div></nav></div></div><div class="p-space-md bg-primary-container/40"><div class="flex items-center justify-between text-on-primary-container font-caption text-caption"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span><span>SYNC BCEAO / COBAC</span></div><span class="font-medium">v3.4.1</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/95 backdrop-blur-md z-40 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="w-full h-full px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-1 max-w-2xl"><div class="flex items-center gap-space-xs px-space-sm py-1 bg-surface-container rounded-lg font-caption text-caption font-semibold text-tertiary-container"><span class="text-[10px]">🟡</span><span>CONSOLE INTERNE</span></div><div class="flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-low rounded-lg font-label-sm text-label-sm text-on-surface"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span><span class="font-medium">PROD • Back-office</span><span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span></div><div class="relative flex-1"><span class="material-symbols-outlined absolute left- space-sm top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant">search</span><input class="w-full h-9 pl-9 pr-space-md bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest" placeholder="Rechercher ticket, organisation, incident, tenant... Ctrl+K" type="text"/></div></div><div class="flex items-center gap-space-lg"><button class="relative p-space-xs text-on-surface-variant hover:text-on-surface rounded-lg hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error"></span></button><div class="flex items-center gap-space-sm pl-space-md"><div class="flex flex-col text-right"><span class="font-label-md text-label-md font-semibold text-on-surface leading-tight">Maître S. Ndiaye</span><span class="font-caption text-caption text-on-surface-variant">Staff / Ingénieur Réglementaire</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="px-space-2xl py-space-xl space-y-space-xl">
+<!-- Top Action & Title Bar -->
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-space-lg bg-surface-container-lowest p-space-xl rounded-xl shadow-sm">
+<div class="space-y-space-xs">
+<div class="flex items-center gap-space-sm flex-wrap">
+<nav class="flex items-center gap-space-xs font-caption text-caption text-on-surface-variant uppercase tracking-wider">
+<span>Opérations &amp; Support</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-secondary font-semibold">Console de Support &amp; Incidents</span>
+</nav>
+<span class="inline-flex items-center gap-space-xs px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-caption text-caption font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+            SLA Global 99.4% • 18 tickets ouverts (3 critiques)
+          </span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Console de Support Technique &amp; Résolution Incidents</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-4xl">
+          Supervision des demandes d'assistance, diagnostic d'environnement système et gouvernance d'accès étanche aux données bancaires.
+        </p>
+</div>
+<div class="flex items-center gap-space-sm flex-wrap self-start xl:self-center">
+<button class="inline-flex items-center gap-space-xs px-space-md h-9 bg-surface-container text-on-surface font-label-md text-label-md rounded-lg hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Exporter registre (.csv)</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-md h-9 bg-surface-container text-on-surface font-label-md text-label-md rounded-lg hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+<span>Filtres avancés</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-lg h-9 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-primary-container transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Nouveau ticket interne</span>
+</button>
+</div>
+</div>
+<!-- KPI Overview Cards (Row of 4) -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-space-lg">
+<!-- KPI 1 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Tickets Ouverts</span>
+<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-surface-container-high font-caption text-caption text-secondary font-semibold">
+            +2 depuis 1h
+          </span>
+</div>
+<div class="mt-space-md flex items-baseline gap-space-sm">
+<span class="font-headline-xl text-headline-xl text-on-surface font-semibold tabular-nums">18</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">tickets en file</span>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between font-caption text-caption text-on-surface-variant bg-surface-container-low px-2 py-1.5 rounded-lg">
+<span class="font-medium text-secondary">4 N1</span>
+<span>•</span>
+<span class="font-medium text-secondary">9 N2</span>
+<span>•</span>
+<span class="font-medium text-error font-semibold">5 N3</span>
+</div>
+</div>
+<!-- KPI 2 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">SLA Première Réponse</span>
+<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-caption text-caption font-semibold">
+            100% Conforme
+          </span>
+</div>
+<div class="mt-space-md flex items-baseline gap-space-sm">
+<span class="font-headline-xl text-headline-xl text-secondary font-semibold tabular-nums">18 min</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">médiane observée</span>
+</div>
+<div class="mt-space-md flex items-center gap-space-xs font-caption text-caption text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified</span>
+<span>Cible contractuelle SLA &lt; 30 min (BCEAO/COBAC)</span>
+</div>
+</div>
+<!-- KPI 3 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Résolution Critique P1</span>
+<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-error-container text-on-error-container font-caption text-caption font-semibold">
+            2 sous surveillance
+          </span>
+</div>
+<div class="mt-space-md flex items-baseline gap-space-sm">
+<span class="font-headline-xl text-headline-xl text-on-surface font-semibold tabular-nums">1h 42m</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">temps moyen</span>
+</div>
+<div class="mt-space-md flex items-center gap-space-xs font-caption text-caption text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">timer</span>
+<span>Seuil SLA Régulée max 2h00</span>
+</div>
+</div>
+<!-- KPI 4 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Accès Tiers Dérogatoires</span>
+<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-primary-container text-surface font-caption text-caption font-semibold">
+            Zero Trust Actif
+          </span>
+</div>
+<div class="mt-space-md flex items-baseline gap-space-sm">
+<span class="font-headline-xl text-headline-xl text-primary font-semibold tabular-nums">0 actif</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">isolation absolue</span>
+</div>
+<div class="mt-space-md flex items-center gap-space-xs font-caption text-caption text-secondary font-medium">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+<span>Données Métier Verrouillées</span>
+</div>
+</div>
+</div>
+<!-- Main Workspace: 2 Columns (60% / 40%) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Left Column: Ticket Queue (7 Cols ~ 58-60%) -->
+<div class="lg:col-span-7 space-y-space-md">
+<!-- Filter Toolbar & Tabs Container -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-md space-y-space-md">
+<!-- Category Tabs -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1">
+<button class="px-space-md py-1.5 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm font-semibold flex items-center gap-space-xs shadow-xs" type="button">
+<span>Tous</span>
+<span class="px-1.5 py-0.2 rounded-full bg-primary-container text-surface text-[10px]">18</span>
+</button>
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label-sm text-label-sm transition-colors flex items-center gap-space-xs" type="button">
+<span>Critiques P1</span>
+<span class="px-1.5 py-0.2 rounded-full bg-error-container text-on-error-container text-[10px] font-semibold">3</span>
+</button>
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label-sm text-label-sm transition-colors flex items-center gap-space-xs" type="button">
+<span>Assignés à moi</span>
+<span class="px-1.5 py-0.2 rounded-full bg-surface-container-high text-on-surface text-[10px]">5</span>
+</button>
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label-sm text-label-sm transition-colors flex items-center gap-space-xs" type="button">
+<span>En attente SLA &lt; 1h</span>
+<span class="px-1.5 py-0.2 rounded-full bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-semibold">4</span>
+</button>
+</div>
+<!-- Secondary Filters Row -->
+<div class="grid grid-cols-1 sm:grid-cols-12 gap-space-sm pt-space-xs">
+<div class="sm:col-span-5 relative">
+<span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-[18px] text-outline">search</span>
+<input class="w-full h-9 pl-9 pr-2.5 bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest" placeholder="Filtrer par réf, organisation, mot-clé..." type="text"/>
+</div>
+<div class="sm:col-span-3">
+<select class="w-full h-9 px-2.5 bg-surface-container-low rounded-lg font-label-sm text-label-sm text-on-surface focus:outline-none">
+<option>Tous statuts</option>
+<option>En cours</option>
+<option>En attente client</option>
+<option>Résolu</option>
+</select>
+</div>
+<div class="sm:col-span-2">
+<select class="w-full h-9 px-2 bg-surface-container-low rounded-lg font-label-sm text-label-sm text-on-surface focus:outline-none">
+<option>Priorité</option>
+<option>P1 Critique</option>
+<option>P2 Élevée</option>
+<option>P3 Moyenne</option>
+</select>
+</div>
+<div class="sm:col-span-2">
+<select class="w-full h-9 px-2 bg-surface-container-low rounded-lg font-label-sm text-label-sm text-on-surface focus:outline-none">
+<option>Niveau</option>
+<option>N1 Support</option>
+<option>N2 Intégration</option>
+<option>N3 Core/Crypto</option>
+</select>
+</div>
+</div>
+</div>
+<!-- High-Density Queue Table -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-caption text-caption uppercase tracking-wider">
+<th class="py-space-sm px-space-md">Réf &amp; Incident</th>
+<th class="py-space-sm px-space-sm">Organisation &amp; Tenant</th>
+<th class="py-space-sm px-space-sm">Niveau</th>
+<th class="py-space-sm px-space-sm">Priorité</th>
+<th class="py-space-sm px-space-sm">Échéance SLA</th>
+<th class="py-space-sm px-space-md text-right">Assigné</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container">
+<!-- Row 1 (ACTIVE / SELECTED ROW) -->
+<tr class="bg-secondary-fixed/30 hover:bg-secondary-fixed/40 cursor-pointer transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-start gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-error mt-1.5 shrink-0 animate-ping"></span>
+<div>
+<div class="font-label-md text-label-md font-semibold text-on-surface">TCK-2027-0489</div>
+<div class="font-body-sm text-body-sm text-on-surface line-clamp-1">Échec d'export WORM sur rapport BCEAO trimestriel</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<div class="font-label-sm text-label-sm font-semibold text-on-surface">Groupe Atlantique</div>
+<div class="font-caption text-caption text-outline tabular-nums">TEN-ATL-0921</div>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-caption text-caption font-semibold">
+                      N3 Core/Crypto
+                    </span>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-error text-on-error font-caption text-caption font-bold tracking-tight">
+                      P1 Bloquant
+                    </span>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<div class="inline-flex items-center gap-1 px-2 py-1 rounded bg-error-container text-on-error-container font-caption text-caption font-bold tabular-nums">
+<span class="material-symbols-outlined text-[14px]">alarm</span>
+<span>18 min</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface font-medium">K. Diallo</span>
+<div class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-caption text-caption font-bold">KD</div>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low cursor-pointer transition-colors">
+<td class="py-space-md px-space-md">
+<div class="font-label-md text-label-md font-semibold text-on-surface">TCK-2027-0485</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1">Latence accrue sur ingestion API Open Banking PSD2</div>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<div class="font-label-sm text-label-sm font-semibold text-on-surface">Coris Bank International</div>
+<div class="font-caption text-caption text-outline tabular-nums">TEN-CBI-4402</div>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-caption text-caption">
+                      N2 Gateway
+                    </span>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-caption text-caption font-semibold">
+                      P2 Élevée
+                    </span>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<span class="font-caption text-caption text-on-surface-variant tabular-nums">2h 45m restantes</span>
+</td>
+<td class="py-space-md px-space-md text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">M. Sall</span>
+<div class="w-6 h-6 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center font-caption text-caption">MS</div>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low cursor-pointer transition-colors">
+<td class="py-space-md px-space-md">
+<div class="font-label-md text-label-md font-semibold text-on-surface">TCK-2027-0481</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1">Renouvellement certificat SSO FIDO2 agent conformité</div>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<div class="font-label-sm text-label-sm font-semibold text-on-surface">PayWave Africa SAS</div>
+<div class="font-caption text-caption text-outline tabular-nums">TEN-PWA-8819</div>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-caption text-caption">
+                      N1 Support
+                    </span>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-caption text-caption font-medium">
+                      P3 Normale
+                    </span>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<span class="font-caption text-caption text-on-surface-variant tabular-nums">5h 10m restantes</span>
+</td>
+<td class="py-space-md px-space-md text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">A. Ba</span>
+<div class="w-6 h-6 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center font-caption text-caption">AB</div>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low cursor-pointer transition-colors">
+<td class="py-space-md px-space-md">
+<div class="font-label-md text-label-md font-semibold text-on-surface">TCK-2027-0478</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1">Divergence mapping rôles annuaire Active Directory SAML</div>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<div class="font-label-sm text-label-sm font-semibold text-on-surface">Société Générale CI</div>
+<div class="font-caption text-caption text-outline tabular-nums">TEN-SGCI-1033</div>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-caption text-caption">
+                      N2 Intégration
+                    </span>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-caption text-caption font-semibold">
+                      P2 Élevée
+                    </span>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<span class="font-caption text-caption text-tertiary-container font-semibold tabular-nums">1h 15m restantes</span>
+</td>
+<td class="py-space-md px-space-md text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">K. Diallo</span>
+<div class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-caption text-caption font-bold">KD</div>
+</div>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-low cursor-pointer transition-colors">
+<td class="py-space-md px-space-md">
+<div class="font-label-md text-label-md font-semibold text-on-surface">TCK-2027-0466</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1">Création de profil auditeur externe COBAC en lecture seule</div>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<div class="font-label-sm text-label-sm font-semibold text-on-surface">Bridge Microfinance</div>
+<div class="font-caption text-caption text-outline tabular-nums">TEN-BMG-0021</div>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-caption text-caption">
+                      N1 Support
+                    </span>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-caption text-caption font-medium">
+                      P3 Normale
+                    </span>
+</td>
+<td class="py-space-md px-space-sm whitespace-nowrap">
+<span class="font-caption text-caption text-secondary font-medium tabular-nums">Dans les délais</span>
+</td>
+<td class="py-space-md px-space-md text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">F. Diop</span>
+<div class="w-6 h-6 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center font-caption text-caption">FD</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="p-space-md bg-surface-container-low flex items-center justify-between">
+<span class="font-caption text-caption text-on-surface-variant">Affichage 1 à 5 sur 18 tickets</span>
+<div class="flex items-center gap-space-xs">
+<button class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors disabled:opacity-50" disabled="" type="button">
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-primary text-on-primary flex items-center justify-center font-caption text-caption font-semibold" type="button">1</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-caption text-caption" type="button">2</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-caption text-caption" type="button">3</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Infrastructure Status Snapshot -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-md">
+<span class="w-3 h-3 rounded-full bg-secondary shrink-0"></span>
+<div>
+<div class="font-label-md text-label-md font-semibold text-on-surface">Cluster Réglementaire West Africa (W-AFR-01)</div>
+<div class="font-caption text-caption text-on-surface-variant">Tous les nœuds de signature électronique BCEAO fonctionnent nominalement (99.98% uptime).</div>
+</div>
+</div>
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-container-high transition-colors" type="button">
+            Consulter statut infra
+          </button>
+</div>
+</div>
+<!-- Right Column: Detailed Selected Ticket Diagnostic (5 Cols ~ 40%) -->
+<div class="lg:col-span-5 space-y-space-md">
+<!-- Header Card: Selected Ticket -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="space-y-space-xs">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-caption text-caption font-bold text-on-surface-variant uppercase tracking-wider">TEN-ATL-0921 • Groupe Atlantique</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-error text-on-error font-caption text-caption font-bold">P1 CRITIQUE</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">
+                TCK-2027-0489 : Échec d'export WORM sur rapport BCEAO
+              </h2>
+</div>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-secondary-fixed text-on-secondary-fixed font-caption text-caption font-semibold shrink-0">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Investigation L3
+            </span>
+</div>
+<!-- CRITICAL PRIVACY & SECURITY BANNER -->
+<div class="bg-tertiary-container/10 p-space-md rounded-xl space-y-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-7 h-7 rounded-lg bg-tertiary text-on-tertiary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-label-md text-label-md font-semibold text-tertiary">CONFIDENTIALITÉ BANCAIRE STRICTE</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                  Aucun accès aux données métier du client. L'équipe d'ingénierie opère exclusivement sur les métadonnées système, logs d'infrastructure chiffrés et traces de conteneur. Tout déchiffrement de contenu client nécessite une autorisation formelle horodatée.
+                </p>
+</div>
+</div>
+<div class="pt-space-xs flex items-center justify-end">
+<button class="inline-flex items-center gap-space-xs px-space-md py-1.5 bg-tertiary text-on-tertiary font-label-sm text-label-sm font-semibold rounded-lg hover:bg-tertiary/90 transition-colors shadow-xs" type="button">
+<span class="material-symbols-outlined text-[16px]">key</span>
+<span>Demander un accès temporaire au client</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Organisation Technical State Card -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm space-y-space-lg">
+<div>
+<h3 class="font-label-md text-label-md font-semibold text-on-surface uppercase tracking-wider mb-space-xs">
+              Contexte d'Hébergement &amp; Version
+            </h3>
+<div class="grid grid-cols-2 gap-space-md font-body-sm text-body-sm">
+<div class="p-space-sm bg-surface-container-low rounded-lg">
+<span class="font-caption text-caption text-on-surface-variant block">Offre &amp; Contrat</span>
+<span class="font-medium text-on-surface">Régulée v4.0 (Dedicated VPC Tier-III Abidjan)</span>
+</div>
+<div class="p-space-sm bg-surface-container-low rounded-lg">
+<span class="font-caption text-caption text-on-surface-variant block">Version Applicative</span>
+<span class="font-medium text-on-surface tabular-nums">Govern One Core v3.4.1 (Build 20270412.1)</span>
+</div>
+</div>
+</div>
+<!-- Feature Flags -->
+<div>
+<h4 class="font-label-sm text-label-sm font-semibold text-on-surface-variant uppercase tracking-wider mb-space-xs">
+              Feature Flags Actifs
+            </h4>
+<div class="grid grid-cols-2 gap-space-xs font-body-sm text-body-sm">
+<div class="flex items-center gap-space-xs p-1.5 rounded bg-surface-container-low text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+<span class="font-mono text-caption">engine_worm_rfc3161</span>
+</div>
+<div class="flex items-center gap-space-xs p-1.5 rounded bg-surface-container-low text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+<span class="font-mono text-caption">llm_sandbox_sovereign</span>
+</div>
+<div class="flex items-center gap-space-xs p-1.5 rounded bg-surface-container-low text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+<span class="font-mono text-caption">sso_fido2_strict</span>
+</div>
+<div class="flex items-center gap-space-xs p-1.5 rounded bg-surface-container-low text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-outline">cancel</span>
+<span class="font-mono text-caption">beta_automated_bceao_push</span>
+</div>
+</div>
+</div>
+<!-- Live Integration Health Status -->
+<div>
+<h4 class="font-label-sm text-label-sm font-semibold text-on-surface-variant uppercase tracking-wider mb-space-xs">
+              Santé des Intégrations Tenant
+            </h4>
+<div class="space-y-space-xs font-body-sm text-body-sm">
+<div class="p-space-sm bg-surface-container-low rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-medium text-on-surface">HSM Chiffrement</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant">Opérationnel (Latence 4ms)</span>
+</div>
+<div class="p-space-sm bg-error-container/20 rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 rounded-full bg-error animate-pulse"></span>
+<span class="font-medium text-error">Stockage S3 WORM</span>
+</div>
+<span class="font-caption text-caption text-error font-medium">Dégradé (Timeout I/O SHA-256)</span>
+</div>
+<div class="p-space-sm bg-surface-container-low rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-medium text-on-surface">Connecteur Active Directory</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant">Opérationnel (Sync 100%)</span>
+</div>
+<div class="p-space-sm bg-surface-container-low rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-medium text-on-surface">Passerelle SMS OTP</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant">Opérationnel</span>
+</div>
+</div>
+</div>
+<!-- Sanitized / Obfuscated System Logs -->
+<div>
+<div class="flex items-center justify-between mb-space-xs">
+<h4 class="font-label-sm text-label-sm font-semibold text-on-surface-variant uppercase tracking-wider">
+                Traces Système Chiffrées (Obfusquées)
+              </h4>
+<span class="font-caption text-caption text-secondary font-mono">HASH: 0x8F9...2E1</span>
+</div>
+<div class="bg-primary text-on-primary p-space-md rounded-lg font-mono text-[11px] leading-relaxed overflow-x-auto space-y-1">
+<div class="text-error-container">
+<span class="text-on-primary-container">10:41:22</span> [ERROR] [CryptoService] WORM write payload hash timeout &gt; 5000ms (Payload ID: pl_98f...e2a, tenant: TEN-ATL-0921)
+              </div>
+<div class="text-secondary-fixed">
+<span class="text-on-primary-container">10:40:15</span> [WARN] [StorageProxy] Retry 2/3 on storage target worm-abj-vault-01
+              </div>
+<div class="text-on-primary/70">
+<span class="text-on-primary-container">10:39:48</span> [INFO] [AuthAudit] Token session valid for user_id: usr_sec_8841 (Role: Compliance_Officer)
+              </div>
+</div>
+</div>
+<!-- Action Footer Buttons -->
+<div class="pt-space-xs flex items-center justify-between gap-space-sm flex-wrap">
+<button class="inline-flex items-center gap-space-xs px-space-md py-2 bg-error text-on-error font-label-sm text-label-sm font-semibold rounded-lg hover:bg-error/90 transition-colors shadow-xs" type="button">
+<span class="material-symbols-outlined text-[16px]">restart_alt</span>
+<span>Relancer le micro-service WORM</span>
+</button>
+<div class="flex items-center gap-space-xs">
+<button class="inline-flex items-center gap-space-xs px-space-md py-2 bg-surface-container text-on-surface font-label-sm text-label-sm rounded-lg hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">monitoring</span>
+<span>Grafana APM</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-md py-2 bg-primary text-on-primary font-label-sm text-label-sm font-semibold rounded-lg hover:bg-primary-container transition-colors shadow-xs" type="button">
+<span class="material-symbols-outlined text-[16px]">reply</span>
+<span>Rédiger réponse</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>
