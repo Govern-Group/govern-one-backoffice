@@ -1,6 +1,7 @@
 import type { ComponentProps, ReactNode } from "react";
 import { cn } from "@/lib/cn";
 import { Icon } from "./icon";
+import { Tr } from "@/i18n/client";
 
 const CHAMP =
   "h-input rounded-lg border border-outline-variant/70 bg-surface-container-lowest px-space-md text-body-sm text-on-surface transition-all focus:border-primary-container focus:ring-1 focus:ring-primary-container focus:outline-hidden disabled:opacity-60";
@@ -58,7 +59,7 @@ export function Select({ options, className, ...rest }: SelectProps) {
         const opt = typeof o === "string" ? { value: o, label: o } : o;
         return (
           <option key={opt.value} value={opt.value}>
-            {opt.label}
+            <Tr>{opt.label}</Tr>
           </option>
         );
       })}
@@ -124,16 +125,8 @@ export function SearchBar({ shortcut, className, containerClassName, ...rest }: 
   return (
     <div className={cn("relative flex items-center", containerClassName)}>
       <Icon name="search" className="pointer-events-none absolute left-space-md text-on-surface-variant" />
-      <input
-        type="search"
-        {...rest}
-        className={cn(CHAMP, largeur(className), "pl-9", shortcut && "pr-14", className)}
-      />
-      {shortcut && (
-        <kbd className="absolute right-space-md rounded border border-outline-variant/50 bg-surface-container px-1.5 py-0.5 text-mini text-on-surface-variant">
-          {shortcut}
-        </kbd>
-      )}
+      <input type="search" {...rest} className={cn(CHAMP, largeur(className), "pl-9", shortcut && "pr-14", className)} />
+      {shortcut && <kbd className="absolute right-space-md rounded border border-outline-variant/50 bg-surface-container px-1.5 py-0.5 text-mini text-on-surface-variant">{shortcut}</kbd>}
     </div>
   );
 }

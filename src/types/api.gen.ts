@@ -1,4 +1,4 @@
-// Fichier généré par scripts/generate-api-types.mjs — ne pas modifier à la main.
+// Fichier généré par scripts/generate-api-types.mjs : ne pas modifier à la main.
 // Source : https://govern-v2-api.govern-one.com/docs-json (Govern One API 0.1.0)
 
 export type HealthView = {
@@ -12,7 +12,61 @@ export type ErrorResponse = {
   message: string | Array<string>;
   error?: string;
   /** Code métier stable, à utiliser côté front plutôt que le message. */
-  code?: "PERMISSION_DENIED" | "NOT_IN_EDITION" | "QUOTA_EXCEEDED" | "PRIVILEGE_ESCALATION" | "SELF_GRANT_FORBIDDEN" | "RECENT_MFA_REQUIRED" | "MFA_CODE_INVALID" | "MFA_LOCKED" | "MFA_ALREADY_ENABLED" | "MFA_NOT_ENROLLING" | "MFA_RESET_MULTI_TENANT" | "FLOW_TOKEN_INVALID" | "PASSWORD_TOO_SHORT" | "PASSWORD_REUSED" | "SESSION_EXPIRED" | "SESSION_REVOKED" | "DOMAIN_CONFLICT" | "RISK_INVALID" | "RISK_DUPLICATE" | "RISK_CLOSED" | "STATUS_TRANSITION_FORBIDDEN" | "COTATION_MISSING" | "CATEGORY_IN_USE" | "CATEGORY_NOT_SELECTABLE" | "CATEGORIES_MAX" | "CATEGORIE_EXISTANTE" | "REGLE_INVALIDE" | "REGLE_IMPOSSIBLE" | "REGLE_ABSENTE" | "VERSION_FIGEE" | "DEUXIEME_APPROBATEUR_ABSENT" | "PRESET_INTERDIT_EN_PRODUCTION" | "NOMINATIVE_SESSION_REQUIRED" | "ACCESS_REQUEST_INVALID" | "ACCESS_REQUEST_CLOSED" | "ACCESS_GRANT_NOT_ACTIVE" | "ACCESS_GRANT_ENDED" | "STAFF_ROUTE_FORBIDDEN" | "PLATFORM_ROLE_REQUIRED" | "PLATFORM_TOKEN_LEGACY" | "LAST_PLATFORM_ADMIN" | "TOKEN_INVALID" | "INVITATION_NOT_PENDING" | "SOD_VIOLATION" | "LAST_ORG_ADMIN" | "ROLE_IN_USE" | "PARAMSET_UNKNOWN" | "PARAMSET_INVALID" | "PARAMSET_NOT_ACTIVE" | "DRAFT_EXISTS" | "ALREADY_APPROVED" | "EFFECTIVE_DATE_PAST" | "VERSION_IMMUTABLE" | "VERSION_CHANGED";
+  code?:
+    | "PERMISSION_DENIED"
+    | "NOT_IN_EDITION"
+    | "QUOTA_EXCEEDED"
+    | "PRIVILEGE_ESCALATION"
+    | "SELF_GRANT_FORBIDDEN"
+    | "RECENT_MFA_REQUIRED"
+    | "MFA_CODE_INVALID"
+    | "MFA_LOCKED"
+    | "MFA_ALREADY_ENABLED"
+    | "MFA_NOT_ENROLLING"
+    | "MFA_RESET_MULTI_TENANT"
+    | "FLOW_TOKEN_INVALID"
+    | "PASSWORD_TOO_SHORT"
+    | "PASSWORD_REUSED"
+    | "SESSION_EXPIRED"
+    | "SESSION_REVOKED"
+    | "DOMAIN_CONFLICT"
+    | "RISK_INVALID"
+    | "RISK_DUPLICATE"
+    | "RISK_CLOSED"
+    | "STATUS_TRANSITION_FORBIDDEN"
+    | "COTATION_MISSING"
+    | "CATEGORY_IN_USE"
+    | "CATEGORY_NOT_SELECTABLE"
+    | "CATEGORIES_MAX"
+    | "CATEGORIE_EXISTANTE"
+    | "REGLE_INVALIDE"
+    | "REGLE_IMPOSSIBLE"
+    | "REGLE_ABSENTE"
+    | "VERSION_FIGEE"
+    | "DEUXIEME_APPROBATEUR_ABSENT"
+    | "PRESET_INTERDIT_EN_PRODUCTION"
+    | "NOMINATIVE_SESSION_REQUIRED"
+    | "ACCESS_REQUEST_INVALID"
+    | "ACCESS_REQUEST_CLOSED"
+    | "ACCESS_GRANT_NOT_ACTIVE"
+    | "ACCESS_GRANT_ENDED"
+    | "STAFF_ROUTE_FORBIDDEN"
+    | "PLATFORM_ROLE_REQUIRED"
+    | "PLATFORM_TOKEN_LEGACY"
+    | "LAST_PLATFORM_ADMIN"
+    | "TOKEN_INVALID"
+    | "INVITATION_NOT_PENDING"
+    | "SOD_VIOLATION"
+    | "LAST_ORG_ADMIN"
+    | "ROLE_IN_USE"
+    | "PARAMSET_UNKNOWN"
+    | "PARAMSET_INVALID"
+    | "PARAMSET_NOT_ACTIVE"
+    | "DRAFT_EXISTS"
+    | "ALREADY_APPROVED"
+    | "EFFECTIVE_DATE_PAST"
+    | "VERSION_IMMUTABLE"
+    | "VERSION_CHANGED";
 };
 
 export type CapabilityPermissionView = {
@@ -141,6 +195,15 @@ export type CreateCompanyResponse = {
 export type UpdateTenantStatusDto = {
   /** `suspended` coupe l’accès et révoque les jetons en cours ; `active` le rétablit (nouvelle connexion nécessaire). */
   status: "active" | "suspended";
+};
+
+export type ChangeEditionDto = {
+  /** Clé de l’Édition cible (`GET /platform/editions`). */
+  edition: string;
+  /** Motif, obligatoire (20 caractères) pour une Édition inférieure. */
+  reason?: string;
+  /** true : aperçu d’impact sans rien modifier. */
+  dryRun?: boolean;
 };
 
 export type LoginTokenResponse = {
@@ -2767,6 +2830,8 @@ export interface Routes {
   "POST /tenants/create-company": { body: CreateCompanyDto; response: CreateCompanyResponse };
   /** Suspendre ou réactiver un client */
   "PATCH /tenants/{tenantId}/status": { body: UpdateTenantStatusDto; response: unknown };
+  /** Changer l’Édition d’un client */
+  "PUT /tenants/{tenantId}/edition": { body: ChangeEditionDto; response: unknown };
   /** Se connecter */
   "POST /auth/login": { body: CredentialsDto; response: LoginTokenResponse | LoginSelectionResponse | LoginPasswordChangeResponse | LoginMfaRequiredResponse | LoginEnrollmentRequiredResponse };
   /** Changer un mot de passe fixé par un tiers */

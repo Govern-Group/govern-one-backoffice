@@ -32,6 +32,8 @@ type Options<K extends keyof Routes> = {
   /** `false` pour une route publique (connexion, canal de signalement…). */
   authentifie?: boolean;
   headers?: Record<string, string>;
+  /** Corps binaire (dépôt de fichier) : `Content-Type` est alors fourni dans `headers`. */
+  corpsBrut?: BodyInit;
 };
 
 function construireUrl(base: string, chemin: string, params?: Options<never>["params"], query?: Options<never>["query"]) {
@@ -79,7 +81,7 @@ export async function appelBrut<K extends keyof Routes>(route: K, opts: Options<
     headers.Authorization = `Bearer ${session.token}`;
   }
 
-  let corps: BodyInit | undefined;
+  let corps: BodyInit | undefined = opts.corpsBrut;
   if (opts.body !== undefined) {
     headers["Content-Type"] = "application/json";
     corps = JSON.stringify(opts.body);
@@ -123,6 +125,8 @@ export function libelleErreur(e: unknown): string {
       return "Votre rôle plateforme ne permet pas cette action.";
     case "RECENT_MFA_REQUIRED":
       return "Cette action demande une confirmation récente de votre second facteur.";
+    case "PAYS_NON_OUVERT":
+      return "Ce pays n’est pas encore ouvert sur la plateforme : ouvrez-le avant d’y créer un client. Rien n’a été créé.";
     default:
       return e.message;
   }

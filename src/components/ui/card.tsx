@@ -9,16 +9,36 @@ type CardProps = ComponentProps<"section"> & {
 };
 
 const VARIANTES = {
-  shadow: "bg-surface-container-lowest shadow-xs",
-  border: "bg-surface-container-lowest border border-outline-variant/60",
+  shadow: "bg-surface-container-lowest border border-line shadow-hairline",
+  border: "bg-surface-container-lowest border border-line",
   flat: "bg-surface-container-lowest",
   muted: "bg-surface-container-low",
 } as const;
-const PADDINGS = { none: "", sm: "p-space-md", md: "p-space-lg", lg: "p-space-xl" } as const;
+const PADDINGS = {
+  none: "",
+  sm: "p-space-md",
+  md: "p-space-lg",
+  lg: "p-space-xl",
+} as const;
 
 /** Carte : conteneur blanc à rayon 8 px. */
-export function Card({ variant = "shadow", padding = "lg", className, ...rest }: CardProps) {
-  return <section {...rest} className={cn("rounded-xl", VARIANTES[variant], PADDINGS[padding], className)} />;
+export function Card({
+  variant = "shadow",
+  padding = "lg",
+  className,
+  ...rest
+}: CardProps) {
+  return (
+    <section
+      {...rest}
+      className={cn(
+        "rounded-full",
+        VARIANTES[variant],
+        PADDINGS[padding],
+        className,
+      )}
+    />
+  );
 }
 
 type CardHeaderProps = {
@@ -32,17 +52,41 @@ type CardHeaderProps = {
 };
 
 /** En-tête de carte : icône, titre, sous-titre et actions alignées à droite. */
-export function CardHeader({ title, icon, subtitle, actions, className, as: Titre = "h2" }: CardHeaderProps) {
+export function CardHeader({
+  title,
+  icon,
+  subtitle,
+  actions,
+  className,
+  as: Titre = "h2",
+}: CardHeaderProps) {
   return (
-    <div className={cn("flex items-center justify-between gap-space-md pb-space-md mb-space-md", className)}>
+    <div
+      className={cn(
+        "flex items-center justify-between gap-space-md border-b border-line pb-space-md mb-space-md",
+        className,
+      )}
+    >
       <div className="min-w-0">
         <div className="flex items-center gap-space-sm">
-          {icon && <Icon name={icon} size="xl" className="text-primary-container" />}
-          <Titre className="text-headline-sm text-primary">{title}</Titre>
+          {icon && (
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-forest-tint text-secondary">
+              <Icon name={icon} size="lg" />
+            </span>
+          )}
+          <Titre className="text-headline-sm font-bold tracking-tight text-primary">
+            {title}
+          </Titre>
         </div>
-        {subtitle && <p className="mt-0.5 text-caption text-on-surface-variant">{subtitle}</p>}
+        {subtitle && (
+          <p className="mt-0.5 text-caption text-on-surface-variant">
+            {subtitle}
+          </p>
+        )}
       </div>
-      {actions && <div className="flex shrink-0 items-center gap-space-sm">{actions}</div>}
+      {actions && (
+        <div className="flex shrink-0 items-center gap-space-sm">{actions}</div>
+      )}
     </div>
   );
 }
@@ -60,15 +104,38 @@ type KpiCardProps = {
 };
 
 /** Carte d'indicateur clé : libellé, icône, valeur et contenu libre (barre, pied). */
-export function KpiCard({ label, icon, iconClassName = "text-secondary", value, valueClassName = "text-primary", suffix, children, className }: KpiCardProps) {
+export function KpiCard({
+  label,
+  icon,
+  iconClassName = "text-secondary",
+  value,
+  valueClassName = "text-primary",
+  suffix,
+  children,
+  className,
+}: KpiCardProps) {
   return (
-    <div className={cn("flex flex-col justify-between rounded-xl bg-surface-container-lowest p-space-xl shadow-xs", className)}>
+    <div
+      className={cn(
+        "flex flex-col justify-between rounded-full border border-line bg-surface-container-lowest p-space-xl shadow-hairline",
+        className,
+      )}
+    >
       <div className="mb-space-sm flex items-center justify-between gap-space-sm">
-        <span className="text-caption font-semibold tracking-wider text-on-surface-variant uppercase">{label}</span>
+        <span className="text-caption font-semibold tracking-wider text-on-surface-variant uppercase">
+          {label}
+        </span>
         {icon && <Icon name={icon} size="lg" className={iconClassName} />}
       </div>
       <div className="mb-space-xs flex items-baseline gap-space-sm">
-        <span className={cn("font-mono text-headline-xl font-bold tabular", valueClassName)}>{value}</span>
+        <span
+          className={cn(
+            "font-mono text-headline-xl font-bold tabular",
+            valueClassName,
+          )}
+        >
+          {value}
+        </span>
         {suffix}
       </div>
       {children}

@@ -1,0 +1,1561 @@
+{
+ "Retour à la page de connexion": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Veuillez patienter…": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Activer votre compte": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx",
+  "app\\[lang]\\(auth)\\invitation\\page.tsx"
+ ],
+ "Choisissez votre mot de passe (12 caractères au moins) ; la vérification en deux étapes suit.": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Mot de passe": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Confirmation": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Vérification en deux étapes": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Saisissez le code à 6 chiffres de votre application d’authentification, ou un code de secours.": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Code": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Choisir votre mot de passe": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Le mot de passe actuel a été fixé par un administrateur : choisissez le vôtre (12 caractères au moins).": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Nouveau mot de passe": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Activer la vérification en deux étapes": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Elle est obligatoire pour votre organisation. Ajoutez le compte dans votre application d’authentification, puis saisissez le code affiché.": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Clé à saisir dans l’application :": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Ouvrir dans l’application d’authentification": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Codes de secours": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Ils ne seront affichés qu’une fois. Conservez-les hors de votre téléphone : chacun permet une connexion si vous perdez l’accès à l’application.": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "J’ai conservé mes codes": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Console interne": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx",
+  "app\\[lang]\\(auth)\\layout.tsx",
+  "components\\layout\\barre-laterale.tsx"
+ ],
+ "Réservée aux comptes nominatifs de l’équipe Govern One.": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Adresse e-mail": [
+  "app\\[lang]\\(auth)\\connexion\\formulaire.tsx"
+ ],
+ "Connexion": [
+  "app\\[lang]\\(auth)\\connexion\\page.tsx"
+ ],
+ "Govern One": [
+  "app\\[lang]\\(auth)\\layout.tsx",
+  "components\\layout\\barre-laterale.tsx"
+ ],
+ "© 2025 Govern Group - Corporate. Tous droits réservés.": [
+  "app\\[lang]\\(auth)\\layout.tsx"
+ ],
+ "Abonnements": [
+  "app\\[lang]\\(backoffice)\\abonnements\\page.tsx"
+ ],
+ "Plateforme & journal d’audit": [
+  "app\\[lang]\\(backoffice)\\audit\\page.tsx"
+ ],
+ "Journal plateforme": [
+  "app\\[lang]\\(backoffice)\\audit\\page.tsx",
+  "features\\journal\\vue-journal-api.tsx"
+ ],
+ "Journal en ajout seul et vérification de son intégrité.": [
+  "app\\[lang]\\(backoffice)\\audit\\page.tsx"
+ ],
+ "Tenants & Déploiements": [
+  "app\\[lang]\\(backoffice)\\clients\\page.tsx"
+ ],
+ "Aucun client dans le journal récent": [
+  "app\\[lang]\\(backoffice)\\clients\\page.tsx"
+ ],
+ "Les clients créés depuis ce back-office apparaîtront ici. Un client plus ancien se gère par son identifiant ci-dessous.": [
+  "app\\[lang]\\(backoffice)\\clients\\page.tsx"
+ ],
+ " · créé le {v1}": [
+  "app\\[lang]\\(backoffice)\\clients\\page.tsx"
+ ],
+ "Clients & offres": [
+  "app\\[lang]\\(backoffice)\\clients\\page.tsx"
+ ],
+ "Provisionnement des organisations clientes (base dédiée, rôles par défaut, premier administrateur) et contrôle de leur accès.": [
+  "app\\[lang]\\(backoffice)\\clients\\page.tsx"
+ ],
+ "Clients connus": [
+  "app\\[lang]\\(backoffice)\\clients\\page.tsx"
+ ],
+ "Reconstitué depuis le journal d’audit plateforme (pas encore de liste dans l’API).": [
+  "app\\[lang]\\(backoffice)\\clients\\page.tsx"
+ ],
+ "Suspendre ou réactiver": [
+  "app\\[lang]\\(backoffice)\\clients\\page.tsx"
+ ],
+ "Suspendre coupe l’accès et révoque les sessions ; réactiver impose une nouvelle connexion.": [
+  "app\\[lang]\\(backoffice)\\clients\\page.tsx"
+ ],
+ "Commissions": [
+  "app\\[lang]\\(backoffice)\\commissions\\page.tsx"
+ ],
+ "Comptes plateforme": [
+  "app\\[lang]\\(backoffice)\\comptes\\page.tsx",
+  "features\\comptes\\vue-comptes-api.tsx"
+ ],
+ "Comptes nominatifs, rôles, verrouillage et invitations.": [
+  "app\\[lang]\\(backoffice)\\comptes\\page.tsx"
+ ],
+ "Éditeur d'obligation": [
+  "app\\[lang]\\(backoffice)\\contenu\\obligations\\[obligationId]\\page.tsx"
+ ],
+ "Obligation": [
+  "app\\[lang]\\(backoffice)\\contenu\\obligations\\[obligationId]\\page.tsx",
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Brouillon, revue experte, approbation et versions.": [
+  "app\\[lang]\\(backoffice)\\contenu\\obligations\\[obligationId]\\page.tsx"
+ ],
+ "Publication d'une version de pack": [
+  "app\\[lang]\\(backoffice)\\contenu\\packs\\[packId]\\publier\\page.tsx"
+ ],
+ "Pack": [
+  "app\\[lang]\\(backoffice)\\contenu\\packs\\[packId]\\publier\\page.tsx",
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Composition, contrôles QA, publication et vérification d’intégrité.": [
+  "app\\[lang]\\(backoffice)\\contenu\\packs\\[packId]\\publier\\page.tsx"
+ ],
+ "Contenu réglementaire — file de travail": [
+  "app\\[lang]\\(backoffice)\\contenu\\page.tsx"
+ ],
+ "File de travail": [
+  "app\\[lang]\\(backoffice)\\contenu\\page.tsx"
+ ],
+ "Textes sources, obligations, revue experte et packs publiés aux clients.": [
+  "app\\[lang]\\(backoffice)\\contenu\\page.tsx"
+ ],
+ "Customer Success": [
+  "app\\[lang]\\(backoffice)\\customer-success\\page.tsx"
+ ],
+ "Éditions & droits": [
+  "app\\[lang]\\(backoffice)\\editions\\page.tsx"
+ ],
+ "Éditions, catalogue des capacités et jeux de paramètres plateforme.": [
+  "app\\[lang]\\(backoffice)\\editions\\page.tsx"
+ ],
+ "Cet écran n’a pas pu être chargé": [
+  "app\\[lang]\\(backoffice)\\error.tsx"
+ ],
+ "Le service est momentanément indisponible, ou votre rôle plateforme ne donne pas accès à ces données.": [
+  "app\\[lang]\\(backoffice)\\error.tsx"
+ ],
+ "Exploitation": [
+  "app\\[lang]\\(backoffice)\\exploitation\\page.tsx"
+ ],
+ "Couverture, astreinte, alertes, mode lecture seule et tests de reprise.": [
+  "app\\[lang]\\(backoffice)\\exploitation\\page.tsx"
+ ],
+ "Supervision IA": [
+  "app\\[lang]\\(backoffice)\\ia\\page.tsx"
+ ],
+ "Coupe-circuit, politique d’usage des données et entraînement.": [
+  "app\\[lang]\\(backoffice)\\ia\\page.tsx"
+ ],
+ "Incidents": [
+  "app\\[lang]\\(backoffice)\\incidents\\page.tsx"
+ ],
+ "Registre, page de statut, fiches pays de notification et indicateurs.": [
+  "app\\[lang]\\(backoffice)\\incidents\\page.tsx"
+ ],
+ "Incident": [
+  "app\\[lang]\\(backoffice)\\incidents\\[incidentId]\\page.tsx",
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Responsables, registre, impact client, notification, post-mortem et clôture.": [
+  "app\\[lang]\\(backoffice)\\incidents\\[incidentId]\\page.tsx"
+ ],
+ "Catalogue d'offres": [
+  "app\\[lang]\\(backoffice)\\offres\\page.tsx"
+ ],
+ "Partenaires": [
+  "app\\[lang]\\(backoffice)\\partenaires\\page.tsx"
+ ],
+ "Pays": [
+  "app\\[lang]\\(backoffice)\\pays\\page.tsx",
+  "features\\incidents\\vue-incidents-api.tsx",
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Avis des conseils locaux, conditions et activation des pays.": [
+  "app\\[lang]\\(backoffice)\\pays\\page.tsx"
+ ],
+ "Sous-traitants": [
+  "app\\[lang]\\(backoffice)\\sous-traitants\\page.tsx"
+ ],
+ "Registre versionné, validations, activation et revue annuelle.": [
+  "app\\[lang]\\(backoffice)\\sous-traitants\\page.tsx"
+ ],
+ "Console de support": [
+  "app\\[lang]\\(backoffice)\\support\\page.tsx"
+ ],
+ "Accès exceptionnels approuvés par le client, clés de données et sorties de clients.": [
+  "app\\[lang]\\(backoffice)\\support\\page.tsx"
+ ],
+ "Trust Center": [
+  "app\\[lang]\\(backoffice)\\trust-center\\page.tsx"
+ ],
+ "Affirmations, versions publiées, documents et demandes d’accès.": [
+  "app\\[lang]\\(backoffice)\\trust-center\\page.tsx"
+ ],
+ "Ingénierie GRC": [
+  "components\\layout\\barre-laterale.tsx"
+ ],
+ "Navigation du back-office": [
+  "components\\layout\\barre-laterale.tsx"
+ ],
+ "Écran pas encore disponible": [
+  "components\\layout\\barre-laterale.tsx"
+ ],
+ "Bientôt": [
+  "components\\layout\\barre-laterale.tsx"
+ ],
+ "Écran à implémenter. Maquette de référence :": [
+  "components\\layout\\ecran-a-implementer.tsx"
+ ],
+ "Fermer": [
+  "components\\ui\\overlay.tsx",
+  "components\\ui\\toast.tsx"
+ ],
+ "Pagination": [
+  "components\\ui\\pagination.tsx"
+ ],
+ "Première page": [
+  "components\\ui\\pagination.tsx"
+ ],
+ "Page précédente": [
+  "components\\ui\\pagination.tsx"
+ ],
+ "Précédent": [
+  "components\\ui\\pagination.tsx"
+ ],
+ "Page suivante": [
+  "components\\ui\\pagination.tsx"
+ ],
+ "Suivant": [
+  "components\\ui\\pagination.tsx"
+ ],
+ "Dernière page": [
+  "components\\ui\\pagination.tsx"
+ ],
+ "Réactiver": [
+  "features\\clients\\bouton-statut.tsx"
+ ],
+ "Suspendre": [
+  "features\\clients\\bouton-statut.tsx"
+ ],
+ "Identifiant client": [
+  "features\\clients\\bouton-statut.tsx",
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Client créé": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Base dédiée, rôles par défaut et entité racine provisionnés.": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Organisation": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Édition": [
+  "features\\clients\\formulaire-creation.tsx",
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Statut": [
+  "features\\clients\\formulaire-creation.tsx",
+  "features\\comptes\\vue-comptes-api.tsx",
+  "features\\contenu\\vue-contenu-api.tsx",
+  "features\\editions\\vue-editions-api.tsx",
+  "features\\exploitation\\vue-exploitation-api.tsx",
+  "features\\incidents\\vue-incidents-api.tsx",
+  "features\\pays\\vue-pays-api.tsx",
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx",
+  "features\\support\\vue-support-api.tsx",
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Premier administrateur": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Cet e-mail avait déjà une identité Govern One : son mot de passe actuel est conservé.": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "L’administrateur se connecte à l’application cliente avec cet e-mail ; l’identifiant client sert à choisir l’organisation s’il en a plusieurs.": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Créer un autre client": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Nouveau client": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Provisionnement complet ; tout est annulé en cas d’échec.": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Nom de l’organisation": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Alpha Bank": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Défaut : essential": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "{name} (hypothèse)": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Essential (défaut)": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Langue par défaut": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Français": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Anglais": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Pays (ISO)": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Devise": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Fuseau": [
+  "features\\clients\\formulaire-creation.tsx",
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Nom complet": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "E-mail": [
+  "features\\clients\\formulaire-creation.tsx",
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Mot de passe initial": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "12 caractères au moins. Conservé si l’e-mail a déjà un compte Govern One.": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Provisionnement…": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Créer le client": [
+  "features\\clients\\formulaire-creation.tsx"
+ ],
+ "Calcul…": [
+  "features\\commun\\calcul.tsx"
+ ],
+ "Module non inclus dans votre Édition": [
+  "features\\commun\\module-indisponible.tsx"
+ ],
+ "Module non accessible": [
+  "features\\commun\\module-indisponible.tsx"
+ ],
+ "Voir les Éditions": [
+  "features\\commun\\module-indisponible.tsx"
+ ],
+ "20 caractères au moins.": [
+  "features\\commun\\operation.tsx"
+ ],
+ "Facultatif.": [
+  "features\\commun\\operation.tsx"
+ ],
+ "Cet écran est disponible une fois le back-office relié à l’API Govern One (variable API_URL).": [
+  "features\\commun\\page-plateforme.tsx"
+ ],
+ "Lecture…": [
+  "features\\commun\\panneau.tsx"
+ ],
+ "Actualiser": [
+  "features\\commun\\panneau.tsx"
+ ],
+ "Chargement…": [
+  "features\\commun\\panneau.tsx"
+ ],
+ "Aucune donnée.": [
+  "features\\commun\\tableau-brut.tsx"
+ ],
+ "Comptes nominatifs de l’équipe Govern One ; l’invité active son compte et son MFA depuis le lien reçu.": [
+  "features\\comptes\\vue-comptes-api.tsx"
+ ],
+ "Aucun compte plateforme.": [
+  "features\\comptes\\vue-comptes-api.tsx"
+ ],
+ "Compte": [
+  "features\\comptes\\vue-comptes-api.tsx"
+ ],
+ "Rôles": [
+  "features\\comptes\\vue-comptes-api.tsx"
+ ],
+ "Activé": [
+  "features\\comptes\\vue-comptes-api.tsx"
+ ],
+ "Dernière connexion": [
+  "features\\comptes\\vue-comptes-api.tsx"
+ ],
+ "À réexaminer": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Texte source modifié, remplacé ou abrogé : les obligations liées doivent être revues.": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Intitulé": [
+  "features\\contenu\\vue-contenu-api.tsx",
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Juridiction": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Criticité": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Obligations": [
+  "features\\contenu\\vue-contenu-api.tsx",
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "{length} obligation(s) · {length_} en revue": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Aucune obligation.": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Textes sources": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Texte": [
+  "features\\contenu\\vue-contenu-api.tsx",
+  "features\\incidents\\vue-incidents-api.tsx",
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Niveau": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Droits": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Aucun texte source.": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Packs": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Version publiée": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Maturité": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Aucun pack.": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Experts valideurs": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Expert": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Juridictions": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Aucun expert habilité.": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Version {texte}": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Source : {texte}": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Modifier le brouillon": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Modifier": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Soumettre à la revue experte": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Soumettre": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Revue experte": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Revue": [
+  "features\\contenu\\vue-contenu-api.tsx",
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx",
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Expert habilité pour la juridiction, sans conflit, distinct de l’auteur ; deux validations pour un contenu critique ou élevé.": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Avis": [
+  "features\\contenu\\vue-contenu-api.tsx",
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Favorable": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Défavorable (renvoi)": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Commentaire": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Approuver l’obligation": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Approuver": [
+  "features\\contenu\\vue-contenu-api.tsx",
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Nouvelle version": [
+  "features\\contenu\\vue-contenu-api.tsx",
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "À partir de la dernière version approuvée ou publiée ; aucune modification silencieuse.": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Motif": [
+  "features\\contenu\\vue-contenu-api.tsx",
+  "features\\editions\\vue-editions-api.tsx",
+  "features\\incidents\\vue-incidents-api.tsx",
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx",
+  "features\\support\\vue-support-api.tsx",
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Article": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Acteur": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Fréquence": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Versions et revues": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Version": [
+  "features\\contenu\\vue-contenu-api.tsx",
+  "features\\editions\\vue-editions-api.tsx",
+  "features\\ia\\vue-ia-api.tsx",
+  "features\\pays\\vue-pays-api.tsx",
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx",
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Auteur": [
+  "features\\contenu\\vue-contenu-api.tsx",
+  "features\\journal\\vue-journal-api.tsx"
+ ],
+ "Date": [
+  "features\\contenu\\vue-contenu-api.tsx",
+  "features\\journal\\vue-journal-api.tsx"
+ ],
+ "Une seule version.": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "défavorable": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Intègre": [
+  "features\\contenu\\vue-contenu-api.tsx",
+  "features\\journal\\vue-journal-api.tsx"
+ ],
+ "Altérée": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Maturité : {texte}": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Composition": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "{length} obligation(s) dans le pack · {length_} approuvée(s) disponible(s)": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Pack vide.": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Contrôles QA": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Publiable : aucune anomalie bloquante sur {v1} obligation(s).": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Les contrôles bloquants doivent tous réussir avant la publication.": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Contrôle": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Résultat": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Détail": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Aucune anomalie.": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Aucun contrôle QA disponible.": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Publication": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Date d’effet, empreinte et impact (ajouts, retraits, modifications, clients) ; bascule pour tous les clients à la date d’effet.": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Date d’effet": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Empreinte": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Aucune version publiée.": [
+  "features\\contenu\\vue-contenu-api.tsx"
+ ],
+ "Éditions": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Une modification prend effet immédiatement pour tous les clients de l’Édition.": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Aucune Édition.": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Clé": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Modules": [
+  "features\\editions\\vue-editions-api.tsx",
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Quotas": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Jeux de paramètres plateforme": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Versions rédigées, approuvées par des personnes distinctes du rédacteur, puis en vigueur à leur date d’effet.": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Aucun jeu de paramètres déclaré.": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Jeu": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Lot": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Approbations exigées": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Catalogue des capacités": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Famille « core » toujours incluse ; « business » selon l’Édition.": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Catalogue vide.": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Capacité": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Famille": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Socle": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Métier": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Permissions": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Jeu {v1}": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Historique des versions et version en vigueur.": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Rédiger une version": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Valeurs (JSON)": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "En vigueur à partir du": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Version en vigueur": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Aucune version en vigueur.": [
+  "features\\editions\\vue-editions-api.tsx"
+ ],
+ "Aucune version.": [
+  "features\\editions\\vue-editions-api.tsx",
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Effet": [
+  "features\\editions\\vue-editions-api.tsx",
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Approbations": [
+  "features\\editions\\vue-editions-api.tsx",
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "jour ouvré": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "jour non ouvré": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Ville": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Plage locale": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "— Choisir —": [
+  "features\\exploitation\\vue-exploitation-api.tsx",
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Mode de la plateforme": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "En lecture seule, les écritures des clients sont refusées (503) ; l’épisode est journalisé avec sa durée.": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Plage de couverture : 07:00–19:00 UTC les jours ouvrés.": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Couverture d’un jour": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Date (AAAA-MM-JJ)": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Alertes de supervision": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "{length} alerte(s) non acquittée(s) ; escalade sans acquittement.": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Aucune alerte.": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Le": [
+  "features\\exploitation\\vue-exploitation-api.tsx",
+  "features\\incidents\\vue-incidents-api.tsx",
+  "features\\pays\\vue-pays-api.tsx",
+  "features\\support\\vue-support-api.tsx",
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Indicateur": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Gravité": [
+  "features\\exploitation\\vue-exploitation-api.tsx",
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Composant": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Astreinte": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Publiée au moins 14 jours avant ; titulaire et suppléant distincts.": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Aucune semaine publiée.": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Semaine du": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Titulaire": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Suppléant": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Revue de couverture": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Du AAAA-MM-JJ au AAAA-MM-JJ": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Tests de reprise et de restauration": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Étapes au journal chaîné, contrôle d’intégrité, rapport signé par le CTO.": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Numéro du test": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Ouvrir le test": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Test de reprise {v1}": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Enregistrer une étape": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Étape": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Contrôle d’intégrité": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Intégrité": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Empreintes identiques, comptages égaux, échantillon de 100 objets validé ; tout écart ouvre un incident S2.": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Empreinte SHA-256 avant": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Empreinte SHA-256 après": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Comptages (JSON)": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Taille de l’échantillon": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Objets valides": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Signer le rapport (CTO)": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Signer": [
+  "features\\exploitation\\vue-exploitation-api.tsx",
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Étapes": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Aucune étape.": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Rapport": [
+  "features\\exploitation\\vue-exploitation-api.tsx"
+ ],
+ "Tous les clients (global)": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Coupe-circuit": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Global ou par client : aucune requête IA n’aboutit au-delà de 60 secondes après l’activation.": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Activer le coupe-circuit": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Couper l’IA": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Périmètre": [
+  "features\\ia\\vue-ia-api.tsx",
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Couper": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Lever le coupe-circuit": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Rétablir l’IA": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Rétablir": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Politique d’usage des données par l’IA": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Chaque publication crée une nouvelle version.": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Publier une version de la politique": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Publier une version": [
+  "features\\ia\\vue-ia-api.tsx",
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Texte de la politique": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Publier": [
+  "features\\ia\\vue-ia-api.tsx",
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Entraînement sur les données d’un client": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Interdit par défaut ; levée seulement sur engagement signé du client, approuvé ici.": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Approuver un engagement de levée": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Approuver un engagement": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Client": [
+  "features\\ia\\vue-ia-api.tsx",
+  "features\\incidents\\vue-incidents-api.tsx",
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Référence de l’engagement": [
+  "features\\ia\\vue-ia-api.tsx"
+ ],
+ "Registre des incidents": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "{length} incident(s) · {length_} en cours": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Aucun incident.": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Catégorie": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Sécurité": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Disponibilité": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Détecté": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Page de statut": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "État par service, sans aucune donnée client ; en S1, validation par un second lecteur.": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "La mise à jour publiée est visible sur la page de statut publique de Govern One.": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Journaux gelés": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "À consulter avant toute purge de journaux : un incident en cours les gèle.": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Aucun journal gelé.": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Journal": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Depuis": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Fiches pays de notification": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Validées par un conseil ; l’outil n’affirme aucun délai légal par défaut. Aucun pays ouvert sans fiche.": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Aucune fiche pays.": [
+  "features\\incidents\\vue-incidents-api.tsx",
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Délais": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Validée": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Contrôler avant ouverture": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Pays, ex. : BJ, CI": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Indicateurs": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Synthèse annuelle sans donnée client, manquements de détection du mois.": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Synthèse annuelle": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Année": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Manquements de détection": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Mois (AAAA-MM)": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Type": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Première information": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Mise à jour": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Clôture": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Impact": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Début (UTC)": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Prochaine mise à jour": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Clients (identifiants)": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Séparés par des virgules ; vide : clients touchés.": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Données personnelles": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Nommer les responsables": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Responsables": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Responsable de l’incident": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Responsable de la communication": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Ajouter une ligne au registre": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Ajouter au registre": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Registre en ajout seul : une correction est une nouvelle ligne.": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Nouvelle gravité (si changement)": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Confirmer l’impact sur un client": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Impact client": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Étendue": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Du": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Au": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Données personnelles concernées": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Informer les clients": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Décision de notification": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Décision de notifier": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Décision signée ; l’outil n’envoie rien à une autorité.": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Décision": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Notifier": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Ne pas notifier": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Instance ou autorité visée": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Déclarer la remise en service": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Remis en service": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Le (vide : maintenant)": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Analyse post-incident": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Post-mortem": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Synthèse": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Actions correctives": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Une par ligne.": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Analyser un manquement de détection": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Manquement de détection": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Exigé à la clôture d’un incident signalé d’abord par un client.": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Cause": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Indicateur manquant": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Clore l’incident": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Clore": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Refusée sans responsable, sans post-mortem (S1, S2) ou sans décision de notification (données personnelles).": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Registre": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Ajout seul, horodaté.": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Registre vide.": [
+  "features\\incidents\\vue-incidents-api.tsx",
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Par": [
+  "features\\incidents\\vue-incidents-api.tsx",
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Obligations de notification des pays concernés": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Rien n’est envoyé à une autorité.": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Échéances": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Aucune obligation lue.": [
+  "features\\incidents\\vue-incidents-api.tsx"
+ ],
+ "Dossier": [
+  "features\\incidents\\vue-incidents-api.tsx",
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "{texte} entrée(s) vérifiée(s).": [
+  "features\\journal\\vue-journal-api.tsx"
+ ],
+ "à l’entrée n° {texte} :": [
+  "features\\journal\\vue-journal-api.tsx"
+ ],
+ "Rompu": [
+  "features\\journal\\vue-journal-api.tsx"
+ ],
+ "Intégrité du journal": [
+  "features\\journal\\vue-journal-api.tsx"
+ ],
+ "Recalcule le chaînage des empreintes et contrôle les points de contrôle signés.": [
+  "features\\journal\\vue-journal-api.tsx"
+ ],
+ "Vérifier le journal plateforme": [
+  "features\\journal\\vue-journal-api.tsx"
+ ],
+ "100 dernières entrées, en ajout seul.": [
+  "features\\journal\\vue-journal-api.tsx"
+ ],
+ "Journal vide.": [
+  "features\\journal\\vue-journal-api.tsx"
+ ],
+ "Action": [
+  "features\\journal\\vue-journal-api.tsx"
+ ],
+ "Cible": [
+  "features\\journal\\vue-journal-api.tsx"
+ ],
+ "Fiches pays": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Aucun pays activé sans avis du conseil local à jour et conditions remplies ; l’activation revient à une autre personne que le rédacteur.": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Nom": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "À revoir avant": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Nouveaux clients": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Acceptés": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Fermés": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Pays {v1} · {v2}": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Nouvel avis du conseil local": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Nouvel avis": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Activer le pays {code}": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Activer le pays": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Activer": [
+  "features\\pays\\vue-pays-api.tsx",
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Conditions de l’avis": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Condition": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "État": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Aucune condition.": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Avis en vigueur": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Historique": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Conclusion": [
+  "features\\pays\\vue-pays-api.tsx"
+ ],
+ "Contrôle de déploiement": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Sous-traitants actifs en défaut : un résultat négatif doit bloquer le déploiement.": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Aucun sous-traitant actif en défaut.": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Conforme": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Défauts non détaillés.": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Sous-traitant": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Défauts": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Registre des sous-traitants": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Fiches versionnées, accord de traitement, transferts à analyser, revue annuelle.": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Service": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Hébergement": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Accord": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Version résumée pour le Trust Center": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Sans contrat ni condition commerciale.": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Afficher le résumé": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Sous-traitant {v1}": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Proposer un changement": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Activer pour des données de clients réels": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Enregistrer la revue annuelle": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Revue annuelle": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Prochaine revue (vide : 12 mois)": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Versions": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Urgence": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Oui": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Fiche": [
+  "features\\sous-traitants\\vue-sous-traitants-api.tsx"
+ ],
+ "Client concerné": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Les accès exceptionnels et les clés de données se consultent client par client.": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "— Choisir un client —": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Accès exceptionnels": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Ticket et motif obligatoires, jamais l’administration ; lecture seule par défaut, 4 h par défaut et 24 h au plus. Le client approuve.": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Aucune demande chez ce client.": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Ticket": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Mode": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Lecture": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Échéance": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Clés de données": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Versions et KEK d’enveloppe ; aucun matériel de clé n’est jamais affiché.": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Aucune clé.": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Créée": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Retirée": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Sorties de clients": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Grâce de 60 jours, approbations RSSI puis CTO, destruction, certificat signé.": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Aucune sortie en cours.": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Fin de grâce": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Sortie du client {v1}": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Approuver la destruction": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "RSSI puis CTO, deux personnes distinctes.": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Exécuter la destruction": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Détruire": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Irréversible. Exige la grâce écoulée, deux approbations et l’accusé d’export ou la renonciation du client.": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Saisissez DÉTRUIRE pour confirmer": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Détruire définitivement": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Signer le certificat de destruction": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Signer le certificat": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Rôle": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Aucune approbation.": [
+  "features\\support\\vue-support-api.tsx"
+ ],
+ "Registre des affirmations": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "« À revoir » au-delà de la date de revue ou après un changement d’hébergeur ou de sous-traitant.": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Aucune affirmation.": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Section": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Affirmation": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Propriétaire": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Versions du Trust Center": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Préparée (affirmations complètes), validée par le RSSI distinct de l’auteur et des propriétaires, puis publiée et immuable.": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Préparer une version": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Titre": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Valider une version (RSSI)": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Valider une version": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Numéro de version": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Valider": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Publier une version validée": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Une version publiée est immuable.": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Documents et accord de confidentialité": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Ajouter un document": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Contenu": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Partageable avec les évaluateurs": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Publier une version de l’accord de confidentialité": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Publier l’accord de confidentialité": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Validé par (conseil)": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Demandes d’accès": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Registre exportable avec empreinte ; acceptation : accès nominatif de 30 jours.": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Aucune demande.": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ],
+ "Demandeur": [
+  "features\\trust-center\\vue-trust-api.tsx"
+ ]
+}
