@@ -13,7 +13,7 @@ export default async function Page() {
   const t = await getT();
   return (
     <PagePlateforme
-      section="Opérations & support"
+      section="Sécurité"
       titre={t("Comptes plateforme")}
       sous={t("Comptes nominatifs, rôles, verrouillage et invitations.")}
       charger={getComptesApi}

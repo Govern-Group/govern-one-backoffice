@@ -1,4 +1,6 @@
 import { Icon } from "@/components/ui";
+import { SelecteurLangue } from "@/components/layout/barre-du-haut";
+import { LogoComplet } from "@/components/layout/logo";
 import { getT } from "@/i18n/serveur";
 
 /** Cadre des pages d'authentification : formulaire sur fond blanc, globe centré sur l'Afrique à droite. */
@@ -8,12 +10,13 @@ export default async function Layout({ children }: { children: React.ReactNode }
     <div className="flex min-h-screen gap-space-2xl bg-surface-container-lowest p-space-lg text-on-surface lg:h-dvh lg:min-h-[600px] lg:p-space-2xl">
       {/* Formulaire */}
       <div className="flex min-w-0 flex-1 basis-[520px] flex-col justify-between gap-space-3xl [@media(max-height:800px)]:gap-space-lg overflow-y-auto px-space-sm py-space-lg [@media(max-height:800px)]:py-space-xs sm:px-space-4xl xl:px-20">
-        <div className="flex items-center gap-2.5">
-          <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-forest-darker text-secondary-container">
-            <Icon name="verified_user" size="sm" />
-          </span>
-          <span className="text-body-lg font-semibold tracking-tight text-forest-darker">Govern One</span>
-          <span className="rounded-full bg-forest-tint px-2.5 py-0.5 text-tiny font-semibold tracking-[0.08em] text-secondary uppercase">{t("Console interne")}</span>
+        <div className="flex items-start justify-between gap-space-md">
+          <div className="flex flex-wrap items-center gap-x-space-md gap-y-space-sm">
+            <LogoComplet className="w-52 sm:w-70" />
+            <span className="rounded-full bg-forest-tint px-2.5 py-0.5 text-tiny font-semibold tracking-[0.08em] text-secondary uppercase">{t("Console interne")}</span>
+          </div>
+          {/* Choix de la langue avant la connexion : mémorisé dans ce navigateur. */}
+          <SelecteurLangue />
         </div>
         <main className="my-auto w-full max-w-[380px]">
           <p className="mb-space-xl flex w-fit items-center gap-space-sm rounded-full bg-warning-tint px-space-md py-space-xs text-caption font-semibold text-on-surface lg:hidden">
@@ -55,9 +58,7 @@ export default async function Layout({ children }: { children: React.ReactNode }
             <br />
             <span className="text-secondary">{t("sous contrôle.")}</span>
           </p>
-          <span className="rounded-full bg-surface-container-lowest/80 px-3.5 py-space-sm text-caption font-semibold text-secondary">
-            {t("Usage interne exclusivement")}
-          </span>
+          <span className="rounded-full bg-surface-container-lowest/80 px-3.5 py-space-sm text-caption font-semibold text-secondary">{t("Usage interne exclusivement")}</span>
         </div>
       </aside>
     </div>

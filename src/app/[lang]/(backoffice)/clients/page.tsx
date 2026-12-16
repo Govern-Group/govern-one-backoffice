@@ -120,7 +120,7 @@ export default async function Page() {
   return (
     <div className="flex flex-col">
       <EnTeteModule
-        section="Clients & offres"
+        section="Clients & support"
         titre={t("Tenants & Déploiements")}
         sous={t(
           "Provisionnement des organisations clientes (base dédiée, rôles par défaut, premier administrateur) et contrôle de leur accès.",

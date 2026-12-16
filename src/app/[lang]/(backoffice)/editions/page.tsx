@@ -13,7 +13,7 @@ export default async function Page() {
   const t = await getT();
   return (
     <PagePlateforme
-      section="Clients & offres"
+      section="Catalogue"
       titre={t("Éditions & droits")}
       sous={t("Éditions, catalogue des capacités et jeux de paramètres plateforme.")}
       charger={getEditionsApi}

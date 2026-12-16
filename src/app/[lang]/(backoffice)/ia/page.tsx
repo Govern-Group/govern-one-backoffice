@@ -13,7 +13,7 @@ export default async function Page() {
   const t = await getT();
   return (
     <PagePlateforme
-      section="Opérations & support"
+      section="Clients & support"
       titre={t("Supervision IA")}
       sous={t("Coupe-circuit, politique d’usage des données et entraînement.")}
       charger={getIaApi}

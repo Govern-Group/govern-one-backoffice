@@ -13,7 +13,7 @@ export default async function Page({ params }: PageProps<"/[lang]/incidents/[inc
   const t = await getT();
   return (
     <PagePlateforme
-      section="Exploitation & sécurité"
+      section="Exploitation"
       titre={t("Incident")}
       sous={t("Responsables, registre, impact client, notification, post-mortem et clôture.")}
       onglets={[{ href: "/incidents", libelle: "← Registre des incidents" }]}

@@ -13,7 +13,7 @@ export default async function Page() {
   const t = await getT();
   return (
     <PagePlateforme
-      section="Exploitation & sécurité"
+      section="Exploitation"
       titre={t("Trust Center")}
       sous={t("Affirmations, versions publiées, documents et demandes d’accès.")}
       charger={getTrustApi}

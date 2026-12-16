@@ -13,7 +13,7 @@ export default async function Page({ params }: PageProps<"/[lang]/contenu/packs/
   const t = await getT();
   return (
     <PagePlateforme
-      section="Contenu réglementaire"
+      section="Catalogue"
       titre={t("Pack")}
       sous={t("Composition, contrôles QA, publication et vérification d’intégrité.")}
       onglets={[{ href: "/contenu", libelle: "← File de travail" }]}

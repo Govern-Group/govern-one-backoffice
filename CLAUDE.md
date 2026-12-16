@@ -18,7 +18,7 @@ Frontend Next.js (App Router, TypeScript, Tailwind CSS v4). Données mockées un
 - Icônes : Material Symbols Outlined (`<span className="material-symbols-outlined">…</span>`), comme dans les maquettes.
 
 ## Groupes de routes
-- `(backoffice)` : Outil interne — barre latérale vert foncé, mention INTERNE
+- `(backoffice)` : Outil interne — barre latérale blanche repliable (environnement, navigation) et barre du haut (recherche Ctrl K, langue, menu du compte → /profil, déconnexion)
 
 ## Arborescence
 - `design/` — exports Stitch (référence, non livrés en production)

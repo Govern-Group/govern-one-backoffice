@@ -13,7 +13,7 @@ export default async function Page() {
   const t = await getT();
   return (
     <PagePlateforme
-      section="Contenu réglementaire"
+      section="Catalogue"
       titre={t("File de travail")}
       sous={t("Textes sources, obligations, revue experte et packs publiés aux clients.")}
       charger={getContenuApi}

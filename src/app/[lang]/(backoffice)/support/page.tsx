@@ -13,7 +13,7 @@ export default async function Page({ searchParams }: PageProps<"/[lang]/support"
   const tr = await getT();
   return (
     <PagePlateforme
-      section="Opérations & support"
+      section="Clients & support"
       titre={tr("Console de support")}
       sous={tr("Accès exceptionnels approuvés par le client, clés de données et sorties de clients.")}
       charger={async () => {

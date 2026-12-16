@@ -13,7 +13,7 @@ export default async function Page() {
   const t = await getT();
   return (
     <PagePlateforme
-      section="Opérations & support"
+      section="Sécurité"
       titre={t("Journal plateforme")}
       sous={t("Journal en ajout seul et vérification de son intégrité.")}
       charger={getJournalApi}
